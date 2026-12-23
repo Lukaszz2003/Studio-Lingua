@@ -1,0 +1,50 @@
+[
+ {
+  "id": "es-b1-001",
+  "q": "Espero que ___ bien.",
+  "options": [
+   "estés",
+   "estás",
+   "estarás",
+   "estabas"
+  ],
+  "answer": 0,
+  "why": "Po „espero que” subjuntivo."
+ },
+ {
+  "id": "es-b1-002",
+  "q": "Cuando era niño, ___ en Cádiz.",
+  "options": [
+   "vivía",
+   "viviré",
+   "viva",
+   "vivo"
+  ],
+  "answer": 0,
+  "why": "Stan w przeszłości: imperfecto."
+ },
+ {
+  "id": "es-b1-003",
+  "q": "Este regalo es ___ ti.",
+  "options": [
+   "para",
+   "por",
+   "de",
+   "a"
+  ],
+  "answer": 0,
+  "why": "Adresat: „para”."
+ },
+ {
+  "id": "es-b1-004",
+  "q": "¿Has visto a Juan? Sí, ___ he visto.",
+  "options": [
+   "lo",
+   "le",
+   "la",
+   "se"
+  ],
+  "answer": 0,
+  "why": "Zaimek dopełnienia bliższego."
+ }
+]

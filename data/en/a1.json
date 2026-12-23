@@ -1,0 +1,194 @@
+[
+ {
+  "id": "en-a1-001",
+  "q": "She ___ a teacher.",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Po „she” używamy „is”."
+ },
+ {
+  "id": "en-a1-002",
+  "q": "They ___ from Spain.",
+  "options": [
+   "are",
+   "is",
+   "am",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Po „they” używamy „are”."
+ },
+ {
+  "id": "en-a1-003",
+  "q": "I ___ coffee every morning.",
+  "options": [
+   "drink",
+   "drinks",
+   "drinking",
+   "am drink"
+  ],
+  "answer": 0,
+  "why": "Po „I” czasownik nie ma końcówki -s."
+ },
+ {
+  "id": "en-a1-004",
+  "q": "He ___ to school by bus.",
+  "options": [
+   "goes",
+   "go",
+   "going",
+   "gone"
+  ],
+  "answer": 0,
+  "why": "W 3. osobie dodajemy -es."
+ },
+ {
+  "id": "en-a1-005",
+  "q": "___ you like music?",
+  "options": [
+   "Do",
+   "Does",
+   "Are",
+   "Is"
+  ],
+  "answer": 0,
+  "why": "Pytanie z „you” tworzymy z „do”."
+ },
+ {
+  "id": "en-a1-006",
+  "q": "There ___ two cats in the garden.",
+  "options": [
+   "are",
+   "is",
+   "be",
+   "am"
+  ],
+  "answer": 0,
+  "why": "Liczba mnoga: „there are”."
+ },
+ {
+  "id": "en-a1-007",
+  "q": "It is ___ apple.",
+  "options": [
+   "an",
+   "a",
+   "some",
+   "any"
+  ],
+  "answer": 0,
+  "why": "Przed samogłoską stoi „an”."
+ },
+ {
+  "id": "en-a1-008",
+  "q": "This is my brother. ___ name is Tom.",
+  "options": [
+   "His",
+   "Her",
+   "Its",
+   "Their"
+  ],
+  "answer": 0,
+  "why": "O mężczyźnie: „his”."
+ },
+ {
+  "id": "en-a1-009",
+  "q": "We ___ TV now.",
+  "options": [
+   "are watching",
+   "watch",
+   "watches",
+   "watched"
+  ],
+  "answer": 0,
+  "why": "„Now” wymaga Present Continuous."
+ },
+ {
+  "id": "en-a1-010",
+  "q": "I was born ___ May.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": 0,
+  "why": "Z miesiącami: „in”."
+ },
+ {
+  "id": "en-a1-011",
+  "q": "The meeting is ___ Monday.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "of"
+  ],
+  "answer": 0,
+  "why": "Z dniami tygodnia: „on”."
+ },
+ {
+  "id": "en-a1-012",
+  "q": "What is the opposite of “big”?",
+  "options": [
+   "small",
+   "tall",
+   "long",
+   "old"
+  ],
+  "answer": 0,
+  "why": "„Small” znaczy mały."
+ },
+ {
+  "id": "en-a1-013",
+  "q": "Which one is a fruit?",
+  "options": [
+   "pear",
+   "chair",
+   "window",
+   "shoe"
+  ],
+  "answer": 0,
+  "why": "„Pear” to gruszka."
+ },
+ {
+  "id": "en-a1-014",
+  "q": "She can ___ very well.",
+  "options": [
+   "swim",
+   "swims",
+   "swimming",
+   "to swim"
+  ],
+  "answer": 0,
+  "why": "Po „can” stoi forma podstawowa."
+ },
+ {
+  "id": "en-a1-015",
+  "q": "How ___ is this bag?",
+  "options": [
+   "much",
+   "many",
+   "long",
+   "old"
+  ],
+  "answer": 0,
+  "why": "O cenę pytamy „how much”."
+ },
+ {
+  "id": "en-a1-016",
+  "q": "These ___ my keys.",
+  "options": [
+   "are",
+   "is",
+   "am",
+   "has"
+  ],
+  "answer": 0,
+  "why": "„These” to liczba mnoga."
+ }
+]

@@ -1,0 +1,32 @@
+import { read, write } from './storage.js';
+export const valid = q => q && typeof q.id === 'string' && typeof q.q === 'string' && Array.isArray(q.options)
+  && new Set(q.options).size === 4 && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4 && typeof q.why === 'string';
+export async function loadBank(lang, level) {
+  const get = async url => { try { const r = await fetch(url); return r.ok ? await r.json() : null; } catch { return null; } };
+  const [mc, extra] = await Promise.all([get(`data/${lang}/${level}.json`), get('extra.json')]);
+  return [...(mc || []).filter(valid), ...(extra?.[`${lang}-${level}`] || [])];
+}
+export async function translate(text, lang) {
+  const key = `tr:${lang}:${text}`, hit = read(key, null);
+  if (hit) return hit;
+  try {
+    const r = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=${lang}|pl`, { signal: AbortSignal.timeout(5000) });
+    const d = await r.json();
+    if (Number(d.responseStatus) !== 200) throw 0;
+    write(key, d.responseData.translatedText);
+    return d.responseData.translatedText;
+  } catch { return 'Tłumaczenie jest teraz niedostępne.'; }
+}
+globalThis.speechSynthesis?.getVoices();
+export function speak(text, lang) {
+  if (!('speechSynthesis' in window)) return;
+  const tag = { en: 'en-GB', it: 'it-IT', es: 'es-ES' }[lang];
+  const u = new SpeechSynthesisUtterance(text.replace('___', ', ... ,'));
+  const voices = speechSynthesis.getVoices().filter(v => v.lang.startsWith(lang));
+  const voice = voices.find(v => /natural|online|google/i.test(v.name)) || voices.find(v => v.lang === tag) || voices[0];
+  u.lang = voice?.lang || tag; if (voice) u.voice = voice; u.rate = 0.85;
+  speechSynthesis.cancel(); setTimeout(() => speechSynthesis.speak(u), 150);
+}
+const clean = t => t.toLowerCase().replace(/[.,!?¿¡]/g, '').replace(/’/g, "'").replace(/\s+/g, ' ').trim();
+const bare = t => clean(t).replace(/^(the |a |an |il |lo |la |el |un |una |uno |l')/, '');
+export const correct = (q, given) => q.type === 'order' ? clean(given) === clean(q.options[0]) : q.options[0].split('/').some(o => bare(o) === bare(given));

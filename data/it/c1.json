@@ -1,0 +1,50 @@
+[
+ {
+  "id": "it-c1-001",
+  "q": "Se me l’avessi detto, ti ___ aiutato.",
+  "options": [
+   "avrei",
+   "avessi",
+   "avrò",
+   "ho"
+  ],
+  "answer": 0,
+  "why": "Condizionale passato."
+ },
+ {
+  "id": "it-c1-002",
+  "q": "___ piova, usciremo.",
+  "options": [
+   "Sebbene",
+   "Perché",
+   "Siccome",
+   "Dato che"
+  ],
+  "answer": 0,
+  "why": "„Sebbene” + congiuntivo."
+ },
+ {
+  "id": "it-c1-003",
+  "q": "Non vedo l’ora che tu ___.",
+  "options": [
+   "arrivi",
+   "arrivi stato",
+   "arrivare",
+   "arriverai"
+  ],
+  "answer": 0,
+  "why": "Po „non vedo l’ora che” congiuntivo."
+ },
+ {
+  "id": "it-c1-004",
+  "q": "“Prendere in giro” significa:",
+  "options": [
+   "żartować z kogoś",
+   "oprowadzać",
+   "zawracać",
+   "brać udział"
+  ],
+  "answer": 0,
+  "why": "Idiom o drwieniu."
+ }
+]

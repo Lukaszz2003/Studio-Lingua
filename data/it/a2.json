@@ -1,0 +1,50 @@
+[
+ {
+  "id": "it-a2-001",
+  "q": "Ieri ___ al mercato.",
+  "options": [
+   "sono andato",
+   "ho andato",
+   "vado",
+   "andrò"
+  ],
+  "answer": 0,
+  "why": "„Andare” łączy się z „essere”."
+ },
+ {
+  "id": "it-a2-002",
+  "q": "Ho comprato le mele e ___ ho mangiate.",
+  "options": [
+   "le",
+   "li",
+   "la",
+   "lo"
+  ],
+  "answer": 0,
+  "why": "Zaimek: rodzaj żeński, l. mnoga."
+ },
+ {
+  "id": "it-a2-003",
+  "q": "Da bambino ___ sempre a calcio.",
+  "options": [
+   "giocavo",
+   "ho giocato",
+   "giocherò",
+   "gioco"
+  ],
+  "answer": 0,
+  "why": "Zwyczaj: imperfetto."
+ },
+ {
+  "id": "it-a2-004",
+  "q": "Questa pizza è ___ buona di quella.",
+  "options": [
+   "più",
+   "molto",
+   "tanto",
+   "troppo"
+  ],
+  "answer": 0,
+  "why": "Stopień wyższy: „più … di”."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "it-c2-001",
+  "q": "Quand’anche lo ___, non cambierei idea.",
+  "options": [
+   "sapessi",
+   "so",
+   "saprò",
+   "sapevo"
+  ],
+  "answer": 0,
+  "why": "„Quand’anche” + congiuntivo imperfetto."
+ },
+ {
+  "id": "it-c2-002",
+  "q": "“Avere le mani bucate” significa:",
+  "options": [
+   "być rozrzutnym",
+   "być niezdarnym",
+   "być chorym",
+   "być skąpym"
+  ],
+  "answer": 0,
+  "why": "Idiom o wydawaniu pieniędzy."
+ },
+ {
+  "id": "it-c2-003",
+  "q": "Dante ___ a Firenze nel 1265.",
+  "options": [
+   "nacque",
+   "nasceva",
+   "nascerebbe",
+   "nascesse"
+  ],
+  "answer": 0,
+  "why": "Passato remoto."
+ },
+ {
+  "id": "it-c2-004",
+  "q": "Il ministro ___ dimesso, secondo alcune fonti.",
+  "options": [
+   "si sarebbe",
+   "si fosse",
+   "si sia stato",
+   "sarebbe stato"
+  ],
+  "answer": 0,
+  "why": "Condizionale: informacja niepotwierdzona."
+ }
+]

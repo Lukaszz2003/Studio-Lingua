@@ -1,0 +1,50 @@
+[
+ {
+  "id": "it-b2-001",
+  "q": "Se avessi tempo, ___ di più.",
+  "options": [
+   "leggerei",
+   "leggo",
+   "leggessi",
+   "leggerò"
+  ],
+  "answer": 0,
+  "why": "Okres warunkowy nierzeczywisty."
+ },
+ {
+  "id": "it-b2-002",
+  "q": "Il libro ___ ho parlato è ottimo.",
+  "options": [
+   "di cui",
+   "che",
+   "il quale",
+   "a cui"
+  ],
+  "answer": 0,
+  "why": "„Parlare di” daje „di cui”."
+ },
+ {
+  "id": "it-b2-003",
+  "q": "Benché ___ tardi, restiamo.",
+  "options": [
+   "sia",
+   "è",
+   "sarà",
+   "era"
+  ],
+  "answer": 0,
+  "why": "Po „benché” congiuntivo."
+ },
+ {
+  "id": "it-b2-004",
+  "q": "La lettera è stata ___ da Anna.",
+  "options": [
+   "scritta",
+   "scritto",
+   "scrivere",
+   "scrivendo"
+  ],
+  "answer": 0,
+  "why": "Strona bierna: zgoda rodzaju."
+ }
+]

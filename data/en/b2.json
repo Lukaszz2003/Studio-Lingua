@@ -1,0 +1,50 @@
+[
+ {
+  "id": "en-b2-001",
+  "q": "If I had known, I ___ you.",
+  "options": [
+   "would have called",
+   "would call",
+   "called",
+   "will have called"
+  ],
+  "answer": 0,
+  "why": "Trzeci tryb warunkowy."
+ },
+ {
+  "id": "en-b2-002",
+  "q": "He denied ___ the money.",
+  "options": [
+   "taking",
+   "to take",
+   "take",
+   "took"
+  ],
+  "answer": 0,
+  "why": "Po „deny” forma -ing."
+ },
+ {
+  "id": "en-b2-003",
+  "q": "By next year, I ___ my studies.",
+  "options": [
+   "will have finished",
+   "will finish",
+   "finish",
+   "have finished"
+  ],
+  "answer": 0,
+  "why": "Future Perfect."
+ },
+ {
+  "id": "en-b2-004",
+  "q": "She asked me where I ___.",
+  "options": [
+   "lived",
+   "do live",
+   "did I live",
+   "live did"
+  ],
+  "answer": 0,
+  "why": "Mowa zależna: szyk oznajmujący."
+ }
+]

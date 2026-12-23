@@ -1,0 +1,194 @@
+[
+ {
+  "id": "es-a1-001",
+  "q": "Yo ___ español.",
+  "options": [
+   "hablo",
+   "hablas",
+   "habla",
+   "hablan"
+  ],
+  "answer": 0,
+  "why": "Dla „yo” końcówka -o."
+ },
+ {
+  "id": "es-a1-002",
+  "q": "Tú ___ en Madrid.",
+  "options": [
+   "vives",
+   "vivo",
+   "vive",
+   "viven"
+  ],
+  "answer": 0,
+  "why": "Dla „tú” końcówka -es."
+ },
+ {
+  "id": "es-a1-003",
+  "q": "Ella ___ médica.",
+  "options": [
+   "es",
+   "está",
+   "son",
+   "eres"
+  ],
+  "answer": 0,
+  "why": "Zawód opisuje „ser”."
+ },
+ {
+  "id": "es-a1-004",
+  "q": "Nosotros ___ en casa.",
+  "options": [
+   "estamos",
+   "somos",
+   "están",
+   "estáis"
+  ],
+  "answer": 0,
+  "why": "Położenie opisuje „estar”."
+ },
+ {
+  "id": "es-a1-005",
+  "q": "___ casa es grande.",
+  "options": [
+   "La",
+   "El",
+   "Los",
+   "Las"
+  ],
+  "answer": 0,
+  "why": "„Casa” jest rodzaju żeńskiego."
+ },
+ {
+  "id": "es-a1-006",
+  "q": "Tengo dos ___.",
+  "options": [
+   "hermanos",
+   "hermano",
+   "hermanoes",
+   "hermana"
+  ],
+  "answer": 0,
+  "why": "Po „dos” liczba mnoga."
+ },
+ {
+  "id": "es-a1-007",
+  "q": "¿Cómo te ___?",
+  "options": [
+   "llamas",
+   "llamo",
+   "llama",
+   "llaman"
+  ],
+  "answer": 0,
+  "why": "Pytanie o imię."
+ },
+ {
+  "id": "es-a1-008",
+  "q": "¿Cuántos años ___?",
+  "options": [
+   "tienes",
+   "eres",
+   "estás",
+   "es"
+  ],
+  "answer": 0,
+  "why": "Wiek wyrażamy przez „tener”."
+ },
+ {
+  "id": "es-a1-009",
+  "q": "Me ___ el chocolate.",
+  "options": [
+   "gusta",
+   "gustan",
+   "gusto",
+   "gustas"
+  ],
+  "answer": 0,
+  "why": "Jedna rzecz: „gusta”."
+ },
+ {
+  "id": "es-a1-010",
+  "q": "Voy ___ la escuela.",
+  "options": [
+   "a",
+   "en",
+   "de",
+   "con"
+  ],
+  "answer": 0,
+  "why": "Kierunek: „a”."
+ },
+ {
+  "id": "es-a1-011",
+  "q": "¿Qué significa “gracias”?",
+  "options": [
+   "dziękuję",
+   "proszę",
+   "przepraszam",
+   "cześć"
+  ],
+  "answer": 0,
+  "why": "„Gracias” to dziękuję."
+ },
+ {
+  "id": "es-a1-012",
+  "q": "¿Qué significa “manzana”?",
+  "options": [
+   "jabłko",
+   "pomarańcza",
+   "gruszka",
+   "masło"
+  ],
+  "answer": 0,
+  "why": "„Manzana” to jabłko."
+ },
+ {
+  "id": "es-a1-013",
+  "q": "Ellos ___ al cine.",
+  "options": [
+   "van",
+   "va",
+   "vamos",
+   "voy"
+  ],
+  "answer": 0,
+  "why": "„Ir”, „ellos”: „van”."
+ },
+ {
+  "id": "es-a1-014",
+  "q": "Hoy ___ calor.",
+  "options": [
+   "hace",
+   "es",
+   "está",
+   "tiene"
+  ],
+  "answer": 0,
+  "why": "O pogodzie: „hace calor”."
+ },
+ {
+  "id": "es-a1-015",
+  "q": "Yo ___ veinte euros.",
+  "options": [
+   "tengo",
+   "tiene",
+   "soy",
+   "estoy"
+  ],
+  "answer": 0,
+  "why": "„Tener”, „yo”: „tengo”."
+ },
+ {
+  "id": "es-a1-016",
+  "q": "Lo contrario de “frío” es ___.",
+  "options": [
+   "caliente",
+   "alto",
+   "nuevo",
+   "largo"
+  ],
+  "answer": 0,
+  "why": "„Caliente” to gorący."
+ }
+]

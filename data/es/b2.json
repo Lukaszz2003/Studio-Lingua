@@ -1,0 +1,50 @@
+[
+ {
+  "id": "es-b2-001",
+  "q": "Si tuviera dinero, ___ por el mundo.",
+  "options": [
+   "viajaría",
+   "viajo",
+   "viajara",
+   "viajaré"
+  ],
+  "answer": 0,
+  "why": "Tryb warunkowy."
+ },
+ {
+  "id": "es-b2-002",
+  "q": "No creo que ___ verdad.",
+  "options": [
+   "sea",
+   "es",
+   "será",
+   "era"
+  ],
+  "answer": 0,
+  "why": "Przeczenie wymaga subjuntivo."
+ },
+ {
+  "id": "es-b2-003",
+  "q": "La casa fue ___ en 1900.",
+  "options": [
+   "construida",
+   "construido",
+   "construir",
+   "construyendo"
+  ],
+  "answer": 0,
+  "why": "Strona bierna: zgoda rodzaju."
+ },
+ {
+  "id": "es-b2-004",
+  "q": "Llevo dos años ___ español.",
+  "options": [
+   "estudiando",
+   "estudiado",
+   "estudiar",
+   "estudio"
+  ],
+  "answer": 0,
+  "why": "„Llevar” + gerundio."
+ }
+]

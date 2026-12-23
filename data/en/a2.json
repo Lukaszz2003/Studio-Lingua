@@ -1,0 +1,50 @@
+[
+ {
+  "id": "en-a2-001",
+  "q": "Yesterday we ___ a film.",
+  "options": [
+   "watched",
+   "watch",
+   "watching",
+   "watches"
+  ],
+  "answer": 0,
+  "why": "„Yesterday” wymaga Past Simple."
+ },
+ {
+  "id": "en-a2-002",
+  "q": "This bag is ___ than that one.",
+  "options": [
+   "cheaper",
+   "cheap",
+   "cheapest",
+   "more cheap"
+  ],
+  "answer": 0,
+  "why": "Krótkie przymiotniki: końcówka -er."
+ },
+ {
+  "id": "en-a2-003",
+  "q": "I ___ visit Rome next summer.",
+  "options": [
+   "am going to",
+   "going to",
+   "am go to",
+   "will to"
+  ],
+  "answer": 0,
+  "why": "Plany: „be going to”."
+ },
+ {
+  "id": "en-a2-004",
+  "q": "You ___ smoke here. It is forbidden.",
+  "options": [
+   "mustn’t",
+   "needn’t",
+   "don’t have",
+   "couldn’t"
+  ],
+  "answer": 0,
+  "why": "Zakaz: „mustn’t”."
+ }
+]

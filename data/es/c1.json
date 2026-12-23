@@ -1,0 +1,50 @@
+[
+ {
+  "id": "es-c1-001",
+  "q": "Si me lo hubieras dicho, ___ ido.",
+  "options": [
+   "habría",
+   "hubiera sido",
+   "habré",
+   "he"
+  ],
+  "answer": 0,
+  "why": "Condicional compuesto."
+ },
+ {
+  "id": "es-c1-002",
+  "q": "Por mucho que ___, no lo conseguirá.",
+  "options": [
+   "insista",
+   "insiste",
+   "insistirá",
+   "insistía"
+  ],
+  "answer": 0,
+  "why": "„Por mucho que” + subjuntivo."
+ },
+ {
+  "id": "es-c1-003",
+  "q": "“Tomar el pelo” significa:",
+  "options": [
+   "nabierać kogoś",
+   "strzyc kogoś",
+   "czesać się",
+   "złościć się"
+  ],
+  "answer": 0,
+  "why": "Idiom o żartowaniu z kogoś."
+ },
+ {
+  "id": "es-c1-004",
+  "q": "Se marchó sin que nadie lo ___.",
+  "options": [
+   "notara",
+   "notó",
+   "nota",
+   "notaría"
+  ],
+  "answer": 0,
+  "why": "Po „sin que” subjuntivo."
+ }
+]

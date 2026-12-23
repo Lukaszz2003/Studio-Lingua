@@ -1,0 +1,50 @@
+[
+ {
+  "id": "en-b1-001",
+  "q": "I have lived here ___ 2020.",
+  "options": [
+   "since",
+   "for",
+   "from",
+   "during"
+  ],
+  "answer": 0,
+  "why": "„Since” z punktem w czasie."
+ },
+ {
+  "id": "en-b1-002",
+  "q": "If it rains, we ___ at home.",
+  "options": [
+   "will stay",
+   "stayed",
+   "would stay",
+   "staying"
+  ],
+  "answer": 0,
+  "why": "Pierwszy tryb warunkowy."
+ },
+ {
+  "id": "en-b1-003",
+  "q": "The bridge ___ in 1890.",
+  "options": [
+   "was built",
+   "built",
+   "has build",
+   "was building"
+  ],
+  "answer": 0,
+  "why": "Strona bierna w przeszłości."
+ },
+ {
+  "id": "en-b1-004",
+  "q": "She enjoys ___ novels.",
+  "options": [
+   "reading",
+   "to read",
+   "read",
+   "reads"
+  ],
+  "answer": 0,
+  "why": "Po „enjoy” forma -ing."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "es-c2-001",
+  "q": "De ___ sabido, no habría venido.",
+  "options": [
+   "haberlo",
+   "hubiera",
+   "habiendo",
+   "habido"
+  ],
+  "answer": 0,
+  "why": "„De” + bezokolicznik jako warunek."
+ },
+ {
+  "id": "es-c2-002",
+  "q": "“Estar en las nubes” significa:",
+  "options": [
+   "bujać w obłokach",
+   "latać samolotem",
+   "być szczęśliwym",
+   "mieć gorączkę"
+  ],
+  "answer": 0,
+  "why": "Idiom o roztargnieniu."
+ },
+ {
+  "id": "es-c2-003",
+  "q": "Fuere cual ___ el resultado, seguiremos.",
+  "options": [
+   "fuere",
+   "es",
+   "será",
+   "sería"
+  ],
+  "answer": 0,
+  "why": "Forma „fuere cual fuere”."
+ },
+ {
+  "id": "es-c2-004",
+  "q": "Apenas ___ salido, empezó a llover.",
+  "options": [
+   "hubo",
+   "haya",
+   "habrá",
+   "habría"
+  ],
+  "answer": 0,
+  "why": "Pretérito anterior."
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "id": "it-a1-001",
+  "q": "Io ___ italiano.",
+  "options": [
+   "parlo",
+   "parli",
+   "parla",
+   "parlano"
+  ],
+  "answer": 0,
+  "why": "Dla „io” końcówka -o."
+ },
+ {
+  "id": "it-a1-002",
+  "q": "Tu ___ a Roma?",
+  "options": [
+   "abiti",
+   "abito",
+   "abita",
+   "abitate"
+  ],
+  "answer": 0,
+  "why": "Dla „tu” końcówka -i."
+ },
+ {
+  "id": "it-a1-003",
+  "q": "Lei ___ una studentessa.",
+  "options": [
+   "è",
+   "sono",
+   "sei",
+   "siamo"
+  ],
+  "answer": 0,
+  "why": "„Essere”, 3. osoba: „è”."
+ },
+ {
+  "id": "it-a1-004",
+  "q": "Noi ___ fame.",
+  "options": [
+   "abbiamo",
+   "siamo",
+   "hanno",
+   "avete"
+  ],
+  "answer": 0,
+  "why": "O głodzie mówimy „avere fame”."
+ },
+ {
+  "id": "it-a1-005",
+  "q": "___ libro è nuovo.",
+  "options": [
+   "Il",
+   "Lo",
+   "La",
+   "Gli"
+  ],
+  "answer": 0,
+  "why": "Rodzaj męski przed spółgłoską: „il”."
+ },
+ {
+  "id": "it-a1-006",
+  "q": "___ zaino è pesante.",
+  "options": [
+   "Lo",
+   "Il",
+   "La",
+   "Le"
+  ],
+  "answer": 0,
+  "why": "Przed „z” stoi „lo”."
+ },
+ {
+  "id": "it-a1-007",
+  "q": "Le ___ sono rosse.",
+  "options": [
+   "rose",
+   "rosa",
+   "rosi",
+   "roso"
+  ],
+  "answer": 0,
+  "why": "Rodzaj żeński, liczba mnoga: -e."
+ },
+ {
+  "id": "it-a1-008",
+  "q": "Come ti ___?",
+  "options": [
+   "chiami",
+   "chiamo",
+   "chiama",
+   "chiamate"
+  ],
+  "answer": 0,
+  "why": "„Come ti chiami?” to „Jak masz na imię?”."
+ },
+ {
+  "id": "it-a1-009",
+  "q": "Quanti anni ___?",
+  "options": [
+   "hai",
+   "sei",
+   "è",
+   "stai"
+  ],
+  "answer": 0,
+  "why": "Wiek wyrażamy przez „avere”."
+ },
+ {
+  "id": "it-a1-010",
+  "q": "Vado ___ Italia.",
+  "options": [
+   "in",
+   "a",
+   "da",
+   "su"
+  ],
+  "answer": 0,
+  "why": "Przed nazwą kraju: „in”."
+ },
+ {
+  "id": "it-a1-011",
+  "q": "Che cosa significa “grazie”?",
+  "options": [
+   "dziękuję",
+   "proszę",
+   "przepraszam",
+   "cześć"
+  ],
+  "answer": 0,
+  "why": "„Grazie” to dziękuję."
+ },
+ {
+  "id": "it-a1-012",
+  "q": "Che cosa significa “mela”?",
+  "options": [
+   "jabłko",
+   "miód",
+   "gruszka",
+   "mleko"
+  ],
+  "answer": 0,
+  "why": "„Mela” to jabłko."
+ },
+ {
+  "id": "it-a1-013",
+  "q": "Loro ___ al cinema.",
+  "options": [
+   "vanno",
+   "va",
+   "andiamo",
+   "vado"
+  ],
+  "answer": 0,
+  "why": "„Andare”, „loro”: „vanno”."
+ },
+ {
+  "id": "it-a1-014",
+  "q": "Voi ___ pronti?",
+  "options": [
+   "siete",
+   "sono",
+   "sei",
+   "siamo"
+  ],
+  "answer": 0,
+  "why": "Dla „voi”: „siete”."
+ },
+ {
+  "id": "it-a1-015",
+  "q": "Io ___ colazione alle otto.",
+  "options": [
+   "faccio",
+   "fai",
+   "fa",
+   "fanno"
+  ],
+  "answer": 0,
+  "why": "„Fare colazione” to jeść śniadanie."
+ },
+ {
+  "id": "it-a1-016",
+  "q": "Il contrario di “caldo” è ___.",
+  "options": [
+   "freddo",
+   "alto",
+   "nuovo",
+   "lungo"
+  ],
+  "answer": 0,
+  "why": "„Freddo” to zimny."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "it-b1-001",
+  "q": "Domani ___ a Milano.",
+  "options": [
+   "andrò",
+   "andavo",
+   "andai",
+   "andassi"
+  ],
+  "answer": 0,
+  "why": "Czas przyszły."
+ },
+ {
+  "id": "it-b1-002",
+  "q": "Penso che lui ___ ragione.",
+  "options": [
+   "abbia",
+   "ha",
+   "avrà avuto",
+   "avesse avuto"
+  ],
+  "answer": 0,
+  "why": "Po „penso che” congiuntivo."
+ },
+ {
+  "id": "it-b1-003",
+  "q": "Vorrei un caffè, ___ favore.",
+  "options": [
+   "per",
+   "di",
+   "a",
+   "da"
+  ],
+  "answer": 0,
+  "why": "„Per favore”."
+ },
+ {
+  "id": "it-b1-004",
+  "q": "Quante volte vai in palestra? ___ vado due volte.",
+  "options": [
+   "Ci",
+   "Ne",
+   "Lo",
+   "Gli"
+  ],
+  "answer": 0,
+  "why": "„Ci” zastępuje miejsce."
+ }
+]
