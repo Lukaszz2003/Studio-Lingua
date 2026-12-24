@@ -1,0 +1,290 @@
+[
+ {
+  "id": "it-c1-001",
+  "q": "Se me l’avessi detto, ti ___ aiutato.",
+  "options": [
+   "avrei",
+   "avessi",
+   "avrò",
+   "ho"
+  ],
+  "answer": 0,
+  "why": "Condizionale passato."
+ },
+ {
+  "id": "it-c1-002",
+  "q": "___ piova, usciremo.",
+  "options": [
+   "Sebbene",
+   "Perché",
+   "Siccome",
+   "Dato che"
+  ],
+  "answer": 0,
+  "why": "„Sebbene” + congiuntivo."
+ },
+ {
+  "id": "it-c1-003",
+  "q": "Non vedo l’ora che tu ___.",
+  "options": [
+   "arrivi",
+   "arrivi stato",
+   "arrivare",
+   "arriverai"
+  ],
+  "answer": 0,
+  "why": "Po „non vedo l’ora che” congiuntivo."
+ },
+ {
+  "id": "it-c1-004",
+  "q": "“Prendere in giro” significa:",
+  "options": [
+   "żartować z kogoś",
+   "oprowadzać",
+   "zawracać",
+   "brać udział"
+  ],
+  "answer": 0,
+  "why": "Idiom o drwieniu."
+ },
+ {
+  "id": "it-c1-005",
+  "q": "Non pensavo che ___ così tardi.",
+  "options": [
+   "fosse",
+   "è",
+   "sarà",
+   "sia stato domani"
+  ],
+  "answer": 0,
+  "why": "Congiuntivo imperfetto."
+ },
+ {
+  "id": "it-c1-006",
+  "q": "___ tu lo voglia o no, partiamo.",
+  "options": [
+   "Che",
+   "Se",
+   "Come",
+   "Anche"
+  ],
+  "answer": 0,
+  "why": "„Che … o no”."
+ },
+ {
+  "id": "it-c1-007",
+  "q": "Magari ___ venire con voi!",
+  "options": [
+   "potessi",
+   "posso",
+   "potrò",
+   "potrei avere"
+  ],
+  "answer": 0,
+  "why": "„Magari” + congiuntivo."
+ },
+ {
+  "id": "it-c1-008",
+  "q": "È il migliore film che io ___.",
+  "options": [
+   "abbia mai visto",
+   "ho mai vedere",
+   "vedrei mai",
+   "vedessi domani"
+  ],
+  "answer": 0,
+  "why": "Congiuntivo po stopniu najwyższym."
+ },
+ {
+  "id": "it-c1-009",
+  "q": "Purché tu ___ in tempo, va bene.",
+  "options": [
+   "arrivi",
+   "arriva",
+   "arriverai",
+   "arrivare"
+  ],
+  "answer": 0,
+  "why": "„Purché” + congiuntivo."
+ },
+ {
+  "id": "it-c1-010",
+  "q": "___ stato per lui, avrei rinunciato.",
+  "options": [
+   "Non fosse",
+   "Non è",
+   "Se non era mai",
+   "Non sia"
+  ],
+  "answer": 0,
+  "why": "„Non fosse stato per”."
+ },
+ {
+  "id": "it-c1-011",
+  "q": "Il contratto entra in ___ lunedì.",
+  "options": [
+   "vigore",
+   "forza di",
+   "azione",
+   "atto di"
+  ],
+  "answer": 0,
+  "why": "„Entrare in vigore”."
+ },
+ {
+  "id": "it-c1-012",
+  "q": "Ha agito ___ malgrado.",
+  "options": [
+   "suo",
+   "di suo",
+   "il suo",
+   "a suo"
+  ],
+  "answer": 0,
+  "why": "„Suo malgrado”: wbrew sobie."
+ },
+ {
+  "id": "it-c1-013",
+  "q": "Ce ne ___ di strada prima di arrivare!",
+  "options": [
+   "vuole",
+   "vogliono molto",
+   "deve",
+   "serve di"
+  ],
+  "answer": 0,
+  "why": "„Ce ne vuole”."
+ },
+ {
+  "id": "it-c1-014",
+  "q": "“In bocca al lupo!” Risposta tipica:",
+  "options": [
+   "Crepi!",
+   "Prego!",
+   "Salute!",
+   "Figurati!"
+  ],
+  "answer": 0,
+  "why": "Zwyczajowa odpowiedź."
+ },
+ {
+  "id": "it-c1-015",
+  "q": "Si è comportato ___ nulla fosse.",
+  "options": [
+   "come se",
+   "quasi che non",
+   "così",
+   "tale"
+  ],
+  "answer": 0,
+  "why": "„Come se nulla fosse”."
+ },
+ {
+  "id": "it-c1-016",
+  "q": "“Essere al verde” significa:",
+  "options": [
+   "nie mieć pieniędzy",
+   "być ekologiem",
+   "mieć nadzieję",
+   "być zazdrosnym"
+  ],
+  "answer": 0,
+  "why": "Idiom o braku gotówki."
+ },
+ {
+  "id": "it-c1-017",
+  "q": "Per quanto ___, non capisce.",
+  "options": [
+   "si sforzi",
+   "si sforza",
+   "si sforzerà",
+   "sforzarsi"
+  ],
+  "answer": 0,
+  "why": "„Per quanto” + congiuntivo."
+ },
+ {
+  "id": "it-c1-018",
+  "q": "La riunione è stata ___ a venerdì.",
+  "options": [
+   "rinviata",
+   "rinviato",
+   "rinviare",
+   "rinviando"
+  ],
+  "answer": 0,
+  "why": "Zgoda rodzaju."
+ },
+ {
+  "id": "it-c1-019",
+  "q": "Non ne posso ___!",
+  "options": [
+   "più",
+   "meno",
+   "tanto",
+   "ancora di"
+  ],
+  "answer": 0,
+  "why": "„Non poterne più”: mieć dość."
+ },
+ {
+  "id": "it-c1-020",
+  "q": "Mi domando chi ___ stato.",
+  "options": [
+   "sia",
+   "è mai stare",
+   "sarà di",
+   "fosse domani"
+  ],
+  "answer": 0,
+  "why": "Pytanie zależne."
+ },
+ {
+  "id": "it-c1-021",
+  "q": "“Tuttavia” significa:",
+  "options": [
+   "jednak",
+   "zawsze",
+   "wszędzie",
+   "wreszcie"
+  ],
+  "answer": 0,
+  "why": "Spójnik przeciwstawny."
+ },
+ {
+  "id": "it-c1-022",
+  "q": "Uscì senza che nessuno se ne ___.",
+  "options": [
+   "accorgesse",
+   "accorse",
+   "accorge",
+   "accorgerà"
+  ],
+  "answer": 0,
+  "why": "„Senza che” + congiuntivo."
+ },
+ {
+  "id": "it-c1-023",
+  "q": "Il problema va ___ subito.",
+  "options": [
+   "affrontato",
+   "affrontare",
+   "affrontando",
+   "affronta"
+  ],
+  "answer": 0,
+  "why": "„Va” + imiesłów: trzeba."
+ },
+ {
+  "id": "it-c1-024",
+  "q": "Se fossi partito ieri, ora ___ lì.",
+  "options": [
+   "sarei",
+   "sarò",
+   "fossi",
+   "ero"
+  ],
+  "answer": 0,
+  "why": "Mieszany okres warunkowy."
+ }
+]

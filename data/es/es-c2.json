@@ -1,0 +1,290 @@
+[
+ {
+  "id": "es-c2-001",
+  "q": "De ___ sabido, no habría venido.",
+  "options": [
+   "haberlo",
+   "hubiera",
+   "habiendo",
+   "habido"
+  ],
+  "answer": 0,
+  "why": "„De” + bezokolicznik jako warunek."
+ },
+ {
+  "id": "es-c2-002",
+  "q": "“Estar en las nubes” significa:",
+  "options": [
+   "bujać w obłokach",
+   "latać samolotem",
+   "być szczęśliwym",
+   "mieć gorączkę"
+  ],
+  "answer": 0,
+  "why": "Idiom o roztargnieniu."
+ },
+ {
+  "id": "es-c2-003",
+  "q": "Fuere cual ___ el resultado, seguiremos.",
+  "options": [
+   "fuere",
+   "es",
+   "será",
+   "sería"
+  ],
+  "answer": 0,
+  "why": "Forma „fuere cual fuere”."
+ },
+ {
+  "id": "es-c2-004",
+  "q": "Apenas ___ salido, empezó a llover.",
+  "options": [
+   "hubo",
+   "haya",
+   "habrá",
+   "habría"
+  ],
+  "answer": 0,
+  "why": "Pretérito anterior."
+ },
+ {
+  "id": "es-c2-005",
+  "q": "___ lo que sea, no me importa.",
+  "options": [
+   "Sea",
+   "Será",
+   "Es",
+   "Fuera a"
+  ],
+  "answer": 0,
+  "why": "„Sea lo que sea”."
+ },
+ {
+  "id": "es-c2-006",
+  "q": "“Marear la perdiz” significa:",
+  "options": [
+   "owijać w bawełnę",
+   "polować",
+   "mieć zawroty głowy",
+   "oszukać sprzedawcę"
+  ],
+  "answer": 0,
+  "why": "Idiom o zwlekaniu."
+ },
+ {
+  "id": "es-c2-007",
+  "q": "Pretérito de “satisfacer” (yo):",
+  "options": [
+   "satisfice",
+   "satisfací",
+   "satisfize",
+   "satisfaje"
+  ],
+  "answer": 0,
+  "why": "Odmienia się jak „hacer”."
+ },
+ {
+  "id": "es-c2-008",
+  "q": "“No tener pelos en la lengua” to:",
+  "options": [
+   "mówić bez ogródek",
+   "milczeć",
+   "dbać o higienę",
+   "seplenić"
+  ],
+  "answer": 0,
+  "why": "Idiom o szczerości."
+ },
+ {
+  "id": "es-c2-009",
+  "q": "“No obstante” significa:",
+  "options": [
+   "niemniej",
+   "bez przeszkód",
+   "ponieważ",
+   "natychmiast"
+  ],
+  "answer": 0,
+  "why": "Spójnik przeciwstawny."
+ },
+ {
+  "id": "es-c2-010",
+  "q": "No movió un ___ por ayudarme.",
+  "options": [
+   "dedo",
+   "pie",
+   "pelo de",
+   "brazo"
+  ],
+  "answer": 0,
+  "why": "Nie kiwnąć palcem."
+ },
+ {
+  "id": "es-c2-011",
+  "q": "“Hacer la vista gorda” to:",
+  "options": [
+   "przymykać oko",
+   "bacznie patrzeć",
+   "przytyć",
+   "mrugać do kogoś"
+  ],
+  "answer": 0,
+  "why": "Idiom o pobłażaniu."
+ },
+ {
+  "id": "es-c2-012",
+  "q": "Participio de “imprimir” (también válido):",
+  "options": [
+   "impreso",
+   "imprimado",
+   "impristo",
+   "impresado"
+  ],
+  "answer": 0,
+  "why": "Forma nieregularna obok „imprimido”."
+ },
+ {
+  "id": "es-c2-013",
+  "q": "Quienquiera que ___, no abras.",
+  "options": [
+   "sea",
+   "es",
+   "será",
+   "fue"
+  ],
+  "answer": 0,
+  "why": "„Quienquiera que” + subjuntivo."
+ },
+ {
+  "id": "es-c2-014",
+  "q": "“Estar en ascuas” significa:",
+  "options": [
+   "niecierpliwie czekać",
+   "być spalonym",
+   "być zmarzniętym",
+   "być złym"
+  ],
+  "answer": 0,
+  "why": "Idiom o niepewności."
+ },
+ {
+  "id": "es-c2-015",
+  "q": "“Por ende” significa:",
+  "options": [
+   "zatem",
+   "na koniec",
+   "mimo to",
+   "poza tym"
+  ],
+  "answer": 0,
+  "why": "Wniosek."
+ },
+ {
+  "id": "es-c2-016",
+  "q": "“Pasar la noche en vela” to:",
+  "options": [
+   "nie zmrużyć oka",
+   "płynąć żaglówką",
+   "spać przy świecy",
+   "bawić się"
+  ],
+  "answer": 0,
+  "why": "Czuwać całą noc."
+ },
+ {
+  "id": "es-c2-017",
+  "q": "“Tirar la toalla” significa:",
+  "options": [
+   "poddać się",
+   "sprzątać",
+   "iść na plażę",
+   "zacząć walkę"
+  ],
+  "answer": 0,
+  "why": "Idiom sportowy."
+ },
+ {
+  "id": "es-c2-018",
+  "q": "De ahí que ___ tan cauto.",
+  "options": [
+   "sea",
+   "es",
+   "será",
+   "siendo"
+  ],
+  "answer": 0,
+  "why": "„De ahí que” + subjuntivo."
+ },
+ {
+  "id": "es-c2-019",
+  "q": "“Costar un ojo de la cara” to:",
+  "options": [
+   "być bardzo drogim",
+   "boleć",
+   "być trudnym",
+   "wyglądać źle"
+  ],
+  "answer": 0,
+  "why": "Idiom o cenie."
+ },
+ {
+  "id": "es-c2-020",
+  "q": "“Meter la pata” significa:",
+  "options": [
+   "popełnić gafę",
+   "biec",
+   "kopnąć kogoś",
+   "wtrącić się"
+  ],
+  "answer": 0,
+  "why": "Idiom o wpadce."
+ },
+ {
+  "id": "es-c2-021",
+  "q": "“A regañadientes” significa:",
+  "options": [
+   "niechętnie",
+   "głośno",
+   "ze śmiechem",
+   "pośpiesznie"
+  ],
+  "answer": 0,
+  "why": "Robić coś wbrew sobie."
+ },
+ {
+  "id": "es-c2-022",
+  "q": "“Sendos” significa:",
+  "options": [
+   "po jednym dla każdego",
+   "obaj naraz",
+   "wielkie",
+   "liczne"
+  ],
+  "answer": 0,
+  "why": "„Sendos”: każdy po jednym."
+ },
+ {
+  "id": "es-c2-023",
+  "q": "“Buscar tres pies al gato” to:",
+  "options": [
+   "szukać dziury w całym",
+   "liczyć zwierzęta",
+   "działać szybko",
+   "być skąpym"
+  ],
+  "answer": 0,
+  "why": "Idiom o komplikowaniu."
+ },
+ {
+  "id": "es-c2-024",
+  "q": "Plural de “el carácter”:",
+  "options": [
+   "los caracteres",
+   "los carácteres",
+   "los caracters",
+   "los carácters"
+  ],
+  "answer": 0,
+  "why": "Akcent się przesuwa."
+ }
+]

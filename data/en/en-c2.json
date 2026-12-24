@@ -1,0 +1,290 @@
+[
+ {
+  "id": "en-c2-001",
+  "q": "Had it not been for her help, I ___.",
+  "options": [
+   "would have failed",
+   "will fail",
+   "had failed",
+   "would fail have"
+  ],
+  "answer": 0,
+  "why": "Inwersja w trybie warunkowym."
+ },
+ {
+  "id": "en-c2-002",
+  "q": "His argument does not hold ___.",
+  "options": [
+   "water",
+   "air",
+   "ground",
+   "weight"
+  ],
+  "answer": 0,
+  "why": "„Hold water” to mieć sens."
+ },
+ {
+  "id": "en-c2-003",
+  "q": "Scarcely had we left ___ it began to pour.",
+  "options": [
+   "when",
+   "than",
+   "then",
+   "that"
+  ],
+  "answer": 0,
+  "why": "„Scarcely … when”."
+ },
+ {
+  "id": "en-c2-004",
+  "q": "The new rules are tantamount ___ a ban.",
+  "options": [
+   "to",
+   "with",
+   "for",
+   "of"
+  ],
+  "answer": 0,
+  "why": "„Tantamount to”."
+ },
+ {
+  "id": "en-c2-005",
+  "q": "So ___ was the storm that flights stopped.",
+  "options": [
+   "severe",
+   "severely",
+   "severity",
+   "much severe"
+  ],
+  "answer": 0,
+  "why": "Inwersja po „so + przymiotnik”."
+ },
+ {
+  "id": "en-c2-006",
+  "q": "On no ___ should you open it.",
+  "options": [
+   "account",
+   "reason",
+   "way",
+   "cause of"
+  ],
+  "answer": 0,
+  "why": "„On no account”: pod żadnym pozorem."
+ },
+ {
+  "id": "en-c2-007",
+  "q": "He is nothing if not ___.",
+  "options": [
+   "thorough",
+   "thoroughly",
+   "thoroughness",
+   "a thorough"
+  ],
+  "answer": 0,
+  "why": "„Nothing if not”: bardzo."
+ },
+ {
+  "id": "en-c2-008",
+  "q": "The scandal brought the firm to its ___.",
+  "options": [
+   "knees",
+   "feet",
+   "legs",
+   "elbows"
+  ],
+  "answer": 0,
+  "why": "Idiom: rzucić na kolana."
+ },
+ {
+  "id": "en-c2-009",
+  "q": "Her success is in no small ___ due to luck.",
+  "options": [
+   "measure",
+   "amount of",
+   "size",
+   "quantity"
+  ],
+  "answer": 0,
+  "why": "„In no small measure”."
+ },
+ {
+  "id": "en-c2-010",
+  "q": "___ be it from me to criticise.",
+  "options": [
+   "Far",
+   "Long",
+   "Away",
+   "Distant"
+  ],
+  "answer": 0,
+  "why": "„Far be it from me”."
+ },
+ {
+  "id": "en-c2-011",
+  "q": "The report glosses ___ the risks.",
+  "options": [
+   "over",
+   "off",
+   "up to",
+   "across"
+  ],
+  "answer": 0,
+  "why": "„Gloss over”: przemilczeć."
+ },
+ {
+  "id": "en-c2-012",
+  "q": "He took it upon ___ to complain.",
+  "options": [
+   "himself",
+   "his own",
+   "him",
+   "oneself"
+  ],
+  "answer": 0,
+  "why": "„Take it upon oneself”."
+ },
+ {
+  "id": "en-c2-013",
+  "q": "Come what ___, we will finish.",
+  "options": [
+   "may",
+   "might be",
+   "will",
+   "would"
+  ],
+  "answer": 0,
+  "why": "„Come what may”."
+ },
+ {
+  "id": "en-c2-014",
+  "q": "Her argument is riddled ___ errors.",
+  "options": [
+   "with",
+   "of",
+   "by means of",
+   "from"
+  ],
+  "answer": 0,
+  "why": "„Riddled with”."
+ },
+ {
+  "id": "en-c2-015",
+  "q": "They agreed, albeit ___.",
+  "options": [
+   "reluctantly",
+   "reluctant to",
+   "reluctance",
+   "they were reluctant"
+  ],
+  "answer": 0,
+  "why": "„Albeit” + przysłówek."
+ },
+ {
+  "id": "en-c2-016",
+  "q": "The deal is all ___ done.",
+  "options": [
+   "but",
+   "than",
+   "except of",
+   "only"
+  ],
+  "answer": 0,
+  "why": "„All but”: prawie."
+ },
+ {
+  "id": "en-c2-017",
+  "q": "I would sooner you ___ nothing.",
+  "options": [
+   "said",
+   "say",
+   "will say",
+   "to say"
+  ],
+  "answer": 0,
+  "why": "„Would sooner you” + przeszły."
+ },
+ {
+  "id": "en-c2-018",
+  "q": "The evidence does not bear him ___.",
+  "options": [
+   "out",
+   "off",
+   "up to",
+   "through"
+  ],
+  "answer": 0,
+  "why": "„Bear out”: potwierdzać."
+ },
+ {
+  "id": "en-c2-019",
+  "q": "His remarks were beside the ___.",
+  "options": [
+   "point",
+   "matter",
+   "question of",
+   "case"
+  ],
+  "answer": 0,
+  "why": "„Beside the point”: nie na temat."
+ },
+ {
+  "id": "en-c2-020",
+  "q": "___ for your advice, I’d be lost.",
+  "options": [
+   "But",
+   "Except if",
+   "Without of",
+   "Unless"
+  ],
+  "answer": 0,
+  "why": "„But for”: gdyby nie."
+ },
+ {
+  "id": "en-c2-021",
+  "q": "She has an axe to ___.",
+  "options": [
+   "grind",
+   "sharpen",
+   "cut",
+   "swing"
+  ],
+  "answer": 0,
+  "why": "Mieć ukryty interes."
+ },
+ {
+  "id": "en-c2-022",
+  "q": "The plan is fraught ___ difficulty.",
+  "options": [
+   "with",
+   "of",
+   "in",
+   "by"
+  ],
+  "answer": 0,
+  "why": "„Fraught with”."
+ },
+ {
+  "id": "en-c2-023",
+  "q": "Such ___ the noise that we left.",
+  "options": [
+   "was",
+   "were",
+   "did",
+   "had"
+  ],
+  "answer": 0,
+  "why": "„Such was …”."
+ },
+ {
+  "id": "en-c2-024",
+  "q": "He paid lip ___ to reform.",
+  "options": [
+   "service",
+   "speech",
+   "word",
+   "talk"
+  ],
+  "answer": 0,
+  "why": "Puste deklaracje."
+ }
+]

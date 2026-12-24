@@ -1,0 +1,290 @@
+[
+ {
+  "id": "en-c1-001",
+  "q": "Not only ___ late, but he forgot the files.",
+  "options": [
+   "was he",
+   "he was",
+   "he had",
+   "did he be"
+  ],
+  "answer": 0,
+  "why": "Inwersja po „not only”."
+ },
+ {
+  "id": "en-c1-002",
+  "q": "I’d rather you ___ here.",
+  "options": [
+   "didn’t smoke",
+   "don’t smoke",
+   "not smoke",
+   "won’t smoke"
+  ],
+  "answer": 0,
+  "why": "Po „I’d rather you” czas przeszły."
+ },
+ {
+  "id": "en-c1-003",
+  "q": "The plan fell ___ due to lack of funds.",
+  "options": [
+   "through",
+   "off",
+   "out",
+   "away"
+  ],
+  "answer": 0,
+  "why": "„Fall through” to nie dojść do skutku."
+ },
+ {
+  "id": "en-c1-004",
+  "q": "___ the weather, the match went ahead.",
+  "options": [
+   "Despite",
+   "Although",
+   "However",
+   "Even"
+  ],
+  "answer": 0,
+  "why": "„Despite” + rzeczownik."
+ },
+ {
+  "id": "en-c1-005",
+  "q": "Little ___ that we were being watched.",
+  "options": [
+   "did we know",
+   "we knew",
+   "we did know",
+   "knew we"
+  ],
+  "answer": 0,
+  "why": "Inwersja po „little”."
+ },
+ {
+  "id": "en-c1-006",
+  "q": "I wish you ___ interrupting me.",
+  "options": [
+   "would stop",
+   "will stop",
+   "stop",
+   "to stop"
+  ],
+  "answer": 0,
+  "why": "Irytacja: „wish … would”."
+ },
+ {
+  "id": "en-c1-007",
+  "q": "___ had I sat down than the phone rang.",
+  "options": [
+   "No sooner",
+   "Hardly",
+   "Scarcely",
+   "Barely"
+  ],
+  "answer": 0,
+  "why": "„No sooner … than”."
+ },
+ {
+  "id": "en-c1-008",
+  "q": "It is essential that he ___ informed.",
+  "options": [
+   "be",
+   "will be",
+   "being",
+   "to be"
+  ],
+  "answer": 0,
+  "why": "Tryb łączący po „essential that”."
+ },
+ {
+  "id": "en-c1-009",
+  "q": "The new law will come into ___ in May.",
+  "options": [
+   "effect",
+   "affect",
+   "action of",
+   "work"
+  ],
+  "answer": 0,
+  "why": "„Come into effect”: wejść w życie."
+ },
+ {
+  "id": "en-c1-010",
+  "q": "She is by ___ the best candidate.",
+  "options": [
+   "far",
+   "much",
+   "long",
+   "very"
+  ],
+  "answer": 0,
+  "why": "„By far”: zdecydowanie."
+ },
+ {
+  "id": "en-c1-011",
+  "q": "Sales have risen, ___ profits have fallen.",
+  "options": [
+   "whereas",
+   "despite",
+   "owing to",
+   "in spite"
+  ],
+  "answer": 0,
+  "why": "Kontrast: „whereas”."
+ },
+ {
+  "id": "en-c1-012",
+  "q": "He has a tendency ___ exaggerate.",
+  "options": [
+   "to",
+   "of",
+   "for",
+   "in"
+  ],
+  "answer": 0,
+  "why": "„Tendency to”."
+ },
+ {
+  "id": "en-c1-013",
+  "q": "I can’t make ___ what he is saying.",
+  "options": [
+   "out",
+   "off",
+   "up for",
+   "over"
+  ],
+  "answer": 0,
+  "why": "„Make out”: zrozumieć."
+ },
+ {
+  "id": "en-c1-014",
+  "q": "___ he to resign, there would be chaos.",
+  "options": [
+   "Were",
+   "Was",
+   "If",
+   "Would"
+  ],
+  "answer": 0,
+  "why": "Inwersja: „Were he to”."
+ },
+ {
+  "id": "en-c1-015",
+  "q": "The results fell short ___ expectations.",
+  "options": [
+   "of",
+   "from",
+   "to",
+   "than"
+  ],
+  "answer": 0,
+  "why": "„Fall short of”."
+ },
+ {
+  "id": "en-c1-016",
+  "q": "She took his remarks to ___.",
+  "options": [
+   "heart",
+   "mind",
+   "head",
+   "soul"
+  ],
+  "answer": 0,
+  "why": "„Take to heart”: wziąć do siebie."
+ },
+ {
+  "id": "en-c1-017",
+  "q": "We are under no ___ to buy.",
+  "options": [
+   "obligation",
+   "duty of",
+   "force",
+   "need of"
+  ],
+  "answer": 0,
+  "why": "„Under no obligation”."
+ },
+ {
+  "id": "en-c1-018",
+  "q": "Not until later ___ the truth.",
+  "options": [
+   "did I learn",
+   "I learned",
+   "learned I",
+   "I did learn"
+  ],
+  "answer": 0,
+  "why": "Inwersja po „not until”."
+ },
+ {
+  "id": "en-c1-019",
+  "q": "His explanation was far from ___.",
+  "options": [
+   "convincing",
+   "convinced",
+   "convince",
+   "conviction"
+  ],
+  "answer": 0,
+  "why": "„Far from” + przymiotnik."
+ },
+ {
+  "id": "en-c1-020",
+  "q": "The project is well ___ way.",
+  "options": [
+   "under",
+   "on to",
+   "in",
+   "at"
+  ],
+  "answer": 0,
+  "why": "„Under way”: w toku."
+ },
+ {
+  "id": "en-c1-021",
+  "q": "I’m in two ___ about moving.",
+  "options": [
+   "minds",
+   "heads",
+   "thoughts",
+   "brains"
+  ],
+  "answer": 0,
+  "why": "„In two minds”: wahać się."
+ },
+ {
+  "id": "en-c1-022",
+  "q": "He was accused ___ fraud.",
+  "options": [
+   "of",
+   "for",
+   "with",
+   "about"
+  ],
+  "answer": 0,
+  "why": "„Accuse of”."
+ },
+ {
+  "id": "en-c1-023",
+  "q": "___ as it may seem, I agree.",
+  "options": [
+   "Strange",
+   "Strangely",
+   "However strange",
+   "Although strange"
+  ],
+  "answer": 0,
+  "why": "Konstrukcja „Strange as it may seem”."
+ },
+ {
+  "id": "en-c1-024",
+  "q": "They have yet ___ a decision.",
+  "options": [
+   "to make",
+   "making",
+   "made",
+   "make"
+  ],
+  "answer": 0,
+  "why": "„Have yet to”: jeszcze nie."
+ }
+]

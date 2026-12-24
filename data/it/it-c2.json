@@ -1,0 +1,290 @@
+[
+ {
+  "id": "it-c2-001",
+  "q": "Quand’anche lo ___, non cambierei idea.",
+  "options": [
+   "sapessi",
+   "so",
+   "saprò",
+   "sapevo"
+  ],
+  "answer": 0,
+  "why": "„Quand’anche” + congiuntivo imperfetto."
+ },
+ {
+  "id": "it-c2-002",
+  "q": "“Avere le mani bucate” significa:",
+  "options": [
+   "być rozrzutnym",
+   "być niezdarnym",
+   "być chorym",
+   "być skąpym"
+  ],
+  "answer": 0,
+  "why": "Idiom o wydawaniu pieniędzy."
+ },
+ {
+  "id": "it-c2-003",
+  "q": "Dante ___ a Firenze nel 1265.",
+  "options": [
+   "nacque",
+   "nasceva",
+   "nascerebbe",
+   "nascesse"
+  ],
+  "answer": 0,
+  "why": "Passato remoto."
+ },
+ {
+  "id": "it-c2-004",
+  "q": "Il ministro ___ dimesso, secondo alcune fonti.",
+  "options": [
+   "si sarebbe",
+   "si fosse",
+   "si sia stato",
+   "sarebbe stato"
+  ],
+  "answer": 0,
+  "why": "Condizionale: informacja niepotwierdzona."
+ },
+ {
+  "id": "it-c2-005",
+  "q": "___ che sia, non mi interessa.",
+  "options": [
+   "Comunque",
+   "Dovunque",
+   "Quantunque",
+   "Chiunque sia mai"
+  ],
+  "answer": 0,
+  "why": "„Comunque sia”: tak czy owak."
+ },
+ {
+  "id": "it-c2-006",
+  "q": "“Menare il can per l’aia” significa:",
+  "options": [
+   "owijać w bawełnę",
+   "wyprowadzać psa",
+   "pracować w polu",
+   "kłócić się"
+  ],
+  "answer": 0,
+  "why": "Idiom o zwlekaniu."
+ },
+ {
+  "id": "it-c2-007",
+  "q": "Passato remoto di “cuocere” (io):",
+  "options": [
+   "cossi",
+   "cuocei",
+   "cuocetti",
+   "cotto"
+  ],
+  "answer": 0,
+  "why": "Forma nieregularna."
+ },
+ {
+  "id": "it-c2-008",
+  "q": "Gliene ho dette di tutti i ___.",
+  "options": [
+   "colori",
+   "modi",
+   "tipi di",
+   "toni di"
+  ],
+  "answer": 0,
+  "why": "Idiom: nagadać komuś."
+ },
+ {
+  "id": "it-c2-009",
+  "q": "“Fare orecchie da mercante” to:",
+  "options": [
+   "udawać, że się nie słyszy",
+   "dobrze handlować",
+   "podsłuchiwać",
+   "chwalić się"
+  ],
+  "answer": 0,
+  "why": "Idiom o ignorowaniu."
+ },
+ {
+  "id": "it-c2-010",
+  "q": "Il suo discorso non fa una ___.",
+  "options": [
+   "grinza",
+   "piega di meno",
+   "riga",
+   "macchia di"
+  ],
+  "answer": 0,
+  "why": "„Non fare una grinza”: być bez zarzutu."
+ },
+ {
+  "id": "it-c2-011",
+  "q": "“Ancorché” significa:",
+  "options": [
+   "chociaż",
+   "ponieważ",
+   "zanim",
+   "żeby"
+  ],
+  "answer": 0,
+  "why": "Spójnik literacki."
+ },
+ {
+  "id": "it-c2-012",
+  "q": "Qualora ___ problemi, chiamateci.",
+  "options": [
+   "sorgessero",
+   "sorgono",
+   "sorgeranno",
+   "sorsero"
+  ],
+  "answer": 0,
+  "why": "„Qualora” + congiuntivo."
+ },
+ {
+  "id": "it-c2-013",
+  "q": "“Prendere lucciole per lanterne” to:",
+  "options": [
+   "grubo się pomylić",
+   "oświetlać drogę",
+   "łapać owady",
+   "marzyć"
+  ],
+  "answer": 0,
+  "why": "Idiom o pomyłce."
+ },
+ {
+  "id": "it-c2-014",
+  "q": "Plurale di “il braccio” (del corpo):",
+  "options": [
+   "le braccia",
+   "i bracci",
+   "le braccie",
+   "i braccia"
+  ],
+  "answer": 0,
+  "why": "Rodzaj zmienia się w liczbie mnogiej."
+ },
+ {
+  "id": "it-c2-015",
+  "q": "“Nondimeno” significa:",
+  "options": [
+   "niemniej jednak",
+   "tym bardziej",
+   "co najmniej",
+   "nie inaczej"
+  ],
+  "answer": 0,
+  "why": "Spójnik przeciwstawny."
+ },
+ {
+  "id": "it-c2-016",
+  "q": "Non ha mosso un ___ per aiutarmi.",
+  "options": [
+   "dito",
+   "piede",
+   "capello",
+   "braccio"
+  ],
+  "answer": 0,
+  "why": "Nie kiwnąć palcem."
+ },
+ {
+  "id": "it-c2-017",
+  "q": "“Essere in vena” significa:",
+  "options": [
+   "mieć nastrój",
+   "być chorym",
+   "być próżnym",
+   "być zmęczonym"
+  ],
+  "answer": 0,
+  "why": "Idiom o dyspozycji."
+ },
+ {
+  "id": "it-c2-018",
+  "q": "Sia detto ___ inciso, hai ragione.",
+  "options": [
+   "per",
+   "di",
+   "a",
+   "con"
+  ],
+  "answer": 0,
+  "why": "„Per inciso”: nawiasem mówiąc."
+ },
+ {
+  "id": "it-c2-019",
+  "q": "“Ergo” significa:",
+  "options": [
+   "zatem",
+   "jednak",
+   "mimo to",
+   "zanim"
+  ],
+  "answer": 0,
+  "why": "Wniosek."
+ },
+ {
+  "id": "it-c2-020",
+  "q": "“Tirare le cuoia” significa:",
+  "options": [
+   "umrzeć",
+   "garbować skórę",
+   "ciężko pracować",
+   "kłamać"
+  ],
+  "answer": 0,
+  "why": "Potoczny eufemizm."
+ },
+ {
+  "id": "it-c2-021",
+  "q": "A ___ di logica, è impossibile.",
+  "options": [
+   "rigor",
+   "forza",
+   "regola di",
+   "norma di"
+  ],
+  "answer": 0,
+  "why": "„A rigor di logica”."
+ },
+ {
+  "id": "it-c2-022",
+  "q": "“Sbarcare il lunario” to:",
+  "options": [
+   "wiązać koniec z końcem",
+   "lecieć na Księżyc",
+   "schodzić ze statku",
+   "czytać horoskop"
+  ],
+  "answer": 0,
+  "why": "Idiom o biedzie."
+ },
+ {
+  "id": "it-c2-023",
+  "q": "Il participio passato di “redigere”:",
+  "options": [
+   "redatto",
+   "redigato",
+   "redetto",
+   "redigiuto"
+  ],
+  "answer": 0,
+  "why": "Forma nieregularna."
+ },
+ {
+  "id": "it-c2-024",
+  "q": "“Alla stregua di” significa:",
+  "options": [
+   "na równi z",
+   "z powodu",
+   "wbrew",
+   "obok"
+  ],
+  "answer": 0,
+  "why": "Porównanie."
+ }
+]

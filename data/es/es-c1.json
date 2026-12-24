@@ -1,0 +1,290 @@
+[
+ {
+  "id": "es-c1-001",
+  "q": "Si me lo hubieras dicho, ___ ido.",
+  "options": [
+   "habría",
+   "hubiera sido",
+   "habré",
+   "he"
+  ],
+  "answer": 0,
+  "why": "Condicional compuesto."
+ },
+ {
+  "id": "es-c1-002",
+  "q": "Por mucho que ___, no lo conseguirá.",
+  "options": [
+   "insista",
+   "insiste",
+   "insistirá",
+   "insistía"
+  ],
+  "answer": 0,
+  "why": "„Por mucho que” + subjuntivo."
+ },
+ {
+  "id": "es-c1-003",
+  "q": "“Tomar el pelo” significa:",
+  "options": [
+   "nabierać kogoś",
+   "strzyc kogoś",
+   "czesać się",
+   "złościć się"
+  ],
+  "answer": 0,
+  "why": "Idiom o żartowaniu z kogoś."
+ },
+ {
+  "id": "es-c1-004",
+  "q": "Se marchó sin que nadie lo ___.",
+  "options": [
+   "notara",
+   "notó",
+   "nota",
+   "notaría"
+  ],
+  "answer": 0,
+  "why": "Po „sin que” subjuntivo."
+ },
+ {
+  "id": "es-c1-005",
+  "q": "No sabía que ___ tan tarde.",
+  "options": [
+   "fuera",
+   "sea",
+   "será",
+   "es"
+  ],
+  "answer": 0,
+  "why": "Imperfecto de subjuntivo."
+ },
+ {
+  "id": "es-c1-006",
+  "q": "Ojalá ___ podido ir.",
+  "options": [
+   "hubiera",
+   "habría",
+   "he",
+   "había"
+  ],
+  "answer": 0,
+  "why": "„Ojalá” o przeszłości."
+ },
+ {
+  "id": "es-c1-007",
+  "q": "Con tal de que ___ a tiempo, vale.",
+  "options": [
+   "llegues",
+   "llegas",
+   "llegarás",
+   "llegar"
+  ],
+  "answer": 0,
+  "why": "„Con tal de que” + subjuntivo."
+ },
+ {
+  "id": "es-c1-008",
+  "q": "Es la mejor película que ___ visto.",
+  "options": [
+   "he",
+   "haya de",
+   "habría",
+   "hube de"
+  ],
+  "answer": 0,
+  "why": "Stwierdzony fakt: indicativo."
+ },
+ {
+  "id": "es-c1-009",
+  "q": "La ley entra en ___ el lunes.",
+  "options": [
+   "vigor",
+   "fuerza",
+   "acción",
+   "marcha de"
+  ],
+  "answer": 0,
+  "why": "„Entrar en vigor”."
+ },
+ {
+  "id": "es-c1-010",
+  "q": "“Echar de menos” significa:",
+  "options": [
+   "tęsknić",
+   "wyrzucać",
+   "oszczędzać",
+   "lekceważyć"
+  ],
+  "answer": 0,
+  "why": "Częsty idiom."
+ },
+ {
+  "id": "es-c1-011",
+  "q": "No es que no ___, es que no puedo.",
+  "options": [
+   "quiera",
+   "quiero",
+   "querré",
+   "querría"
+  ],
+  "answer": 0,
+  "why": "„No es que” + subjuntivo."
+ },
+ {
+  "id": "es-c1-012",
+  "q": "Se comportó como si nada ___ pasado.",
+  "options": [
+   "hubiera",
+   "había",
+   "habrá",
+   "ha"
+  ],
+  "answer": 0,
+  "why": "„Como si” + pluscuamperfecto."
+ },
+ {
+  "id": "es-c1-013",
+  "q": "“Estar sin blanca” significa:",
+  "options": [
+   "nie mieć pieniędzy",
+   "być opalonym",
+   "być bez prania",
+   "być niewinnym"
+  ],
+  "answer": 0,
+  "why": "Idiom o braku gotówki."
+ },
+ {
+  "id": "es-c1-014",
+  "q": "Por más que ___, no lo entiende.",
+  "options": [
+   "se esfuerce",
+   "se esforzará",
+   "esforzarse",
+   "se esforzó si"
+  ],
+  "answer": 0,
+  "why": "„Por más que” + subjuntivo."
+ },
+ {
+  "id": "es-c1-015",
+  "q": "“Sin embargo” significa:",
+  "options": [
+   "jednak",
+   "bez zakazu",
+   "natychmiast",
+   "w końcu"
+  ],
+  "answer": 0,
+  "why": "Spójnik przeciwstawny."
+ },
+ {
+  "id": "es-c1-016",
+  "q": "La reunión ha sido ___ al viernes.",
+  "options": [
+   "aplazada",
+   "aplazado",
+   "aplazar",
+   "aplazando"
+  ],
+  "answer": 0,
+  "why": "Zgoda rodzaju."
+ },
+ {
+  "id": "es-c1-017",
+  "q": "Me pregunto quién ___ sido.",
+  "options": [
+   "habrá",
+   "habría de ser",
+   "haya a",
+   "hubo de ser que"
+  ],
+  "answer": 0,
+  "why": "Futuro jako przypuszczenie."
+ },
+ {
+  "id": "es-c1-018",
+  "q": "Se fue sin ___ adiós.",
+  "options": [
+   "decir",
+   "diciendo",
+   "dicho",
+   "diga"
+  ],
+  "answer": 0,
+  "why": "„Sin” + bezokolicznik."
+ },
+ {
+  "id": "es-c1-019",
+  "q": "“Dar en el clavo” significa:",
+  "options": [
+   "trafić w sedno",
+   "zranić się",
+   "naprawiać",
+   "uderzyć kogoś"
+  ],
+  "answer": 0,
+  "why": "Idiom o trafności."
+ },
+ {
+  "id": "es-c1-020",
+  "q": "De ___ sabido, te habría llamado.",
+  "options": [
+   "haberlo",
+   "habiéndolo",
+   "haber de",
+   "hubiera"
+  ],
+  "answer": 0,
+  "why": "„De” + bezokolicznik."
+ },
+ {
+  "id": "es-c1-021",
+  "q": "No bien ___, sonó el teléfono.",
+  "options": [
+   "había entrado",
+   "entrara",
+   "entre",
+   "entraría"
+  ],
+  "answer": 0,
+  "why": "„No bien”: ledwie."
+ },
+ {
+  "id": "es-c1-022",
+  "q": "El problema, ___ solución ignoro, es grave.",
+  "options": [
+   "cuya",
+   "cuyo",
+   "que su",
+   "la cual su"
+  ],
+  "answer": 0,
+  "why": "„Cuya” zgadza się z „solución”."
+ },
+ {
+  "id": "es-c1-023",
+  "q": "“A duras penas” significa:",
+  "options": [
+   "z trudem",
+   "za karę",
+   "ze smutkiem",
+   "surowo"
+  ],
+  "answer": 0,
+  "why": "Wyrażenie przysłówkowe."
+ },
+ {
+  "id": "es-c1-024",
+  "q": "Si hubiera salido ayer, ahora ___ allí.",
+  "options": [
+   "estaría",
+   "estaré",
+   "estuve",
+   "estaba ayer"
+  ],
+  "answer": 0,
+  "why": "Mieszany okres warunkowy."
+ }
+]
