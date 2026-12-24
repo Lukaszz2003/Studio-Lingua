@@ -1,6 +1,3 @@
-t
-App
- · JS
 import { read, write, shuffle, progress, pickSet, record, global, day, streak, hash } from './storage.js';
 import { loadBank, translate, speak, correct } from './api.js';
 const $ = s => document.querySelector(s), app = $('#app');
@@ -22,7 +19,7 @@ const box = (className, ...kids) => el('div', { className }, ...kids);
 const text = (tag, t, className = '') => el(tag, { textContent: t, className });
 const tile = (value, label) => box('tile', text('strong', value), text('span', label));
 const meter = (value, max) => el('progress', { value, max: max || 1 });
- 
+
 async function overview() {
   return Promise.all(Object.keys(LANGS).map(async id => {
     const bank = await loadBank(id, level), p = progress(key(id));
@@ -96,7 +93,7 @@ function profile() {
 }
 const leave = () => !set || !(set.i || set.touched) || confirm('Przerwać zestaw? Udzielone odpowiedzi zostaną zapisane.');
 function choose(l, v) { lang = l; level = v; $('#lang').value = l; $('#level').value = v; write('last', { lang, level }); document.body.dataset.lang = l; }
- 
+
 async function start(only) {
   const t = ++ticket, bank = (await loadBank(lang, level)).filter(q => mode === 'all' || (q.type || 'choice') === mode); if (t !== ticket) return;
   if (!bank.length) return view(el('h2', { textContent: 'Ten poziom nie ma jeszcze pytań' }), btn('Wróć i wybierz A1', home, 'primary'));
@@ -109,7 +106,7 @@ async function start(only) {
   }
   set = { list, i: 0, ok: 0, streak: 0, missed: [] }; question();
 }
- 
+
 function question() {
   const { list, i } = set, q = list[i], right = q.options[q.answer];
   const bar = el('div', { className: 'bar', ariaLabel: `Pytanie ${i + 1} z ${list.length}` }, ...list.map((_, n) => el('b', { className: n < i ? (set.missed.includes(list[n]) ? 'bad' : 'good') : n === i ? 'now' : '' })));
@@ -156,7 +153,7 @@ function summary() {
   view(el('h2', { textContent: `Wynik: ${ok} z ${list.length}` }), el('p', { textContent: missed.length ? 'Błędne odpowiedzi możesz od razu powtórzyć.' : 'Cały zestaw bezbłędnie. Świetna robota.' }),
     btn('Następny zestaw', () => start(), 'primary'), ...(missed.length ? [btn('Powtórz błędne', () => start(missed))] : []), btn('Zmień poziom lub język', home));
 }
- 
+
 $('#lang').append(...Object.entries(LANGS).map(([v, t]) => new Option(t, v)));
 $('#level').append(...LEVELS.map(v => new Option(v.toUpperCase(), v)));
 $('#lang').onchange = $('#level').onchange = () => { if (!leave()) { $('#lang').value = lang; $('#level').value = level; return; } choose($('#lang').value, $('#level').value); home(); };
@@ -172,4 +169,3 @@ addEventListener('keydown', e => {
   if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') $('.next')?.click();
 });
 choose(lang, level); chip(); home();
- 
