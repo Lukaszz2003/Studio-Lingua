@@ -10,11 +10,28 @@ const view = (...nodes) => { const draw = () => { app.replaceChildren(...nodes);
 const who = () => (global('users') || []).find(u => u.id === global('user'));
 const chip = () => { $('#who').textContent = who()?.name || 'Zaloguj'; };
 const ART = {
-  en: '<path d="M40 110V40h24v70M44 40l8-28 8 28M70 110V70h50v40M82 110V85m14 25V85m14 25V85"/><circle cx="52" cy="54" r="8"/>',
-  it: '<path d="M15 110V50q60-30 110 0v60M15 72q55-20 110 0M30 110V90q8-14 16 0v20M62 110V86q8-14 16 0v20M94 110V90q8-14 16 0v20"/>',
-  es: '<circle cx="105" cy="32" r="16"/><path d="M20 110V55h70v55M30 110V85q10-18 20 0v25M60 110V85q10-18 20 0v25M20 55l8-20 8 20m38 0 8-20 8 20"/>' };
-const PLACE = { en: 'Londyn', it: 'Rzym', es: 'Sewilla' }, HELLO = { en: 'Hello!', it: 'Ciao!', es: '¡Hola!' };
-const art = id => el('span', { className: 'art', innerHTML: `<svg viewBox="0 0 140 120" aria-hidden="true">${ART[id]}</svg>` });
+  en: '<path pathLength="1" d="M2 92H138M28 92V30h18v62M94 92V30h18v62M28 30l9-18 9 18M94 30l9-18 9 18M46 42h48M46 50h48M2 80Q20 72 28 40M138 80Q120 72 112 40M46 50Q70 100 94 50M34 92V76q3-7 6 0v16M100 92V76q3-7 6 0v16M2 106q12-7 24 0t24 0t24 0t24 0t24 0t18 0"/>',
+  it: '<path pathLength="1" d="M8 108H134M12 108V40Q45 14 88 22L92 36l12 2 4 16 18 6v48M12 62q58-20 114 2M12 85q58-16 114 1M20 56v-9q5-7 10 0v7M40 52v-10q5-7 10 0v9M62 51v-10q5-7 10 0v10M20 80v-10q5-7 10 0v8M40 76v-10q5-7 10 0v9M62 75v-10q5-7 10 0v10M86 77V67q5-7 10 0v12M20 108V94q5-8 10 0v14M40 108V93q5-8 10 0v15M62 108V92q5-8 10 0v16M86 108V93q5-8 10 0v15M108 108V95q5-8 10 0v13"/>',
+  es: '<path pathLength="1" d="M4 108H136M10 108V48h120v60M10 56h120M48 48V30h44v18M46 30l24-14 24 14M58 108V76q12-20 24 0v32M32 108V80q8-14 16 0v28M92 108V80q8-14 16 0v28M15 108V80h11v28M114 108V80h11v28M29 56v52M54 56v52M86 56v52M111 56v52M20 48v-8M120 48v-8M58 48V36M82 48V36M70 16v-8"/>' };
+const PLACE = { en: 'Londyn', it: 'Rzym', es: 'Madryt' }, HELLO = { en: 'Hello!', it: 'Ciao!', es: '¡Hola!' };
+const art = id => el('span', { className: 'art', innerHTML: `<svg viewBox="0 0 140 120" aria-hidden="true"><filter id="crayon" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/></filter><g filter="url(#crayon)"><g class="wax">${ART[id]}</g><g class="lead" transform="translate(1.2 .8)">${ART[id]}</g></g></svg>` });
+const PLANE = '<svg viewBox="-24 -16 52 32"><path d="M-22 -14L26 0L-22 14L-12 0ZM-12 0H26"/></svg>';
+const MAP = '<svg viewBox="0 0 900 230" aria-hidden="true"><path id="route" d="M60 80C200 -10 300 220 450 140S700 10 840 170"/><circle cx="60" cy="80" r="8"/><circle cx="450" cy="140" r="8"/><circle cx="840" cy="170" r="8"/><text x="28" y="118">Londyn</text><text x="424" y="182">Rzym</text><text x="800" y="212">Madryt</text><g class="plane"><path d="M-22 -14L26 0L-22 14L-12 0ZM-12 0H26"/></g></svg>';
+const fly = n => { for (let k = 0; k < n; k++) { const p = document.createElement('span'); p.className = 'fly'; p.innerHTML = PLANE; p.style.top = `${20 + Math.random() * 60}vh`; p.style.animationDelay = `${k * 0.18}s`; document.body.append(p); setTimeout(() => p.remove(), 3500); } };
+const flight = map => {
+  let shown = false;
+  const step = time => {
+    if (map.isConnected) {
+      shown = true;
+      const route = map.querySelector('#route'), d = (time / 10000 % 1) * route.getTotalLength();
+      const p = route.getPointAtLength(d), q = route.getPointAtLength(d + 2);
+      map.querySelector('.plane').setAttribute('transform', `translate(${p.x} ${p.y}) rotate(${Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI})`);
+    } else if (shown) return;
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+  return map;
+};
 const box = (className, ...kids) => el('div', { className }, ...kids);
 const text = (tag, t, className = '') => el(tag, { textContent: t, className });
 const tile = (value, label) => box('tile', text('strong', value), text('span', label));
@@ -43,7 +60,7 @@ async function home() {
   const tasks = [[today >= goal, `Odpowiedz dziś na ${goal} zadań (${today}/${goal})`], [read('history', []).some(h => h.d === day()), 'Ukończ dziś jeden zestaw'], [streak() >= 3, `Ucz się 3 dni z rzędu (${Math.min(3, streak())}/3)`]]
     .map(([ok, label]) => text('li', `${ok ? '✅' : '⬜'} ${label}`));
   const section = (id, title, ...kids) => el('section', { id }, text('h2', title), ...kids);
-  view(hero, section('jezyki', 'Języki', box('cards', ...cards)), section('cwiczenia', 'Ćwiczenia', box('tiles', ...types)),
+  view(hero, flight(el('div', { className: 'map', innerHTML: MAP })), section('jezyki', 'Języki', box('cards', ...cards)), section('cwiczenia', 'Ćwiczenia', box('tiles', ...types)),
     section('zadania', 'Zadania', el('ul', { className: 'panel tasks' }, ...tasks), box('tiles', tile(streak(), 'dni z rzędu'), tile(s.n, 'odpowiedzi'), tile(s.n ? Math.round(100 * s.ok / s.n) + '%' : '0%', 'trafność'), tile(read('done', read('history', []).length), 'ukończone zestawy'))));
 }
 function page(kind) {
@@ -117,7 +134,8 @@ function question() {
     answered = true; set.touched = true; record(key(), q.id, ok);
     const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + 1 });
     const s = read('stats', { n: 0, ok: 0 }); write('stats', { n: s.n + 1, ok: s.ok + ok });
-    if (ok) { set.ok++; set.streak++; } else { set.streak = 0; set.missed.push(q); }
+    feedback.className = ok ? 'won' : 'lost';
+    if (ok) { fly(1); set.ok++; set.streak++; } else { set.streak = 0; set.missed.push(q); }
     const next = btn(i + 1 < list.length ? 'Dalej' : 'Zobacz wynik', () => { set.i++; set.i < set.list.length ? question() : summary(); }, 'primary next');
     feedback.append(text('p', ok ? `Dobrze. ${q.type === 'type' && right.includes('/') ? 'Poprawne są: ' + right.split('/').join(', ') + '.' : q.why}` : `Nie tym razem. Poprawnie: ${right}. ${q.why}`), ...(q.type ? [btn('Posłuchaj', () => speak(said, lang))] : []), next); next.focus();
   };
@@ -148,6 +166,7 @@ function question() {
 }
 function summary() {
   const { list, ok, missed } = set; set = null;
+  fly(ok === list.length ? 12 : 4);
   write('done', read('done', read('history', []).length) + 1);
   write('history', [...read('history', []), { d: day(), lang, level, ok, n: list.length }].slice(-100));
   view(el('h2', { textContent: `Wynik: ${ok} z ${list.length}` }), el('p', { textContent: missed.length ? 'Błędne odpowiedzi możesz od razu powtórzyć.' : 'Cały zestaw bezbłędnie. Świetna robota.' }),
