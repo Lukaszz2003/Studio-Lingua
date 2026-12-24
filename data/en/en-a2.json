@@ -1,0 +1,290 @@
+[
+ {
+  "id": "en-a2-001",
+  "q": "Yesterday we ___ a film.",
+  "options": [
+   "watched",
+   "watch",
+   "watching",
+   "watches"
+  ],
+  "answer": 0,
+  "why": "„Yesterday” wymaga Past Simple."
+ },
+ {
+  "id": "en-a2-002",
+  "q": "This bag is ___ than that one.",
+  "options": [
+   "cheaper",
+   "cheap",
+   "cheapest",
+   "more cheap"
+  ],
+  "answer": 0,
+  "why": "Krótkie przymiotniki: końcówka -er."
+ },
+ {
+  "id": "en-a2-003",
+  "q": "I ___ visit Rome next summer.",
+  "options": [
+   "am going to",
+   "going to",
+   "am go to",
+   "will to"
+  ],
+  "answer": 0,
+  "why": "Plany: „be going to”."
+ },
+ {
+  "id": "en-a2-004",
+  "q": "You ___ smoke here. It is forbidden.",
+  "options": [
+   "mustn’t",
+   "needn’t",
+   "don’t have",
+   "couldn’t"
+  ],
+  "answer": 0,
+  "why": "Zakaz: „mustn’t”."
+ },
+ {
+  "id": "en-a2-005",
+  "q": "She ___ TV when I called.",
+  "options": [
+   "was watching",
+   "watches",
+   "is watching",
+   "has watch"
+  ],
+  "answer": 0,
+  "why": "Czynność trwająca w przeszłości: Past Continuous."
+ },
+ {
+  "id": "en-a2-006",
+  "q": "I have ___ been to Paris.",
+  "options": [
+   "never",
+   "ever not",
+   "yet",
+   "already not"
+  ],
+  "answer": 0,
+  "why": "„Never” z Present Perfect: nigdy."
+ },
+ {
+  "id": "en-a2-007",
+  "q": "We didn’t ___ to the party.",
+  "options": [
+   "go",
+   "went",
+   "gone",
+   "going"
+  ],
+  "answer": 0,
+  "why": "Po „didn’t” forma podstawowa."
+ },
+ {
+  "id": "en-a2-008",
+  "q": "There isn’t ___ milk in the fridge.",
+  "options": [
+   "any",
+   "some",
+   "many",
+   "a"
+  ],
+  "answer": 0,
+  "why": "W przeczeniu: „any”."
+ },
+ {
+  "id": "en-a2-009",
+  "q": "This is the ___ day of my life.",
+  "options": [
+   "best",
+   "better",
+   "goodest",
+   "most good"
+  ],
+  "answer": 0,
+  "why": "Stopień najwyższy od „good”."
+ },
+ {
+  "id": "en-a2-010",
+  "q": "How ___ apples do you need?",
+  "options": [
+   "many",
+   "much",
+   "long",
+   "lot"
+  ],
+  "answer": 0,
+  "why": "Rzeczowniki policzalne: „many”."
+ },
+ {
+  "id": "en-a2-011",
+  "q": "Look at the clouds! It ___ rain.",
+  "options": [
+   "is going to",
+   "goes to",
+   "will to",
+   "is go to"
+  ],
+  "answer": 0,
+  "why": "Przewidywanie z widocznych oznak."
+ },
+ {
+  "id": "en-a2-012",
+  "q": "He is interested ___ history.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "answer": 0,
+  "why": "„Interested in”."
+ },
+ {
+  "id": "en-a2-013",
+  "q": "You ___ see a doctor.",
+  "options": [
+   "should",
+   "should to",
+   "ought",
+   "must to"
+  ],
+  "answer": 0,
+  "why": "Rada: „should” + czasownik."
+ },
+ {
+  "id": "en-a2-014",
+  "q": "I’d like ___ a table for two.",
+  "options": [
+   "to book",
+   "booking",
+   "book",
+   "booked"
+  ],
+  "answer": 0,
+  "why": "„Would like to” + czasownik."
+ },
+ {
+  "id": "en-a2-015",
+  "q": "She drives very ___.",
+  "options": [
+   "carefully",
+   "careful",
+   "care",
+   "carefuller"
+  ],
+  "answer": 0,
+  "why": "Przysłówek opisuje czasownik."
+ },
+ {
+  "id": "en-a2-016",
+  "q": "This book is ___. It’s on my desk.",
+  "options": [
+   "mine",
+   "my",
+   "me",
+   "I"
+  ],
+  "answer": 0,
+  "why": "Zaimek dzierżawczy bez rzeczownika."
+ },
+ {
+  "id": "en-a2-017",
+  "q": "Have you finished your homework ___?",
+  "options": [
+   "yet",
+   "ever",
+   "since",
+   "ago"
+  ],
+  "answer": 0,
+  "why": "„Yet” w pytaniu: już."
+ },
+ {
+  "id": "en-a2-018",
+  "q": "I met him two years ___.",
+  "options": [
+   "ago",
+   "before now",
+   "since",
+   "for"
+  ],
+  "answer": 0,
+  "why": "„Ago”: temu."
+ },
+ {
+  "id": "en-a2-019",
+  "q": "We have to ___ up early tomorrow.",
+  "options": [
+   "get",
+   "make",
+   "do",
+   "go"
+  ],
+  "answer": 0,
+  "why": "„Get up” to wstać."
+ },
+ {
+  "id": "en-a2-020",
+  "q": "My bag is too heavy. I can’t ___ it.",
+  "options": [
+   "carry",
+   "wear",
+   "bring up",
+   "dress"
+  ],
+  "answer": 0,
+  "why": "„Carry” to nieść."
+ },
+ {
+  "id": "en-a2-021",
+  "q": "The film was so ___ that I fell asleep.",
+  "options": [
+   "boring",
+   "bored",
+   "bore",
+   "boredom"
+  ],
+  "answer": 0,
+  "why": "„-ing” opisuje rzecz, która nudzi."
+ },
+ {
+  "id": "en-a2-022",
+  "q": "___ you ever eaten sushi?",
+  "options": [
+   "Have",
+   "Did",
+   "Are",
+   "Do"
+  ],
+  "answer": 0,
+  "why": "Present Perfect: „Have you ever”."
+ },
+ {
+  "id": "en-a2-023",
+  "q": "She is the woman ___ lives next door.",
+  "options": [
+   "who",
+   "which",
+   "whose",
+   "where"
+  ],
+  "answer": 0,
+  "why": "„Who” odnosi się do osób."
+ },
+ {
+  "id": "en-a2-024",
+  "q": "If you heat ice, it ___.",
+  "options": [
+   "melts",
+   "melted",
+   "would melt",
+   "melting"
+  ],
+  "answer": 0,
+  "why": "Zerowy tryb warunkowy."
+ }
+]

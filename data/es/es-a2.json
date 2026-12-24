@@ -1,0 +1,290 @@
+[
+ {
+  "id": "es-a2-001",
+  "q": "Ayer ___ al cine.",
+  "options": [
+   "fui",
+   "voy",
+   "iré",
+   "vaya"
+  ],
+  "answer": 0,
+  "why": "Pretérito indefinido od „ir”."
+ },
+ {
+  "id": "es-a2-002",
+  "q": "Ahora estoy ___ un libro.",
+  "options": [
+   "leyendo",
+   "leído",
+   "leer",
+   "leo"
+  ],
+  "answer": 0,
+  "why": "„Estar” + gerundio."
+ },
+ {
+  "id": "es-a2-003",
+  "q": "Madrid es ___ grande que Toledo.",
+  "options": [
+   "más",
+   "muy",
+   "mucho",
+   "tan"
+  ],
+  "answer": 0,
+  "why": "„Más … que”."
+ },
+ {
+  "id": "es-a2-004",
+  "q": "Hoy me ___ la cabeza.",
+  "options": [
+   "duele",
+   "duelo",
+   "duelen",
+   "dolor"
+  ],
+  "answer": 0,
+  "why": "Jak „gustar”: „me duele”."
+ },
+ {
+  "id": "es-a2-005",
+  "q": "Mientras yo ___, sonó el teléfono.",
+  "options": [
+   "dormía",
+   "dormí",
+   "duermo",
+   "dormiré"
+  ],
+  "answer": 0,
+  "why": "Tło w przeszłości: imperfecto."
+ },
+ {
+  "id": "es-a2-006",
+  "q": "Hoy ___ mucho.",
+  "options": [
+   "he trabajado",
+   "trabajaba antes",
+   "trabajaré ayer",
+   "trabaje"
+  ],
+  "answer": 0,
+  "why": "„Hoy” często łączy się z pretérito perfecto."
+ },
+ {
+  "id": "es-a2-007",
+  "q": "El año pasado ___ a México.",
+  "options": [
+   "viajamos",
+   "viajaremos",
+   "viajemos",
+   "viajaríamos"
+  ],
+  "answer": 0,
+  "why": "Zamknięta przeszłość: indefinido."
+ },
+ {
+  "id": "es-a2-008",
+  "q": "Mañana ___ a llover.",
+  "options": [
+   "va",
+   "voy",
+   "van",
+   "vas"
+  ],
+  "answer": 0,
+  "why": "„Ir a” + bezokolicznik."
+ },
+ {
+  "id": "es-a2-009",
+  "q": "A mis padres ___ gusta viajar.",
+  "options": [
+   "les",
+   "le",
+   "los",
+   "se"
+  ],
+  "answer": 0,
+  "why": "Osoby w liczbie mnogiej: „les”."
+ },
+ {
+  "id": "es-a2-010",
+  "q": "Me levanto ___ las siete.",
+  "options": [
+   "a",
+   "en",
+   "de",
+   "por"
+  ],
+  "answer": 0,
+  "why": "Godzina: „a las”."
+ },
+ {
+  "id": "es-a2-011",
+  "q": "Hace dos años ___ estudio español.",
+  "options": [
+   "que",
+   "de",
+   "desde",
+   "para"
+  ],
+  "answer": 0,
+  "why": "„Hace … que”: od."
+ },
+ {
+  "id": "es-a2-012",
+  "q": "No hay ___ en la nevera.",
+  "options": [
+   "nada",
+   "algo",
+   "nadie",
+   "alguien"
+  ],
+  "answer": 0,
+  "why": "„Nada” o rzeczach."
+ },
+ {
+  "id": "es-a2-013",
+  "q": "¿Tienes ___ pregunta?",
+  "options": [
+   "alguna",
+   "algún",
+   "ninguno",
+   "algo"
+  ],
+  "answer": 0,
+  "why": "„Pregunta” jest rodzaju żeńskiego."
+ },
+ {
+  "id": "es-a2-014",
+  "q": "Este coche es ___ rápido como aquel.",
+  "options": [
+   "tan",
+   "tanto",
+   "más",
+   "muy"
+  ],
+  "answer": 0,
+  "why": "Porównanie: „tan … como”."
+ },
+ {
+  "id": "es-a2-015",
+  "q": "Por favor, ___ la puerta. (tú)",
+  "options": [
+   "cierra",
+   "cierras",
+   "cerrar",
+   "cerrado"
+  ],
+  "answer": 0,
+  "why": "Tryb rozkazujący dla „tú”."
+ },
+ {
+  "id": "es-a2-016",
+  "q": "Madrid ___ en el centro de España.",
+  "options": [
+   "está",
+   "es",
+   "hay",
+   "son"
+  ],
+  "answer": 0,
+  "why": "Położenie: „estar”."
+ },
+ {
+  "id": "es-a2-017",
+  "q": "Cerca de mi casa ___ un parque.",
+  "options": [
+   "hay",
+   "está",
+   "es",
+   "son"
+  ],
+  "answer": 0,
+  "why": "Istnienie: „hay”."
+ },
+ {
+  "id": "es-a2-018",
+  "q": "Antes ___ mucho café.",
+  "options": [
+   "tomaba",
+   "tomaré",
+   "tome",
+   "tomaría ayer"
+  ],
+  "answer": 0,
+  "why": "Dawny zwyczaj: imperfecto."
+ },
+ {
+  "id": "es-a2-019",
+  "q": "Voy a Barcelona ___ tren.",
+  "options": [
+   "en",
+   "con",
+   "a",
+   "de"
+  ],
+  "answer": 0,
+  "why": "Środek transportu: „en tren”."
+ },
+ {
+  "id": "es-a2-020",
+  "q": "Gracias ___ tu ayuda.",
+  "options": [
+   "por",
+   "para",
+   "a",
+   "de"
+  ],
+  "answer": 0,
+  "why": "„Gracias por”."
+ },
+ {
+  "id": "es-a2-021",
+  "q": "¿Las llaves? ___ he dejado en la mesa.",
+  "options": [
+   "Las",
+   "Los",
+   "Les",
+   "La"
+  ],
+  "answer": 0,
+  "why": "Zaimek: żeński, liczba mnoga."
+ },
+ {
+  "id": "es-a2-022",
+  "q": "Tienes ___ estudiar más.",
+  "options": [
+   "que",
+   "de",
+   "a",
+   "por"
+  ],
+  "answer": 0,
+  "why": "„Tener que”: musieć."
+ },
+ {
+  "id": "es-a2-023",
+  "q": "Ella ___ viste muy bien.",
+  "options": [
+   "se",
+   "le",
+   "lo",
+   "te"
+  ],
+  "answer": 0,
+  "why": "Czasownik zwrotny „vestirse”."
+ },
+ {
+  "id": "es-a2-024",
+  "q": "Ayer no ___ ir a clase.",
+  "options": [
+   "pude",
+   "puedo",
+   "podré",
+   "pueda"
+  ],
+  "answer": 0,
+  "why": "Indefinido od „poder”."
+ }
+]

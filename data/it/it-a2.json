@@ -1,0 +1,290 @@
+[
+ {
+  "id": "it-a2-001",
+  "q": "Ieri ___ al mercato.",
+  "options": [
+   "sono andato",
+   "ho andato",
+   "vado",
+   "andrò"
+  ],
+  "answer": 0,
+  "why": "„Andare” łączy się z „essere”."
+ },
+ {
+  "id": "it-a2-002",
+  "q": "Ho comprato le mele e ___ ho mangiate.",
+  "options": [
+   "le",
+   "li",
+   "la",
+   "lo"
+  ],
+  "answer": 0,
+  "why": "Zaimek: rodzaj żeński, l. mnoga."
+ },
+ {
+  "id": "it-a2-003",
+  "q": "Da bambino ___ sempre a calcio.",
+  "options": [
+   "giocavo",
+   "ho giocato",
+   "giocherò",
+   "gioco"
+  ],
+  "answer": 0,
+  "why": "Zwyczaj: imperfetto."
+ },
+ {
+  "id": "it-a2-004",
+  "q": "Questa pizza è ___ buona di quella.",
+  "options": [
+   "più",
+   "molto",
+   "tanto",
+   "troppo"
+  ],
+  "answer": 0,
+  "why": "Stopień wyższy: „più … di”."
+ },
+ {
+  "id": "it-a2-005",
+  "q": "Mentre ___, è squillato il telefono.",
+  "options": [
+   "dormivo",
+   "ho dormito",
+   "dormirò",
+   "dormo"
+  ],
+  "answer": 0,
+  "why": "Tło w przeszłości: imperfetto."
+ },
+ {
+  "id": "it-a2-006",
+  "q": "Maria ___ uscita alle otto.",
+  "options": [
+   "è",
+   "ha",
+   "sono",
+   "hanno"
+  ],
+  "answer": 0,
+  "why": "„Uscire” łączy się z „essere”."
+ },
+ {
+  "id": "it-a2-007",
+  "q": "Domani noi ___ i nonni.",
+  "options": [
+   "visiteremo",
+   "visitavamo",
+   "visitammo",
+   "visitassimo"
+  ],
+  "answer": 0,
+  "why": "Czas przyszły, „noi”."
+ },
+ {
+  "id": "it-a2-008",
+  "q": "Mi ___ i tuoi capelli.",
+  "options": [
+   "piacciono",
+   "piace",
+   "piaccio",
+   "piacete"
+  ],
+  "answer": 0,
+  "why": "Liczba mnoga: „piacciono”."
+ },
+ {
+  "id": "it-a2-009",
+  "q": "Hai visto Paolo? Sì, ___ ho visto ieri.",
+  "options": [
+   "l’",
+   "gli",
+   "le",
+   "ne"
+  ],
+  "answer": 0,
+  "why": "„Lo” przed „ho” skraca się do „l’”."
+ },
+ {
+  "id": "it-a2-010",
+  "q": "Quanti libri hai? ___ ho tre.",
+  "options": [
+   "Ne",
+   "Ci",
+   "Li",
+   "Lo"
+  ],
+  "answer": 0,
+  "why": "„Ne” z liczbą."
+ },
+ {
+  "id": "it-a2-011",
+  "q": "Ogni mattina mi ___ alle sette.",
+  "options": [
+   "alzo",
+   "alza",
+   "alzi",
+   "alzano"
+  ],
+  "answer": 0,
+  "why": "Czasownik zwrotny, „io”."
+ },
+ {
+  "id": "it-a2-012",
+  "q": "Vado ___ dentista.",
+  "options": [
+   "dal",
+   "al",
+   "nel",
+   "sul"
+  ],
+  "answer": 0,
+  "why": "Do osoby: „da”."
+ },
+ {
+  "id": "it-a2-013",
+  "q": "Il treno parte ___ cinque minuti.",
+  "options": [
+   "tra",
+   "da",
+   "per",
+   "su"
+  ],
+  "answer": 0,
+  "why": "„Tra”: za jakiś czas."
+ },
+ {
+  "id": "it-a2-014",
+  "q": "Studio italiano ___ due anni.",
+  "options": [
+   "da",
+   "fa",
+   "in",
+   "tra"
+  ],
+  "answer": 0,
+  "why": "Trwa od dawna: „da”."
+ },
+ {
+  "id": "it-a2-015",
+  "q": "L’ho incontrato tre giorni ___.",
+  "options": [
+   "fa",
+   "da",
+   "prima di",
+   "dopo di"
+  ],
+  "answer": 0,
+  "why": "„Fa”: temu."
+ },
+ {
+  "id": "it-a2-016",
+  "q": "Non ho visto ___.",
+  "options": [
+   "nessuno",
+   "qualcuno",
+   "ognuno",
+   "ciascuno"
+  ],
+  "answer": 0,
+  "why": "Podwójne przeczenie: „non … nessuno”."
+ },
+ {
+  "id": "it-a2-017",
+  "q": "Questa è la ___ macchina.",
+  "options": [
+   "mia",
+   "mio",
+   "miei",
+   "mie"
+  ],
+  "answer": 0,
+  "why": "Rodzaj żeński, liczba pojedyncza."
+ },
+ {
+  "id": "it-a2-018",
+  "q": "Per favore, ___ la finestra! (tu)",
+  "options": [
+   "chiudi",
+   "chiude",
+   "chiudere",
+   "chiuso"
+  ],
+  "answer": 0,
+  "why": "Tryb rozkazujący dla „tu”."
+ },
+ {
+  "id": "it-a2-019",
+  "q": "Stiamo ___ la cena.",
+  "options": [
+   "preparando",
+   "preparato",
+   "preparare",
+   "prepariamo"
+  ],
+  "answer": 0,
+  "why": "„Stare” + gerundio."
+ },
+ {
+  "id": "it-a2-020",
+  "q": "Roma è ___ città più grande d’Italia.",
+  "options": [
+   "la",
+   "il",
+   "lo",
+   "le"
+  ],
+  "answer": 0,
+  "why": "„Città” jest rodzaju żeńskiego."
+ },
+ {
+  "id": "it-a2-021",
+  "q": "Ieri sera ___ un bel film.",
+  "options": [
+   "abbiamo visto",
+   "siamo visti",
+   "vediamo",
+   "vedremo"
+  ],
+  "answer": 0,
+  "why": "Passato prossimo z „avere”."
+ },
+ {
+  "id": "it-a2-022",
+  "q": "Parla ___, per favore.",
+  "options": [
+   "lentamente",
+   "lento di",
+   "lentezza",
+   "lenti"
+  ],
+  "answer": 0,
+  "why": "Przysłówek: „lentamente”."
+ },
+ {
+  "id": "it-a2-023",
+  "q": "Non mangio ___ carne ___ pesce.",
+  "options": [
+   "né … né",
+   "o … o",
+   "e … e",
+   "sia … sia"
+  ],
+  "answer": 0,
+  "why": "„Né … né”: ani, ani."
+ },
+ {
+  "id": "it-a2-024",
+  "q": "Scusi, mi può dire ___ è la stazione?",
+  "options": [
+   "dov’",
+   "quando",
+   "quanto",
+   "chi"
+  ],
+  "answer": 0,
+  "why": "„Dov’è”: gdzie jest."
+ }
+]
