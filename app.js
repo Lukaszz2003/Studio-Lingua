@@ -1,3 +1,6 @@
+t
+App
+ · JS
 import { read, write, shuffle, progress, pickSet, record, global, day, streak, hash } from './storage.js';
 import { loadBank, translate, speak, correct } from './api.js';
 const $ = s => document.querySelector(s), app = $('#app');
@@ -19,7 +22,7 @@ const box = (className, ...kids) => el('div', { className }, ...kids);
 const text = (tag, t, className = '') => el(tag, { textContent: t, className });
 const tile = (value, label) => box('tile', text('strong', value), text('span', label));
 const meter = (value, max) => el('progress', { value, max: max || 1 });
-
+ 
 async function overview() {
   return Promise.all(Object.keys(LANGS).map(async id => {
     const bank = await loadBank(id, level), p = progress(key(id));
@@ -44,7 +47,7 @@ async function home() {
     .map(([ok, label]) => text('li', `${ok ? '✅' : '⬜'} ${label}`));
   const section = (id, title, ...kids) => el('section', { id }, text('h2', title), ...kids);
   view(hero, section('jezyki', 'Języki', box('cards', ...cards)), section('cwiczenia', 'Ćwiczenia', box('tiles', ...types)),
-    section('zadania', 'Zadania', el('ul', { className: 'panel tasks' }, ...tasks), box('tiles', tile(streak(), 'dni z rzędu'), tile(s.n, 'odpowiedzi'), tile(s.n ? Math.round(100 * s.ok / s.n) + '%' : '0%', 'trafność'), tile(read('history', []).length, 'ukończone zestawy'))));
+    section('zadania', 'Zadania', el('ul', { className: 'panel tasks' }, ...tasks), box('tiles', tile(streak(), 'dni z rzędu'), tile(s.n, 'odpowiedzi'), tile(s.n ? Math.round(100 * s.ok / s.n) + '%' : '0%', 'trafność'), tile(read('done', read('history', []).length), 'ukończone zestawy'))));
 }
 function page(kind) {
   ++ticket; set = null;
@@ -57,13 +60,18 @@ async function statsView() {
   const t = ++ticket; set = null; const data = await overview(); if (t !== ticket) return;
   const days = read('days', {}), week = [6,5,4,3,2,1,0].map(i => [day(i), days[day(i)] || 0]), top = Math.max(1, ...week.map(w => w[1]));
   const chart = box('chart', ...week.map(([d, n]) => { const bar = el('i'); bar.style.height = `${100 * n / top}px`; return box('', text('b', n), bar, text('span', d.slice(8) + '.' + d.slice(5, 7))); }));
-  const mistakes = data.filter(x => x.weak.length).map(({ id, weak }) => box('panel', text('h3', `${LANGS[id]}: ${weak.length} do powtórki`),
+  const mistakes = () => all.filter(x => x.weak.length).map(({ id, lv, weak }) => box('panel', text('h3', `${LANGS[id]} ${lv.toUpperCase()}: ${weak.length} do powtórki`),
     ...weak.map(q => el('details', {}, text('summary', q.q), text('p', `Poprawnie: ${q.options[q.answer]}. ${q.why}`))),
-    btn('Powtórz te pytania', () => { choose(id, level); start(weak.slice(0, 15)); }, 'primary')));
+    btn('Powtórz te pytania', () => { mode = 'all'; choose(id, lv); start(weak.slice(0, 15)); }, 'primary')));
+  const all = await Promise.all(Object.keys(LANGS).flatMap(id => LEVELS.map(async lv => {
+    const weakIds = progress(`${id}:${lv}`).weak;
+    return { id, lv, weak: weakIds.length ? (await loadBank(id, lv)).filter(q => weakIds.includes(q.id)) : [] };
+  })));
+  if (t !== ticket) return;
   const history = read('history', []).slice(-10).reverse().map(h => text('li', `${h.d}: ${LANGS[h.lang]} ${h.level.toUpperCase()}, wynik ${h.ok}/${h.n}`));
   view(text('h1', 'Twoje postępy'), text('h2', 'Ostatnie 7 dni'), chart,
     text('h2', `Opanowanie, poziom ${level.toUpperCase()}`), ...data.map(x => box('', text('span', `${LANGS[x.id]}: ${x.done} z ${x.bank.length}`), meter(x.done, x.bank.length))),
-    text('h2', 'Błędy'), ...(mistakes.length ? mistakes : [text('p', 'Nie masz teraz błędów do powtórki na tym poziomie.')]),
+    text('h2', 'Błędy'), ...(all.some(x => x.weak.length) ? mistakes() : [text('p', 'Nie masz teraz błędów do powtórki.')]),
     text('h2', 'Ukończone zestawy'), history.length ? el('ul', {}, ...history) : text('p', 'Ukończ pierwszy zestaw, a pojawi się tutaj.'));
 }
 function enter(id) { global('user', id); ({ lang, level } = read('last', { lang: 'en', level: 'a1' })); choose(lang, level); chip(); home(); }
@@ -86,8 +94,9 @@ function profile() {
   view(text('h1', 'Twój profil'), text('p', 'Profil zapisuje postępy tylko w tej przeglądarce. PIN nie zabezpiecza danych przed osobą z dostępem do komputera, więc nie używaj PIN-u z banku ani telefonu.'),
     box('panel', name, pin, btn('Zaloguj', () => submit(false), 'primary'), btn('Utwórz profil', () => submit(true)), msg));
 }
+const leave = () => !set || !(set.i || set.touched) || confirm('Przerwać zestaw? Udzielone odpowiedzi zostaną zapisane.');
 function choose(l, v) { lang = l; level = v; $('#lang').value = l; $('#level').value = v; write('last', { lang, level }); document.body.dataset.lang = l; }
-
+ 
 async function start(only) {
   const t = ++ticket, bank = (await loadBank(lang, level)).filter(q => mode === 'all' || (q.type || 'choice') === mode); if (t !== ticket) return;
   if (!bank.length) return view(el('h2', { textContent: 'Ten poziom nie ma jeszcze pytań' }), btn('Wróć i wybierz A1', home, 'primary'));
@@ -100,7 +109,7 @@ async function start(only) {
   }
   set = { list, i: 0, ok: 0, streak: 0, missed: [] }; question();
 }
-
+ 
 function question() {
   const { list, i } = set, q = list[i], right = q.options[q.answer];
   const bar = el('div', { className: 'bar', ariaLabel: `Pytanie ${i + 1} z ${list.length}` }, ...list.map((_, n) => el('b', { className: n < i ? (set.missed.includes(list[n]) ? 'bad' : 'good') : n === i ? 'now' : '' })));
@@ -108,7 +117,7 @@ function question() {
   const feedback = el('div', { role: 'status' }), note = text('p', '');
   let answered = false, said = right.split('/')[0];
   const finish = ok => {
-    answered = true; record(key(), q.id, ok);
+    answered = true; set.touched = true; record(key(), q.id, ok);
     const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + 1 });
     const s = read('stats', { n: 0, ok: 0 }); write('stats', { n: s.n + 1, ok: s.ok + ok });
     if (ok) { set.ok++; set.streak++; } else { set.streak = 0; set.missed.push(q); }
@@ -119,10 +128,10 @@ function question() {
   if (q.type === 'order') {
     title = `Ułóż zdanie: ${q.q}`;
     const line = box('line'), pool = box('modes');
-    const check = btn('Sprawdź', () => { if (answered || pool.children?.length) return; check.disabled = true; finish(correct(q, [...line.children].map(b => b.textContent).join(' '))); }, 'primary');
+    const check = btn('Sprawdź', () => { if (answered) return; if (pool.children.length) { note.textContent = 'Najpierw użyj wszystkich słów.'; return; } note.textContent = ''; check.disabled = true; finish(correct(q, [...line.children].map(b => b.textContent).join(' '))); }, 'primary');
     let words = shuffle(right.split(' ')); if (words.join(' ') === right) words.reverse();
     pool.append(...words.map(w => { const b = btn(w, () => { if (!answered) (b.parentNode === pool ? line : pool).append(b); }, 'word'); return b; }));
-    body = [line, pool, check];
+    body = [line, pool, check, note];
   } else if (q.type === 'type') {
     const input = el('input', { ariaLabel: 'Twoja odpowiedź', placeholder: 'Wpisz tłumaczenie', autocomplete: 'off', spellcheck: false });
     const check = () => { if (answered || !input.value.trim()) return; input.readOnly = true; said = right.split('/').find(o => correct({ ...q, options: [o] }, input.value)) || said; finish(correct(q, input.value)); };
@@ -142,16 +151,17 @@ function question() {
 }
 function summary() {
   const { list, ok, missed } = set; set = null;
+  write('done', read('done', read('history', []).length) + 1);
   write('history', [...read('history', []), { d: day(), lang, level, ok, n: list.length }].slice(-100));
   view(el('h2', { textContent: `Wynik: ${ok} z ${list.length}` }), el('p', { textContent: missed.length ? 'Błędne odpowiedzi możesz od razu powtórzyć.' : 'Cały zestaw bezbłędnie. Świetna robota.' }),
     btn('Następny zestaw', () => start(), 'primary'), ...(missed.length ? [btn('Powtórz błędne', () => start(missed))] : []), btn('Zmień poziom lub język', home));
 }
-
+ 
 $('#lang').append(...Object.entries(LANGS).map(([v, t]) => new Option(t, v)));
 $('#level').append(...LEVELS.map(v => new Option(v.toUpperCase(), v)));
-$('#lang').onchange = $('#level').onchange = () => { choose($('#lang').value, $('#level').value); home(); };
-$('#home').onclick = e => { e.preventDefault(); home(); };
-document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { $('nav').classList.remove('open'); ({ home, stats: statsView, profile, jezyki: jump('jezyki'), cwiczenia: jump('cwiczenia'), zadania: jump('zadania'), terms: () => page('terms'), privacy: () => page('privacy') })[b.dataset.go](); });
+$('#lang').onchange = $('#level').onchange = () => { if (!leave()) { $('#lang').value = lang; $('#level').value = level; return; } choose($('#lang').value, $('#level').value); home(); };
+$('#home').onclick = e => { e.preventDefault(); if (leave()) home(); };
+document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { if (!leave()) return; $('nav').classList.remove('open'); ({ home, stats: statsView, profile, jezyki: jump('jezyki'), cwiczenia: jump('cwiczenia'), zadania: jump('zadania'), terms: () => page('terms'), privacy: () => page('privacy') })[b.dataset.go](); });
 $('#burger').onclick = () => $('nav').classList.toggle('open');
 const theme = t => { document.documentElement.dataset.theme = t; global('theme', t); };
 theme(global('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
@@ -162,3 +172,4 @@ addEventListener('keydown', e => {
   if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') $('.next')?.click();
 });
 choose(lang, level); chip(); home();
+ 
