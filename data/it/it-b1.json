@@ -1,0 +1,290 @@
+[
+ {
+  "id": "it-b1-001",
+  "q": "Domani ___ a Milano.",
+  "options": [
+   "andrò",
+   "andavo",
+   "andai",
+   "andassi"
+  ],
+  "answer": 0,
+  "why": "Czas przyszły."
+ },
+ {
+  "id": "it-b1-002",
+  "q": "Penso che lui ___ ragione.",
+  "options": [
+   "abbia",
+   "ha",
+   "avrà avuto",
+   "avesse avuto"
+  ],
+  "answer": 0,
+  "why": "Po „penso che” congiuntivo."
+ },
+ {
+  "id": "it-b1-003",
+  "q": "Vorrei un caffè, ___ favore.",
+  "options": [
+   "per",
+   "di",
+   "a",
+   "da"
+  ],
+  "answer": 0,
+  "why": "„Per favore”."
+ },
+ {
+  "id": "it-b1-004",
+  "q": "Quante volte vai in palestra? ___ vado due volte.",
+  "options": [
+   "Ci",
+   "Ne",
+   "Lo",
+   "Gli"
+  ],
+  "answer": 0,
+  "why": "„Ci” zastępuje miejsce."
+ },
+ {
+  "id": "it-b1-005",
+  "q": "Se avrò tempo, ___.",
+  "options": [
+   "verrò",
+   "venivo",
+   "venissi",
+   "sono venuto"
+  ],
+  "answer": 0,
+  "why": "Okres warunkowy realny."
+ },
+ {
+  "id": "it-b1-006",
+  "q": "Quando sono arrivato, lui ___ già uscito.",
+  "options": [
+   "era",
+   "è stato",
+   "sarà",
+   "fosse"
+  ],
+  "answer": 0,
+  "why": "Trapassato prossimo."
+ },
+ {
+  "id": "it-b1-007",
+  "q": "Spero che voi ___ bene.",
+  "options": [
+   "stiate",
+   "state",
+   "starete",
+   "stavate"
+  ],
+  "answer": 0,
+  "why": "Congiuntivo po „spero che”."
+ },
+ {
+  "id": "it-b1-008",
+  "q": "Credo che domani ___.",
+  "options": [
+   "pioverà",
+   "piovesse",
+   "piovuto",
+   "piovendo"
+  ],
+  "answer": 0,
+  "why": "Przypuszczenie o przyszłości."
+ },
+ {
+  "id": "it-b1-009",
+  "q": "La ragazza ___ hai conosciuto è mia cugina.",
+  "options": [
+   "che",
+   "cui",
+   "chi",
+   "la cui"
+  ],
+  "answer": 0,
+  "why": "Zaimek względny „che”."
+ },
+ {
+  "id": "it-b1-010",
+  "q": "Mi presti la penna? Sì, ___ presto.",
+  "options": [
+   "te la",
+   "la ti",
+   "ti lo",
+   "gliela"
+  ],
+  "answer": 0,
+  "why": "Zaimki łączone."
+ },
+ {
+  "id": "it-b1-011",
+  "q": "Quando ero piccolo, mi ___ leggere.",
+  "options": [
+   "piaceva",
+   "è piaciuto spesso",
+   "piacerà",
+   "piaccia"
+  ],
+  "answer": 0,
+  "why": "Stan w przeszłości."
+ },
+ {
+  "id": "it-b1-012",
+  "q": "___ un caffè volentieri.",
+  "options": [
+   "Berrei",
+   "Bevessi",
+   "Bevuto",
+   "Bevendo"
+  ],
+  "answer": 0,
+  "why": "Grzeczne życzenie."
+ },
+ {
+  "id": "it-b1-013",
+  "q": "Lavoro qui ___ 2020.",
+  "options": [
+   "dal",
+   "da il",
+   "nel",
+   "fra il"
+  ],
+  "answer": 0,
+  "why": "„Da” + il."
+ },
+ {
+  "id": "it-b1-014",
+  "q": "Non c’è ___ di interessante in TV.",
+  "options": [
+   "niente",
+   "nessuno",
+   "alcuni",
+   "qualche"
+  ],
+  "answer": 0,
+  "why": "„Niente di”."
+ },
+ {
+  "id": "it-b1-015",
+  "q": "Bisogna ___ presto.",
+  "options": [
+   "partire",
+   "partiamo",
+   "partito",
+   "partendo"
+  ],
+  "answer": 0,
+  "why": "„Bisogna” + bezokolicznik."
+ },
+ {
+  "id": "it-b1-016",
+  "q": "Ho smesso ___ fumare.",
+  "options": [
+   "di",
+   "a",
+   "da",
+   "per"
+  ],
+  "answer": 0,
+  "why": "„Smettere di”."
+ },
+ {
+  "id": "it-b1-017",
+  "q": "Ho cominciato ___ studiare.",
+  "options": [
+   "a",
+   "di",
+   "da",
+   "con di"
+  ],
+  "answer": 0,
+  "why": "„Cominciare a”."
+ },
+ {
+  "id": "it-b1-018",
+  "q": "Questo film è il più bello ___ abbia visto.",
+  "options": [
+   "che",
+   "di cui",
+   "quale",
+   "chi"
+  ],
+  "answer": 0,
+  "why": "Po stopniu najwyższym."
+ },
+ {
+  "id": "it-b1-019",
+  "q": "Ci siamo ___ ieri.",
+  "options": [
+   "incontrati",
+   "incontrato",
+   "incontrare",
+   "incontrando"
+  ],
+  "answer": 0,
+  "why": "Zgoda imiesłowu."
+ },
+ {
+  "id": "it-b1-020",
+  "q": "Appena ___ a casa, ti chiamo.",
+  "options": [
+   "arriverò",
+   "arrivassi",
+   "arrivavo",
+   "arrivando"
+  ],
+  "answer": 0,
+  "why": "Czas przyszły po „appena”."
+ },
+ {
+  "id": "it-b1-021",
+  "q": "Se fossi in te, ___ un medico.",
+  "options": [
+   "chiamerei",
+   "chiamo",
+   "chiamassi",
+   "ho chiamato"
+  ],
+  "answer": 0,
+  "why": "Rada w condizionale."
+ },
+ {
+  "id": "it-b1-022",
+  "q": "Sono stanco, ___ vado a letto.",
+  "options": [
+   "quindi",
+   "perché",
+   "benché",
+   "mentre che"
+  ],
+  "answer": 0,
+  "why": "„Quindi”: więc."
+ },
+ {
+  "id": "it-b1-023",
+  "q": "Di ___ è questa borsa?",
+  "options": [
+   "chi",
+   "che cosa",
+   "quale",
+   "cui"
+  ],
+  "answer": 0,
+  "why": "„Di chi”: czyja."
+ },
+ {
+  "id": "it-b1-024",
+  "q": "Qui si ___ bene.",
+  "options": [
+   "mangia",
+   "mangiano",
+   "mangiare",
+   "mangiato"
+  ],
+  "answer": 0,
+  "why": "„Si” bezosobowe."
+ }
+]

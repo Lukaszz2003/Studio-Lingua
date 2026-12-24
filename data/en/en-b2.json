@@ -1,0 +1,290 @@
+[
+ {
+  "id": "en-b2-001",
+  "q": "If I had known, I ___ you.",
+  "options": [
+   "would have called",
+   "would call",
+   "called",
+   "will have called"
+  ],
+  "answer": 0,
+  "why": "Trzeci tryb warunkowy."
+ },
+ {
+  "id": "en-b2-002",
+  "q": "He denied ___ the money.",
+  "options": [
+   "taking",
+   "to take",
+   "take",
+   "took"
+  ],
+  "answer": 0,
+  "why": "Po „deny” forma -ing."
+ },
+ {
+  "id": "en-b2-003",
+  "q": "By next year, I ___ my studies.",
+  "options": [
+   "will have finished",
+   "will finish",
+   "finish",
+   "have finished"
+  ],
+  "answer": 0,
+  "why": "Future Perfect."
+ },
+ {
+  "id": "en-b2-004",
+  "q": "She asked me where I ___.",
+  "options": [
+   "lived",
+   "do live",
+   "did I live",
+   "live did"
+  ],
+  "answer": 0,
+  "why": "Mowa zależna: szyk oznajmujący."
+ },
+ {
+  "id": "en-b2-005",
+  "q": "The house ___ when we visited.",
+  "options": [
+   "was being painted",
+   "was painting",
+   "is painted",
+   "has painted"
+  ],
+  "answer": 0,
+  "why": "Strona bierna ciągła."
+ },
+ {
+  "id": "en-b2-006",
+  "q": "I’d rather ___ at home tonight.",
+  "options": [
+   "stay",
+   "to stay",
+   "staying",
+   "stayed"
+  ],
+  "answer": 0,
+  "why": "„Would rather” + czasownik."
+ },
+ {
+  "id": "en-b2-007",
+  "q": "You ___ have told me! I didn’t know.",
+  "options": [
+   "should",
+   "must",
+   "can",
+   "would to"
+  ],
+  "answer": 0,
+  "why": "Wyrzut o przeszłości."
+ },
+ {
+  "id": "en-b2-008",
+  "q": "She must ___ the bus. She isn’t here.",
+  "options": [
+   "have missed",
+   "miss",
+   "to miss",
+   "had missed"
+  ],
+  "answer": 0,
+  "why": "Wniosek o przeszłości."
+ },
+ {
+  "id": "en-b2-009",
+  "q": "He is said ___ very rich.",
+  "options": [
+   "to be",
+   "being",
+   "that he is",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Konstrukcja bierna z „said”."
+ },
+ {
+  "id": "en-b2-010",
+  "q": "We ran ___ of coffee.",
+  "options": [
+   "out",
+   "off",
+   "away",
+   "down to"
+  ],
+  "answer": 0,
+  "why": "„Run out of”: zabraknąć."
+ },
+ {
+  "id": "en-b2-011",
+  "q": "___ having no money, he was happy.",
+  "options": [
+   "Despite",
+   "Although",
+   "Even",
+   "However"
+  ],
+  "answer": 0,
+  "why": "„Despite” + -ing."
+ },
+ {
+  "id": "en-b2-012",
+  "q": "I’ll call you as soon as I ___.",
+  "options": [
+   "arrive",
+   "will arrive",
+   "would arrive",
+   "am arrive"
+  ],
+  "answer": 0,
+  "why": "Czas teraźniejszy po „as soon as”."
+ },
+ {
+  "id": "en-b2-013",
+  "q": "It’s time we ___ home.",
+  "options": [
+   "went",
+   "go",
+   "will go",
+   "going"
+  ],
+  "answer": 0,
+  "why": "„It’s time” + czas przeszły."
+ },
+ {
+  "id": "en-b2-014",
+  "q": "He apologised ___ being late.",
+  "options": [
+   "for",
+   "of",
+   "about to",
+   "on"
+  ],
+  "answer": 0,
+  "why": "„Apologise for”."
+ },
+ {
+  "id": "en-b2-015",
+  "q": "She insisted on ___ the bill.",
+  "options": [
+   "paying",
+   "pay",
+   "to pay",
+   "paid"
+  ],
+  "answer": 0,
+  "why": "„Insist on” + -ing."
+ },
+ {
+  "id": "en-b2-016",
+  "q": "Hardly anyone came, ___?",
+  "options": [
+   "did they",
+   "didn’t they",
+   "came they",
+   "did he not"
+  ],
+  "answer": 0,
+  "why": "„Hardly” jest przeczeniem."
+ },
+ {
+  "id": "en-b2-017",
+  "q": "The more I read, the ___ I understand.",
+  "options": [
+   "more",
+   "most",
+   "much",
+   "better than"
+  ],
+  "answer": 0,
+  "why": "„The more … the more”."
+ },
+ {
+  "id": "en-b2-018",
+  "q": "I regret ___ you that we cannot help.",
+  "options": [
+   "to inform",
+   "informing",
+   "inform",
+   "informed"
+  ],
+  "answer": 0,
+  "why": "Oficjalne przekazanie złej wiadomości."
+ },
+ {
+  "id": "en-b2-019",
+  "q": "He managed ___ the door.",
+  "options": [
+   "to open",
+   "opening",
+   "open",
+   "opened"
+  ],
+  "answer": 0,
+  "why": "„Manage to”."
+ },
+ {
+  "id": "en-b2-020",
+  "q": "Unless you ___, you’ll be late.",
+  "options": [
+   "hurry",
+   "don’t hurry",
+   "will hurry",
+   "hurried not"
+  ],
+  "answer": 0,
+  "why": "„Unless”: jeśli nie."
+ },
+ {
+  "id": "en-b2-021",
+  "q": "She has a ___ for languages.",
+  "options": [
+   "talent",
+   "talented",
+   "skilful",
+   "able"
+  ],
+  "answer": 0,
+  "why": "„Have a talent for”."
+ },
+ {
+  "id": "en-b2-022",
+  "q": "We were made ___ for hours.",
+  "options": [
+   "to wait",
+   "wait",
+   "waiting for",
+   "waited"
+  ],
+  "answer": 0,
+  "why": "„Be made to do”."
+ },
+ {
+  "id": "en-b2-023",
+  "q": "I can’t put ___ with this noise.",
+  "options": [
+   "up",
+   "on",
+   "off",
+   "in"
+  ],
+  "answer": 0,
+  "why": "„Put up with”: znosić."
+ },
+ {
+  "id": "en-b2-024",
+  "q": "By the time we got there, it ___.",
+  "options": [
+   "had finished",
+   "has finished",
+   "finishes",
+   "would finishing"
+  ],
+  "answer": 0,
+  "why": "Past Perfect."
+ }
+]

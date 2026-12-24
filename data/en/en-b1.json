@@ -1,0 +1,290 @@
+[
+ {
+  "id": "en-b1-001",
+  "q": "I have lived here ___ 2020.",
+  "options": [
+   "since",
+   "for",
+   "from",
+   "during"
+  ],
+  "answer": 0,
+  "why": "„Since” z punktem w czasie."
+ },
+ {
+  "id": "en-b1-002",
+  "q": "If it rains, we ___ at home.",
+  "options": [
+   "will stay",
+   "stayed",
+   "would stay",
+   "staying"
+  ],
+  "answer": 0,
+  "why": "Pierwszy tryb warunkowy."
+ },
+ {
+  "id": "en-b1-003",
+  "q": "The bridge ___ in 1890.",
+  "options": [
+   "was built",
+   "built",
+   "has build",
+   "was building"
+  ],
+  "answer": 0,
+  "why": "Strona bierna w przeszłości."
+ },
+ {
+  "id": "en-b1-004",
+  "q": "She enjoys ___ novels.",
+  "options": [
+   "reading",
+   "to read",
+   "read",
+   "reads"
+  ],
+  "answer": 0,
+  "why": "Po „enjoy” forma -ing."
+ },
+ {
+  "id": "en-b1-005",
+  "q": "I ___ here since Monday.",
+  "options": [
+   "have been",
+   "am",
+   "was being",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Od przeszłości do teraz."
+ },
+ {
+  "id": "en-b1-006",
+  "q": "When I arrived, the train ___.",
+  "options": [
+   "had left",
+   "has left",
+   "leaves",
+   "was leave"
+  ],
+  "answer": 0,
+  "why": "Wcześniej niż inna przeszłość."
+ },
+ {
+  "id": "en-b1-007",
+  "q": "If I ___ rich, I would travel.",
+  "options": [
+   "were",
+   "am",
+   "will be",
+   "would be"
+  ],
+  "answer": 0,
+  "why": "Drugi tryb warunkowy."
+ },
+ {
+  "id": "en-b1-008",
+  "q": "You don’t have to pay. It’s ___.",
+  "options": [
+   "free",
+   "freely",
+   "empty",
+   "cheap price"
+  ],
+  "answer": 0,
+  "why": "„Free”: za darmo."
+ },
+ {
+  "id": "en-b1-009",
+  "q": "He gave up ___.",
+  "options": [
+   "smoking",
+   "to smoke",
+   "smoke",
+   "smoked"
+  ],
+  "answer": 0,
+  "why": "Po „give up” forma -ing."
+ },
+ {
+  "id": "en-b1-010",
+  "q": "The man ___ car was stolen is here.",
+  "options": [
+   "whose",
+   "who",
+   "which",
+   "whom"
+  ],
+  "answer": 0,
+  "why": "„Whose”: którego."
+ },
+ {
+  "id": "en-b1-011",
+  "q": "I’m not used to ___ so early.",
+  "options": [
+   "getting up",
+   "get up",
+   "got up",
+   "gets up"
+  ],
+  "answer": 0,
+  "why": "„Be used to” + -ing."
+ },
+ {
+  "id": "en-b1-012",
+  "q": "She told me ___ late.",
+  "options": [
+   "not to be",
+   "to not been",
+   "don’t be",
+   "not be"
+  ],
+  "answer": 0,
+  "why": "Polecenie w mowie zależnej."
+ },
+ {
+  "id": "en-b1-013",
+  "q": "We haven’t got ___ time.",
+  "options": [
+   "much",
+   "many",
+   "a few",
+   "several"
+  ],
+  "answer": 0,
+  "why": "Niepoliczalne w przeczeniu."
+ },
+ {
+  "id": "en-b1-014",
+  "q": "The news ___ very good today.",
+  "options": [
+   "is",
+   "are",
+   "have been",
+   "were"
+  ],
+  "answer": 0,
+  "why": "„News” jest niepoliczalne."
+ },
+ {
+  "id": "en-b1-015",
+  "q": "I look forward to ___ you.",
+  "options": [
+   "seeing",
+   "see",
+   "saw",
+   "have seen"
+  ],
+  "answer": 0,
+  "why": "„Look forward to” + -ing."
+ },
+ {
+  "id": "en-b1-016",
+  "q": "You’d better ___ now.",
+  "options": [
+   "leave",
+   "to leave",
+   "leaving",
+   "left"
+  ],
+  "answer": 0,
+  "why": "„Had better” + czasownik."
+ },
+ {
+  "id": "en-b1-017",
+  "q": "She is ___ of spiders.",
+  "options": [
+   "afraid",
+   "scary",
+   "fearing",
+   "frightening"
+  ],
+  "answer": 0,
+  "why": "„Afraid of”: bać się."
+ },
+ {
+  "id": "en-b1-018",
+  "q": "Can you ___ after my dog?",
+  "options": [
+   "look",
+   "see",
+   "watch out",
+   "take"
+  ],
+  "answer": 0,
+  "why": "„Look after”: opiekować się."
+ },
+ {
+  "id": "en-b1-019",
+  "q": "He works as hard ___ his father.",
+  "options": [
+   "as",
+   "than",
+   "like as",
+   "that"
+  ],
+  "answer": 0,
+  "why": "„As … as”."
+ },
+ {
+  "id": "en-b1-020",
+  "q": "I wish I ___ more time.",
+  "options": [
+   "had",
+   "have",
+   "will have",
+   "having"
+  ],
+  "answer": 0,
+  "why": "Życzenie o teraźniejszości."
+ },
+ {
+  "id": "en-b1-021",
+  "q": "The meeting was ___ off.",
+  "options": [
+   "put",
+   "taken up",
+   "made",
+   "done"
+  ],
+  "answer": 0,
+  "why": "„Put off”: przełożyć."
+ },
+ {
+  "id": "en-b1-022",
+  "q": "This time tomorrow I ___ to Rome.",
+  "options": [
+   "will be flying",
+   "fly",
+   "am flew",
+   "will flown"
+  ],
+  "answer": 0,
+  "why": "Future Continuous."
+ },
+ {
+  "id": "en-b1-023",
+  "q": "___ it was cold, we went out.",
+  "options": [
+   "Although",
+   "Despite",
+   "Because of",
+   "However"
+  ],
+  "answer": 0,
+  "why": "„Although” + zdanie."
+ },
+ {
+  "id": "en-b1-024",
+  "q": "I need to have my car ___.",
+  "options": [
+   "repaired",
+   "repair",
+   "to repair",
+   "repairing"
+  ],
+  "answer": 0,
+  "why": "„Have something done”."
+ }
+]

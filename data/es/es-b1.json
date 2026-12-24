@@ -1,0 +1,290 @@
+[
+ {
+  "id": "es-b1-001",
+  "q": "Espero que ___ bien.",
+  "options": [
+   "estés",
+   "estás",
+   "estarás",
+   "estabas"
+  ],
+  "answer": 0,
+  "why": "Po „espero que” subjuntivo."
+ },
+ {
+  "id": "es-b1-002",
+  "q": "Cuando era niño, ___ en Cádiz.",
+  "options": [
+   "vivía",
+   "viviré",
+   "viva",
+   "vivo"
+  ],
+  "answer": 0,
+  "why": "Stan w przeszłości: imperfecto."
+ },
+ {
+  "id": "es-b1-003",
+  "q": "Este regalo es ___ ti.",
+  "options": [
+   "para",
+   "por",
+   "de",
+   "a"
+  ],
+  "answer": 0,
+  "why": "Adresat: „para”."
+ },
+ {
+  "id": "es-b1-004",
+  "q": "¿Has visto a Juan? Sí, ___ he visto.",
+  "options": [
+   "lo",
+   "le",
+   "la",
+   "se"
+  ],
+  "answer": 0,
+  "why": "Zaimek dopełnienia bliższego."
+ },
+ {
+  "id": "es-b1-005",
+  "q": "Si llueve, ___ en casa.",
+  "options": [
+   "me quedaré",
+   "me quedaría",
+   "me quedara",
+   "quedando"
+  ],
+  "answer": 0,
+  "why": "Okres warunkowy realny."
+ },
+ {
+  "id": "es-b1-006",
+  "q": "Cuando llegué, ya ___.",
+  "options": [
+   "habían salido",
+   "han salido",
+   "salen",
+   "salgan"
+  ],
+  "answer": 0,
+  "why": "Pluscuamperfecto."
+ },
+ {
+  "id": "es-b1-007",
+  "q": "Quiero que tú ___ conmigo.",
+  "options": [
+   "vengas",
+   "vienes",
+   "venir",
+   "vendrás"
+  ],
+  "answer": 0,
+  "why": "„Querer que” + subjuntivo."
+ },
+ {
+  "id": "es-b1-008",
+  "q": "Ojalá ___ buen tiempo.",
+  "options": [
+   "haga",
+   "hace",
+   "hará",
+   "hacer"
+  ],
+  "answer": 0,
+  "why": "„Ojalá” + subjuntivo."
+ },
+ {
+  "id": "es-b1-009",
+  "q": "No ___ tan tarde. (tú)",
+  "options": [
+   "llegues",
+   "llegas",
+   "llega",
+   "llegar"
+  ],
+  "answer": 0,
+  "why": "Zakaz: subjuntivo."
+ },
+ {
+  "id": "es-b1-010",
+  "q": "El libro ___ me diste es genial.",
+  "options": [
+   "que",
+   "quien",
+   "cuyo",
+   "donde"
+  ],
+  "answer": 0,
+  "why": "Zaimek względny „que”."
+ },
+ {
+  "id": "es-b1-011",
+  "q": "¿Me dejas el boli? Sí, ___ dejo.",
+  "options": [
+   "te lo",
+   "lo te",
+   "le lo",
+   "se te"
+  ],
+  "answer": 0,
+  "why": "Zaimki łączone."
+ },
+ {
+  "id": "es-b1-012",
+  "q": "Cuando ___ a Madrid, llámame.",
+  "options": [
+   "llegues",
+   "llegas",
+   "llegarás",
+   "llegabas"
+  ],
+  "answer": 0,
+  "why": "Przyszłość po „cuando”."
+ },
+ {
+  "id": "es-b1-013",
+  "q": "Llevo un año ___ aquí.",
+  "options": [
+   "trabajando",
+   "trabajado",
+   "trabajar",
+   "trabajo"
+  ],
+  "answer": 0,
+  "why": "„Llevar” + gerundio."
+ },
+ {
+  "id": "es-b1-014",
+  "q": "He dejado ___ fumar.",
+  "options": [
+   "de",
+   "a",
+   "para",
+   "en"
+  ],
+  "answer": 0,
+  "why": "„Dejar de”."
+ },
+ {
+  "id": "es-b1-015",
+  "q": "He empezado ___ correr.",
+  "options": [
+   "a",
+   "de",
+   "en",
+   "con"
+  ],
+  "answer": 0,
+  "why": "„Empezar a”."
+ },
+ {
+  "id": "es-b1-016",
+  "q": "Me ___ que no puedas venir.",
+  "options": [
+   "molesta",
+   "molestan",
+   "molesto",
+   "molestas"
+  ],
+  "answer": 0,
+  "why": "Uczucie: 3. osoba."
+ },
+ {
+  "id": "es-b1-017",
+  "q": "Es importante que ___ agua.",
+  "options": [
+   "bebas",
+   "bebes",
+   "beberás",
+   "bebiste"
+  ],
+  "answer": 0,
+  "why": "Po „es importante que”."
+ },
+ {
+  "id": "es-b1-018",
+  "q": "Yo en tu lugar ___ al médico.",
+  "options": [
+   "iría",
+   "voy",
+   "fuera a",
+   "iba a haber"
+  ],
+  "answer": 0,
+  "why": "Rada w condicional."
+ },
+ {
+  "id": "es-b1-019",
+  "q": "Aquí se ___ español.",
+  "options": [
+   "habla",
+   "hablan",
+   "hablar",
+   "hablado"
+  ],
+  "answer": 0,
+  "why": "„Se” bezosobowe."
+ },
+ {
+  "id": "es-b1-020",
+  "q": "Estaba cansado, ___ me acosté.",
+  "options": [
+   "así que",
+   "porque",
+   "aunque",
+   "mientras"
+  ],
+  "answer": 0,
+  "why": "„Así que”: więc."
+ },
+ {
+  "id": "es-b1-021",
+  "q": "¿De ___ es esta bolsa?",
+  "options": [
+   "quién",
+   "qué cosa",
+   "cuál",
+   "quien sea"
+  ],
+  "answer": 0,
+  "why": "„De quién”: czyja."
+ },
+ {
+  "id": "es-b1-022",
+  "q": "No conozco a ___ aquí.",
+  "options": [
+   "nadie",
+   "nada",
+   "alguien",
+   "ninguno de nada"
+  ],
+  "answer": 0,
+  "why": "„Nadie” o osobach."
+ },
+ {
+  "id": "es-b1-023",
+  "q": "Esta mañana me ___ temprano.",
+  "options": [
+   "he levantado",
+   "levanté me",
+   "he levantar",
+   "levantado"
+  ],
+  "answer": 0,
+  "why": "Pretérito perfecto."
+ },
+ {
+  "id": "es-b1-024",
+  "q": "Antes de ___, apaga la luz.",
+  "options": [
+   "salir",
+   "sales",
+   "salgas",
+   "saliendo"
+  ],
+  "answer": 0,
+  "why": "„Antes de” + bezokolicznik."
+ }
+]

@@ -1,0 +1,290 @@
+[
+ {
+  "id": "it-b2-001",
+  "q": "Se avessi tempo, ___ di più.",
+  "options": [
+   "leggerei",
+   "leggo",
+   "leggessi",
+   "leggerò"
+  ],
+  "answer": 0,
+  "why": "Okres warunkowy nierzeczywisty."
+ },
+ {
+  "id": "it-b2-002",
+  "q": "Il libro ___ ho parlato è ottimo.",
+  "options": [
+   "di cui",
+   "che",
+   "il quale",
+   "a cui"
+  ],
+  "answer": 0,
+  "why": "„Parlare di” daje „di cui”."
+ },
+ {
+  "id": "it-b2-003",
+  "q": "Benché ___ tardi, restiamo.",
+  "options": [
+   "sia",
+   "è",
+   "sarà",
+   "era"
+  ],
+  "answer": 0,
+  "why": "Po „benché” congiuntivo."
+ },
+ {
+  "id": "it-b2-004",
+  "q": "La lettera è stata ___ da Anna.",
+  "options": [
+   "scritta",
+   "scritto",
+   "scrivere",
+   "scrivendo"
+  ],
+  "answer": 0,
+  "why": "Strona bierna: zgoda rodzaju."
+ },
+ {
+  "id": "it-b2-005",
+  "q": "Penso che ieri lui ___ a casa.",
+  "options": [
+   "sia rimasto",
+   "è rimasto",
+   "rimarrà",
+   "rimanesse domani"
+  ],
+  "answer": 0,
+  "why": "Congiuntivo passato."
+ },
+ {
+  "id": "it-b2-006",
+  "q": "Volevo che tu ___ la verità.",
+  "options": [
+   "sapessi",
+   "sappia",
+   "sai",
+   "saprai"
+  ],
+  "answer": 0,
+  "why": "Congiuntivo imperfetto."
+ },
+ {
+  "id": "it-b2-007",
+  "q": "Se avessi studiato, ___ l’esame.",
+  "options": [
+   "avrei superato",
+   "supererò",
+   "superavo mai",
+   "avessi superato"
+  ],
+  "answer": 0,
+  "why": "Condizionale passato."
+ },
+ {
+  "id": "it-b2-008",
+  "q": "Mi ha detto che ___ il giorno dopo.",
+  "options": [
+   "sarebbe venuto",
+   "verrà",
+   "venga",
+   "viene"
+  ],
+  "answer": 0,
+  "why": "Przyszłość w przeszłości."
+ },
+ {
+  "id": "it-b2-009",
+  "q": "Il ragazzo ___ padre è medico studia qui.",
+  "options": [
+   "il cui",
+   "che il",
+   "di cui il suo",
+   "chi"
+  ],
+  "answer": 0,
+  "why": "„Il cui”: którego."
+ },
+ {
+  "id": "it-b2-010",
+  "q": "Esco, a meno che non ___.",
+  "options": [
+   "piova",
+   "piove",
+   "pioverà",
+   "pioveva"
+  ],
+  "answer": 0,
+  "why": "„A meno che” + congiuntivo."
+ },
+ {
+  "id": "it-b2-011",
+  "q": "Parla come se ___ tutto.",
+  "options": [
+   "sapesse",
+   "sa",
+   "sappia",
+   "saprà"
+  ],
+  "answer": 0,
+  "why": "„Come se” + imperfetto."
+ },
+ {
+  "id": "it-b2-012",
+  "q": "Il museo è stato ___ nel 1900.",
+  "options": [
+   "aperto",
+   "aprire",
+   "aperta",
+   "aprendo"
+  ],
+  "answer": 0,
+  "why": "Strona bierna."
+ },
+ {
+  "id": "it-b2-013",
+  "q": "Prima che tu ___, saluta.",
+  "options": [
+   "vada",
+   "vai",
+   "andrai",
+   "andare"
+  ],
+  "answer": 0,
+  "why": "„Prima che” + congiuntivo."
+ },
+ {
+  "id": "it-b2-014",
+  "q": "Ce l’ho ___.",
+  "options": [
+   "fatta",
+   "fatto",
+   "fare",
+   "facendo"
+  ],
+  "answer": 0,
+  "why": "„Farcela”: dać radę."
+ },
+ {
+  "id": "it-b2-015",
+  "q": "Non me ne ___ niente.",
+  "options": [
+   "importa",
+   "importo",
+   "importano",
+   "importi"
+  ],
+  "answer": 0,
+  "why": "„Importare”: obchodzić."
+ },
+ {
+  "id": "it-b2-016",
+  "q": "___ di uscire, ho chiuso le finestre.",
+  "options": [
+   "Prima",
+   "Dopo",
+   "Senza che",
+   "Poiché"
+  ],
+  "answer": 0,
+  "why": "„Prima di” + bezokolicznik."
+ },
+ {
+  "id": "it-b2-017",
+  "q": "Dopo ___ mangiato, ho dormito.",
+  "options": [
+   "aver",
+   "essere",
+   "di aver",
+   "avendo"
+  ],
+  "answer": 0,
+  "why": "„Dopo aver”."
+ },
+ {
+  "id": "it-b2-018",
+  "q": "Qualunque cosa tu ___, ti aiuto.",
+  "options": [
+   "faccia",
+   "fai",
+   "farai",
+   "facevi"
+  ],
+  "answer": 0,
+  "why": "„Qualunque” + congiuntivo."
+ },
+ {
+  "id": "it-b2-019",
+  "q": "Si dice che ___ molto ricco.",
+  "options": [
+   "sia",
+   "è stato mai",
+   "essere",
+   "sarebbe stato"
+  ],
+  "answer": 0,
+  "why": "Po „si dice che”."
+ },
+ {
+  "id": "it-b2-020",
+  "q": "La cena va ___ calda.",
+  "options": [
+   "servita",
+   "servire",
+   "servendo",
+   "serve"
+  ],
+  "answer": 0,
+  "why": "„Andare” + imiesłów: trzeba."
+ },
+ {
+  "id": "it-b2-021",
+  "q": "Me ne sono ___ presto.",
+  "options": [
+   "andato",
+   "andare",
+   "andando",
+   "andata io"
+  ],
+  "answer": 0,
+  "why": "„Andarsene”."
+ },
+ {
+  "id": "it-b2-022",
+  "q": "Nonostante ___ stanco, continuò.",
+  "options": [
+   "fosse",
+   "era",
+   "è",
+   "sarà"
+  ],
+  "answer": 0,
+  "why": "„Nonostante” + congiuntivo."
+ },
+ {
+  "id": "it-b2-023",
+  "q": "Mi fa ___ ridere.",
+  "options": [
+   "proprio",
+   "proprio di",
+   "a",
+   "da"
+  ],
+  "answer": 0,
+  "why": "„Fare ridere”."
+ },
+ {
+  "id": "it-b2-024",
+  "q": "Ha agito ___ saperlo.",
+  "options": [
+   "senza",
+   "senza di che",
+   "non",
+   "né"
+  ],
+  "answer": 0,
+  "why": "„Senza” + bezokolicznik."
+ }
+]

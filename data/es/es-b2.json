@@ -1,0 +1,290 @@
+[
+ {
+  "id": "es-b2-001",
+  "q": "Si tuviera dinero, ___ por el mundo.",
+  "options": [
+   "viajaría",
+   "viajo",
+   "viajara",
+   "viajaré"
+  ],
+  "answer": 0,
+  "why": "Tryb warunkowy."
+ },
+ {
+  "id": "es-b2-002",
+  "q": "No creo que ___ verdad.",
+  "options": [
+   "sea",
+   "es",
+   "será",
+   "era"
+  ],
+  "answer": 0,
+  "why": "Przeczenie wymaga subjuntivo."
+ },
+ {
+  "id": "es-b2-003",
+  "q": "La casa fue ___ en 1900.",
+  "options": [
+   "construida",
+   "construido",
+   "construir",
+   "construyendo"
+  ],
+  "answer": 0,
+  "why": "Strona bierna: zgoda rodzaju."
+ },
+ {
+  "id": "es-b2-004",
+  "q": "Llevo dos años ___ español.",
+  "options": [
+   "estudiando",
+   "estudiado",
+   "estudiar",
+   "estudio"
+  ],
+  "answer": 0,
+  "why": "„Llevar” + gerundio."
+ },
+ {
+  "id": "es-b2-005",
+  "q": "Quería que ___ antes.",
+  "options": [
+   "vinieras",
+   "vengas",
+   "vienes",
+   "vendrás"
+  ],
+  "answer": 0,
+  "why": "Imperfecto de subjuntivo."
+ },
+ {
+  "id": "es-b2-006",
+  "q": "Creo que ya ___ cuando lleguemos.",
+  "options": [
+   "habrán comido",
+   "comieran",
+   "hayan comer",
+   "comían mañana"
+  ],
+  "answer": 0,
+  "why": "Futuro perfecto."
+ },
+ {
+  "id": "es-b2-007",
+  "q": "Si hubiera estudiado, ___.",
+  "options": [
+   "habría aprobado",
+   "apruebo",
+   "aprobaré",
+   "apruebe"
+  ],
+  "answer": 0,
+  "why": "Condicional compuesto."
+ },
+ {
+  "id": "es-b2-008",
+  "q": "Me dijo que ___ al día siguiente.",
+  "options": [
+   "vendría",
+   "venga",
+   "vendrá ayer",
+   "viene ayer"
+  ],
+  "answer": 0,
+  "why": "Przyszłość w przeszłości."
+ },
+ {
+  "id": "es-b2-009",
+  "q": "El chico ___ padre es médico estudia aquí.",
+  "options": [
+   "cuyo",
+   "que su",
+   "quien",
+   "el cual su"
+  ],
+  "answer": 0,
+  "why": "„Cuyo”: którego."
+ },
+ {
+  "id": "es-b2-010",
+  "q": "Saldré a menos que ___.",
+  "options": [
+   "llueva",
+   "llueve",
+   "lloverá",
+   "llovía"
+  ],
+  "answer": 0,
+  "why": "„A menos que” + subjuntivo."
+ },
+ {
+  "id": "es-b2-011",
+  "q": "Habla como si ___ todo.",
+  "options": [
+   "supiera",
+   "sabe",
+   "sepa",
+   "sabrá"
+  ],
+  "answer": 0,
+  "why": "„Como si” + imperfecto."
+ },
+ {
+  "id": "es-b2-012",
+  "q": "No me parece que ___ razón.",
+  "options": [
+   "tenga",
+   "tiene",
+   "tendrá",
+   "tener"
+  ],
+  "answer": 0,
+  "why": "Zaprzeczona opinia."
+ },
+ {
+  "id": "es-b2-013",
+  "q": "Aunque me lo ___, no iré.",
+  "options": [
+   "pidas",
+   "pedir",
+   "pidiendo",
+   "pedirás"
+  ],
+  "answer": 0,
+  "why": "„Aunque” + subjuntivo."
+ },
+ {
+  "id": "es-b2-014",
+  "q": "Cuando lo ___, avísame.",
+  "options": [
+   "hayas terminado",
+   "terminarás",
+   "has terminar",
+   "terminabas"
+  ],
+  "answer": 0,
+  "why": "Przyszła czynność dokonana."
+ },
+ {
+  "id": "es-b2-015",
+  "q": "Se ___ las llaves. (a mí)",
+  "options": [
+   "me olvidaron",
+   "me olvidé",
+   "olvidó me",
+   "olvidaron mí"
+  ],
+  "answer": 0,
+  "why": "Konstrukcja mimowolności."
+ },
+ {
+  "id": "es-b2-016",
+  "q": "___ de salir, cerré la ventana.",
+  "options": [
+   "Antes",
+   "Después que",
+   "Sin que",
+   "Ya"
+  ],
+  "answer": 0,
+  "why": "„Antes de”."
+ },
+ {
+  "id": "es-b2-017",
+  "q": "Después de ___ comido, dormí.",
+  "options": [
+   "haber",
+   "estar",
+   "ser",
+   "habiendo"
+  ],
+  "answer": 0,
+  "why": "„Después de haber”."
+ },
+ {
+  "id": "es-b2-018",
+  "q": "Hagas lo que ___, te apoyo.",
+  "options": [
+   "hagas",
+   "haces",
+   "harás",
+   "hacías"
+  ],
+  "answer": 0,
+  "why": "Powtórzone subjuntivo."
+ },
+ {
+  "id": "es-b2-019",
+  "q": "La reunión ___ en la sala 3.",
+  "options": [
+   "es",
+   "está",
+   "hay",
+   "tiene lugar es"
+  ],
+  "answer": 0,
+  "why": "Miejsce wydarzenia: „ser”."
+ },
+ {
+  "id": "es-b2-020",
+  "q": "No sé ___ venir mañana.",
+  "options": [
+   "si podré",
+   "que pueda",
+   "si pueda",
+   "como podré si"
+  ],
+  "answer": 0,
+  "why": "„Si” + futuro."
+ },
+ {
+  "id": "es-b2-021",
+  "q": "Ojalá lo ___ sabido antes.",
+  "options": [
+   "hubiera",
+   "habría",
+   "he",
+   "había de"
+  ],
+  "answer": 0,
+  "why": "Żal o przeszłości."
+ },
+ {
+  "id": "es-b2-022",
+  "q": "Por ___ que sea, no lo compro.",
+  "options": [
+   "barato",
+   "baratamente",
+   "abaratar",
+   "barata vez"
+  ],
+  "answer": 0,
+  "why": "„Por … que” + subjuntivo."
+ },
+ {
+  "id": "es-b2-023",
+  "q": "Lleva tres horas ___ dormir.",
+  "options": [
+   "sin",
+   "no",
+   "con no",
+   "de no"
+  ],
+  "answer": 0,
+  "why": "„Llevar sin”."
+ },
+ {
+  "id": "es-b2-024",
+  "q": "Me alegro de que ___ aquí.",
+  "options": [
+   "estés",
+   "estás",
+   "estarás",
+   "estar tú"
+  ],
+  "answer": 0,
+  "why": "Emocja + subjuntivo."
+ }
+]
