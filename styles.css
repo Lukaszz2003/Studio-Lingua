@@ -48,3 +48,14 @@ main{min-width:0}@keyframes unfold{from{opacity:0;transform:translateY(40px)}}
 .cards{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
 /* czytelniejsze kolory języków w trybie ciemnym */
 [data-theme=dark] [data-lang=en] :is(.scene,.bar,.line,.chart){--a:#8db4ff}[data-theme=dark] [data-lang=it] :is(.scene,.bar,.line,.chart){--a:#6fd6a4}[data-theme=dark] [data-lang=es] :is(.scene,.bar,.line,.chart){--a:#ff9d86}
+
+/* języki jako znaczki pocztowe */
+.cards{padding:16px 10px;gap:40px}
+.card,.card:hover:enabled{position:relative;isolation:isolate;background:none;border:0;border-radius:0;outline:0;box-shadow:none;padding:26px 24px 24px;filter:drop-shadow(0 12px 14px #0005)}
+.card:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#fffaf0 0 0) 50% 50%/calc(100% - 20px) calc(100% - 20px) no-repeat,radial-gradient(circle,#0000 6px,#fffaf0 6.6px) -10px -10px/20px 20px round}
+.card .art{position:relative;align-self:stretch;padding:34px 8px 8px;border:2px solid var(--a);background:color-mix(in srgb,var(--a) 9%,#fffaf0)}
+.card .art:before{position:absolute;left:10px;top:6px;font:700 1.15rem 'Libre Baskerville',serif;color:var(--a)}
+.card[data-lang=en] .art:before{content:"GB · 1"}.card[data-lang=it] .art:before{content:"IT · 2"}.card[data-lang=es] .art:before{content:"ES · 3"}
+.card:after{position:absolute;right:-6px;top:-4px;width:88px;height:88px;border-radius:50%;display:grid;place-items:center;border:2px solid #43301f99;outline:1px solid #43301f77;outline-offset:-7px;color:#43301fcc;font:700 .62rem 'Libre Baskerville',serif;letter-spacing:.08em;rotate:-16deg;pointer-events:none}
+.card[data-lang=en]:after{content:"LONDYN"}.card[data-lang=it]:after{content:"RZYM"}.card[data-lang=es]:after{content:"MADRYT"}
+.card progress{width:100%}.card:hover:enabled{transform:translateY(-6px)}
