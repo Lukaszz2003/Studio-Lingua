@@ -80,3 +80,14 @@ body[data-lang=es] .map .plane{fill:#f1bf00;stroke:#aa151b}body[data-lang=es] .m
 body[data-lang=en] .map circle:nth-of-type(1),body[data-lang=it] .map circle:nth-of-type(2),body[data-lang=es] .map circle:nth-of-type(3){fill:var(--f1);stroke:var(--f2);stroke-width:5;r:13px}
 body[data-lang=en] .map text:nth-of-type(1),body[data-lang=it] .map text:nth-of-type(2),body[data-lang=es] .map text:nth-of-type(3){font-weight:700}
 [data-theme=dark] body[data-lang] .map #route{stroke:color-mix(in srgb,var(--f3) 55%,#fff)}[data-theme=dark] body[data-lang] .map circle{stroke:#fff}
+
+/* pełna flaga w tle mapy */
+.map:before,body[data-lang=es] .map:before{display:none}.map{padding:8px}
+body[data-lang=en] .map{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30' preserveAspectRatio='none'%3E%3Cpath fill='%23012169' d='M0 0h60v30H0z'/%3E%3Cpath stroke='%23fff' stroke-width='6' d='M0 0l60 30M60 0L0 30'/%3E%3Cpath stroke='%23c8102e' stroke-width='2.4' d='M0 0l60 30M60 0L0 30'/%3E%3Cpath stroke='%23fff' stroke-width='10' d='M30 0v30M0 15h60'/%3E%3Cpath stroke='%23c8102e' stroke-width='6' d='M30 0v30M0 15h60'/%3E%3C/svg%3E") center/100% 100%}
+body[data-lang=it] .map{background:linear-gradient(90deg,#008c45 33.33%,#f4f5f0 0 66.66%,#cd212a 0)}
+body[data-lang=es] .map{background:linear-gradient(#aa151b 25%,#f1bf00 0 75%,#aa151b 0)}
+body[data-lang] .map svg text{fill:#1c140c;stroke:#fff;stroke-width:7px;stroke-linejoin:round;paint-order:stroke;font-weight:700}
+body[data-lang] .map #route,[data-theme=dark] body[data-lang] .map #route{stroke:#1c140c;stroke-width:4;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff)}
+body[data-lang][data-lang] .map circle{fill:#1c140c;stroke:#fff;stroke-width:4;r:9px}
+body[data-lang=en] .map circle:nth-of-type(1),body[data-lang=it] .map circle:nth-of-type(2),body[data-lang=es] .map circle:nth-of-type(3){stroke-width:6;r:15px}
+body[data-lang][data-lang][data-lang] .map .plane{fill:#fff;stroke:#1c140c;stroke-width:3;filter:drop-shadow(0 4px 4px #0008)}body[data-lang][data-lang][data-lang] .map .plane path{stroke:#1c140c}
