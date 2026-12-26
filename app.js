@@ -69,7 +69,7 @@ async function home() {
   });
   const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik'], ['pairs', 'stamps', 'Pary', 'Połącz słowa ze znaczków'], ['cross', 'grid', 'Krzyżówka', 'Wpisz słowa w kratki'], ['bag', 'case', 'Walizka', 'Spakuj słowa na temat']]
     .map(([m, icon, name, info]) => { const c = go(m, '', 'type'); c.append(crayon(icon), text('strong', name), text('span', info)); return c; });
-  const tasks = [[today >= goal, `Odpowiedz dziś na ${goal} zadań (${today}/${goal})`], [read('history', []).some(h => h.d === day()), 'Ukończ dziś jeden zestaw'], [streak() >= 3, `Ucz się 3 dni z rzędu (${Math.min(3, streak())}/3)`]]
+  const tasks = [[today >= goal, `Odpowiedz dziś na ${goal} zadań (${today}/${goal})`], [read('history', []).some(h => h.d === day()), 'Ukończ dziś jeden zestaw zadań (gry liczą się tylko do celu)'], [streak() >= 3, `Ucz się 3 dni z rzędu (${Math.min(3, streak())}/3)`]]
     .map(([ok, label]) => text('li', label, ok ? 'done' : ''));
   const section = (id, title, ...kids) => el('section', { id }, text('h2', title), ...kids);
   const saved = read('resume', null);
@@ -110,7 +110,7 @@ function profile() {
   if (me) {
     const goal = el('select', { ariaLabel: 'Cel dzienny' }, ...[15, 30, 45].map(n => new Option(`${n} odpowiedzi dziennie`, n))); goal.value = me.goal;
     goal.onchange = () => global('users', users.map(u => u.id === me.id ? { ...u, goal: +goal.value } : u));
-    return view(text('h1', me.name), box('panel', text('h3', 'Cel dzienny'), goal), btn('Zobacz postępy', statsView, 'primary'), btn('Wyloguj', () => enter(null)));
+    return view(text('h1', me.name), box('panel', text('h3', 'Cel dzienny'), goal), btn('Zobacz postępy', statsView, 'primary'), btn('Wyloguj', () => enter(null)), dataPanel(me));
   }
   const name = el('input', { placeholder: 'Imię', ariaLabel: 'Imię', maxLength: 24 }), pin = el('input', { placeholder: 'PIN (min. 4 znaki)', ariaLabel: 'PIN', type: 'password' });
   const submit = async create => {
@@ -124,6 +124,34 @@ function profile() {
   pin.onkeydown = e => { if (e.key === 'Enter') submit(false); };
   view(text('h1', 'Witaj w Studio Lingua'), text('p', 'Aby korzystać z aplikacji, zaloguj się lub utwórz profil.', 'help'), text('p', 'Profil zapisuje postępy tylko w tej przeglądarce. PIN nie zabezpiecza danych przed osobą z dostępem do komputera, więc nie używaj PIN-u z banku ani telefonu.'),
     box('panel', name, pin, btn('Zaloguj', () => submit(false), 'primary'), btn('Utwórz profil', () => submit(true)), msg));
+}
+const keysFor = id => Object.keys(localStorage).filter(k => k.startsWith(`sl:u:${id}:`));
+function dataPanel(me) {
+  const prefix = `sl:u:${me.id}:`, info = text('p', '', 'msg');
+  const save = () => {
+    const data = Object.fromEntries(keysFor(me.id).map(k => [k.slice(prefix.length), localStorage.getItem(k)]));
+    const link = el('a', { href: URL.createObjectURL(new Blob([JSON.stringify({ app: 'studio-lingua', data })], { type: 'application/json' })), download: 'studio-lingua-postepy.json' });
+    link.click(); URL.revokeObjectURL(link.href);
+  };
+  const file = el('input', { type: 'file', accept: '.json', ariaLabel: 'Plik z postępami' });
+  file.onchange = async () => {
+    try {
+      const { app: from, data } = JSON.parse(await file.files[0].text());
+      if (from !== 'studio-lingua') throw 0;
+      const entries = Object.entries(data).filter(([, v]) => typeof v === 'string' && JSON.parse(v) !== null);
+      if (!confirm('Zastąpić obecne postępy tego profilu danymi z pliku?')) return;
+      keysFor(me.id).forEach(k => localStorage.removeItem(k));
+      entries.forEach(([k, v]) => localStorage.setItem(prefix + k, v));
+      enter(me.id);
+    } catch { info.textContent = 'Nie udało się wczytać tego pliku.'; }
+  };
+  const remove = () => {
+    if (!confirm(`Usunąć profil „${me.name}” i wszystkie jego postępy? Tego nie da się cofnąć.`)) return;
+    keysFor(me.id).forEach(k => localStorage.removeItem(k));
+    global('users', (global('users') || []).filter(u => u.id !== me.id));
+    enter(null);
+  };
+  return box('panel', text('h3', 'Twoje dane'), btn('Zapisz postępy do pliku', save), text('p', 'Wczytaj postępy z pliku:'), file, btn('Usuń profil', remove), info);
 }
 const leave = () => {
   if (game && !confirm('Przerwać grę? Jej stan nie zostanie zapisany.')) return false;
@@ -144,6 +172,7 @@ function choose(l, v) { lang = l; level = v; $('#lang').value = l; $('#level').v
 async function pairs() {
   mark('play'); const t = ++ticket; set = null; game = false;
   const words = shuffle((await loadBank(lang, level)).filter(q => q.type === 'type')).slice(0, 6); if (t !== ticket) return;
+  if (words.length < 4) return view(text('h2', 'Za mało słów na tym poziomie'), btn('Wróć na start', home, 'primary'));
   let open = [], found = 0, moves = 0, busy = false;
   const info = text('p', `Pary: 0 z ${words.length}. Ruchy: 0.`, 'lives'), end = box('modes');
   const deck = shuffle(words.flatMap(q => [{ id: q.id, label: q.q.split(': ').pop() }, { id: q.id, label: q.options[0].split('/')[0], target: true }]));
@@ -212,6 +241,7 @@ async function crossword() {
   const words = (await loadBank(lang, level)).filter(q => q.type === 'type')
     .map(q => ({ clue: q.q.split(': ').pop(), word: q.options[0].split('/')[0] })).filter(w => /^\p{L}{3,10}$/u.test(w.word));
   if (t !== ticket) return;
+  if (words.length < 4) return view(text('h2', 'Za mało słów na tym poziomie'), btn('Wróć na start', home, 'primary'));
   const { placed, cells, box: [left, top, right, bottom] } = layout(words);
   placed.sort((a, b) => a.y - b.y || a.x - b.x);
   const numbers = new Map(); placed.forEach(w => { const k = `${w.x},${w.y}`; if (!numbers.has(k)) numbers.set(k, numbers.size + 1); });
@@ -282,7 +312,7 @@ function luggage() {
   };
   const chips = shuffle([...good.map(w => [w, true]), ...other.map(w => [w, false])]).map(([w, ok]) => {
     const chip = btn(w[col], () => pack(chip, w, ok), 'chip');
-    chip.draggable = true; chip.ondragstart = e => e.dataTransfer.setData('text', String(chips.indexOf(chip)));
+    chip.lang = lang; chip.draggable = true; chip.ondragstart = e => e.dataTransfer.setData('text', String(chips.indexOf(chip)));
     chip.pack = () => pack(chip, w, ok);
     return chip;
   });
@@ -316,14 +346,14 @@ function question() {
   const feedback = el('div', { role: 'status' }), note = text('p', '');
   let answered = false, said = right.split('/')[0];
   const finish = ok => {
-    answered = true; set.touched = true; record(key(), q.id, ok);
+    answered = true; set.touched = true; if (!q.hang) record(key(), q.id, ok);
     const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + 1 });
-    const s = read('stats', { n: 0, ok: 0 }); write('stats', { n: s.n + 1, ok: s.ok + ok });
+    if (!q.hang) { const s = read('stats', { n: 0, ok: 0 }); write('stats', { n: s.n + 1, ok: s.ok + ok }); }
     feedback.className = ok ? 'won' : 'lost';
     if (ok) { fly(1); set.ok++; set.streak++; } else { set.streak = 0; set.missed.push(q); }
     keep(i + 1);
     const next = btn(i + 1 < list.length ? 'Dalej' : 'Zobacz wynik', () => { set.i++; set.i < set.list.length ? question() : summary(); }, 'primary next');
-    feedback.append(text('p', ok ? `Dobrze. ${q.type === 'type' && right.includes('/') ? 'Poprawne są: ' + right.split('/').join(', ') + '.' : q.why}` : `Nie tym razem. Poprawnie: ${right}. ${q.why}`), ...(q.type ? [btn('Posłuchaj', () => speak(said, lang))] : []), next); next.focus();
+    feedback.append(text('p', ok ? `Dobrze. ${q.type === 'type' ? 'Poprawna pisownia: ' + right.split('/').join(', ') + '.' : q.why}` : `Nie tym razem. Poprawnie: ${right}. ${q.why}`), ...(q.type ? [btn('Posłuchaj', () => speak(said, lang))] : []), next); next.focus();
   };
   let title = q.q, body;
   if (q.hang) {
@@ -352,7 +382,7 @@ function question() {
     const line = box('line'), pool = box('modes');
     const check = btn('Sprawdź', () => { if (answered) return; if (pool.children.length) { note.textContent = 'Najpierw użyj wszystkich słów.'; return; } note.textContent = ''; check.disabled = true; finish(correct(q, [...line.children].map(b => b.textContent).join(' '))); }, 'primary');
     let words = shuffle(right.split(' ')); if (words.join(' ') === right) words.reverse();
-    pool.append(...words.map(w => { const b = btn(w, () => { if (!answered) (b.parentNode === pool ? line : pool).append(b); }, 'word'); return b; }));
+    pool.append(...words.map(w => { const b = btn(w, () => { if (!answered) (b.parentNode === pool ? line : pool).append(b); }, 'word'); b.lang = lang; return b; }));
     body = [line, pool, check, note];
   } else if (q.type === 'type') {
     const input = el('input', { ariaLabel: 'Twoja odpowiedź', placeholder: 'Wpisz tłumaczenie', autocomplete: 'off', spellcheck: false });
@@ -368,16 +398,18 @@ function question() {
       if (!a.ok) e.currentTarget.classList.add('bad');
       finish(a.ok);
     }, 'option'));
-    body = [btn('Posłuchaj', () => speak(q.q, lang)), btn('Przetłumacz (MyMemory)', async () => { note.textContent = 'Tłumaczę…'; note.textContent = await translate(q.q, lang); }), note, ...opts];
+    body = [btn('Posłuchaj', () => speak(q.q, lang)), btn('Przetłumacz', async () => { note.textContent = 'Tłumaczę…'; note.textContent = await translate(q.q, lang); }), note, ...opts];
   }
   keep(i);
-  view(box('scene', art(lang), text('strong', `${LANGS[lang]}, ${level.toUpperCase()}. ${PLACE[lang]}`)), bar, meta, el('h2', { textContent: title }), ...body, feedback);
+  view(box('scene', art(lang), text('strong', `${LANGS[lang]}, ${level.toUpperCase()}. ${PLACE[lang]}`)), bar, meta, el('h2', { textContent: title, lang: q.type ? 'pl' : lang }), ...body, feedback);
 }
 function summary() {
   const { list, ok, missed } = set; set = null; write('resume', null);
   fly(ok === list.length ? 12 : 4);
-  write('done', read('done', read('history', []).length) + 1);
-  write('history', [...read('history', []), { d: day(), lang, level, ok, n: list.length }].slice(-100));
+  if (!list[0].hang) {
+    write('done', read('done', read('history', []).length) + 1);
+    write('history', [...read('history', []), { d: day(), lang, level, ok, n: list.length }].slice(-100));
+  }
   view(el('h2', { textContent: `Wynik: ${ok} z ${list.length}` }), el('p', { textContent: missed.length ? 'Błędne odpowiedzi możesz od razu powtórzyć.' : 'Cały zestaw bezbłędnie. Świetna robota.' }),
     btn('Następny zestaw', () => start(), 'primary'), ...(missed.length ? [btn('Powtórz błędne', () => start(missed))] : []), btn('Zmień poziom lub język', home));
 }
@@ -396,6 +428,9 @@ addEventListener('keydown', e => {
   if (/^[a-z]$/i.test(e.key) && e.target.tagName !== 'INPUT') $(`.key[data-k="${e.key.toLowerCase()}"]`)?.click();
   if (/^[1-4]$/.test(e.key)) document.querySelectorAll('.option')[e.key - 1]?.click();
   if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') $('.next')?.click();
+});
+addEventListener('sl-save-error', () => {
+  if (!$('.savewarn')) document.body.prepend(text('p', 'Uwaga: przeglądarka nie zapisuje danych. Postępy mogą przepaść.', 'savewarn'));
 });
 addEventListener('popstate', e => {
   if (!leave()) return history.pushState({ v: 'play' }, '');

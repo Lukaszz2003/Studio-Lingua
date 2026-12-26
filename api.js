@@ -29,4 +29,6 @@ export function speak(text, lang) {
 }
 const clean = t => t.toLowerCase().replace(/[.,!?¿¡]/g, '').replace(/’/g, "'").replace(/\s+/g, ' ').trim();
 const bare = t => clean(t).replace(/^(the |a |an |il |lo |la |el |un |una |uno |l')/, '');
-export const correct = (q, given) => q.type === 'order' ? clean(given) === clean(q.options[0]) : q.options[0].split('/').some(o => bare(o) === bare(given));
+// akcenty są opcjonalne, ale ñ to osobna litera
+const soft = t => bare(t).normalize('NFD').replace(/[\u0300-\u0302\u0308]/g, '').normalize('NFC');
+export const correct = (q, given) => q.type === 'order' ? clean(given) === clean(q.options[0]) : q.options[0].split('/').some(o => soft(o) === soft(given));

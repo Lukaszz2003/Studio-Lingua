@@ -1,5 +1,9 @@
-# Studio Lingua
+# Studio Lingua (wersja 1.1)
 
-Otwórz folder w VS Code, kliknij index.html prawym przyciskiem i wybierz „Open with Live Server”.
-Pytania: data/{en,it,es}/{a1..c2}.json (answer = numer poprawnej opcji od 0).
-Walidacja: node scripts/build-bank.mjs
+Uruchomienie: VS Code, index.html, Open with Live Server.
+Testy: node --test tests/logic.test.mjs
+
+- data/{en,it,es}/{a1..c2}.json: pytania testowe
+- extra.json: rozsypanki i tłumaczenia
+- Gry liczą się tylko do celu dziennego.
+- Profile i postępy są zapisywane w przeglądarce.

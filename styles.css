@@ -129,3 +129,7 @@ body.locked nav,body.locked #burger,body.locked #lang,body.locked #level{display
 
 /* przycisk wstecz */
 main>.goback{display:inline-block;margin:0 0 24px}
+
+/* nagłówek w jednym układzie, samoloty pod treścią */
+@media(max-width:1240px){#burger{display:block}nav{display:none;order:3;width:100%;flex-direction:column}nav.open{display:flex}}
+.fly{z-index:-1}.savewarn{margin:0;padding:10px;background:#a4432c;color:#fff;text-align:center}
