@@ -105,3 +105,9 @@ body[data-lang][data-lang][data-lang] .map .plane{fill:#fff;stroke:#1c140c;strok
 .memo.up .front{visibility:hidden}.memo.up .back{visibility:visible;animation:turn .35s}
 .memo.done .back{animation:stamped .5s}
 @keyframes turn{from{transform:scaleX(0)}}
+
+/* instrukcje i krzyżówka */
+.help{background:var(--card);border-left:5px solid var(--red);border-radius:12px;padding:14px 20px;margin:0 0 24px}
+.cross{display:grid;gap:3px;justify-content:center;margin:24px 0}.cell{position:relative;aspect-ratio:1}.cell input{width:100%;height:100%;min-height:0;padding:0;border:1.5px solid #43301f;border-radius:6px;background:#fffaf0;color:#43301f;text-align:center;text-transform:uppercase;font-weight:700;font-size:clamp(.9rem,4vw,1.4rem)}
+.cell sup{position:absolute;left:3px;top:8px;font-size:.6rem;color:#43301f;pointer-events:none}.cell.good input{background:#cfeeda}.cell.bad input{background:#f8cfc5}
+.clues .clue{display:block;width:100%;text-align:left;border-radius:12px;margin:8px 0}

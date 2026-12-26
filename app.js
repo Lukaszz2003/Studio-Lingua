@@ -33,6 +33,7 @@ const flight = map => {
   return map;
 };
 const ICONS = {
+  grid: 'M22 6h20v52H22ZM6 22h52v20H6Z',
   stamps: 'M8 8h32v36H8ZM24 20h32v36H24ZM32 30h16v16H32Z',
   plane: 'M6 14L60 32L6 50L18 32ZM18 32H60',
   compass: 'M32 6a26 26 0 1 0 .1 0M42 22L36 36L22 42L28 28ZM32 6v5M32 53v5M6 32h5M53 32h5',
@@ -63,7 +64,7 @@ async function home() {
     c.append(art(id), text('strong', LANGS[id]), text('span', `${PLACE[id]}: opanowane ${done} z ${bank.length}, do powtórki ${weak.length}`), meter(done, bank.length));
     return c;
   });
-  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik'], ['pairs', 'stamps', 'Pary', 'Połącz słowa ze znaczków']]
+  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik'], ['pairs', 'stamps', 'Pary', 'Połącz słowa ze znaczków'], ['cross', 'grid', 'Krzyżówka', 'Wpisz słowa w kratki']]
     .map(([m, icon, name, info]) => { const c = go(m, '', 'type'); c.append(crayon(icon), text('strong', name), text('span', info)); return c; });
   const tasks = [[today >= goal, `Odpowiedz dziś na ${goal} zadań (${today}/${goal})`], [read('history', []).some(h => h.d === day()), 'Ukończ dziś jeden zestaw'], [streak() >= 3, `Ucz się 3 dni z rzędu (${Math.min(3, streak())}/3)`]]
     .map(([ok, label]) => text('li', label, ok ? 'done' : ''));
@@ -146,10 +147,89 @@ async function pairs() {
     b.style.animationDelay = `${n * 0.05}s`;
     return b;
   });
-  view(box('scene', art(lang), text('strong', `${LANGS[lang]}, ${level.toUpperCase()}. ${PLACE[lang]}`)), text('h2', 'Znajdź pary'), info, box('board', ...cards), end);
+  view(box('scene', art(lang), text('strong', `${LANGS[lang]}, ${level.toUpperCase()}. ${PLACE[lang]}`)), text('h2', 'Znajdź pary'), text('p', 'Odkrywaj po dwa znaczki i łącz polskie słowo z tłumaczeniem. Zapamiętuj, gdzie leżą karty.', 'help'), info, box('board', ...cards), end);
+}
+const bare = c => c.normalize('NFD')[0].toUpperCase();
+function layout(words) {
+  let best = null;
+  for (let attempt = 0; attempt < 150; attempt++) {
+    const cells = new Map(), placed = [], at = (x, y) => cells.get(`${x},${y}`);
+    let box4 = [0, 0, 0, 0];
+    const fits = (w, x, y, dx, dy) => {
+      const n = w.word.length, b = [Math.min(box4[0], x), Math.min(box4[1], y), Math.max(box4[2], x + dx * (n - 1)), Math.max(box4[3], y + dy * (n - 1))];
+      if (b[2] - b[0] > 9 || at(x - dx, y - dy) || at(x + dx * n, y + dy * n)) return false;
+      let crossings = 0;
+      for (let i = 0; i < n; i++) {
+        const cx = x + dx * i, cy = y + dy * i, c = at(cx, cy);
+        if (c) { if (bare(c.letter) !== bare(w.word[i]) || c[dx ? 'across' : 'down']) return false; crossings++; }
+        else if (at(cx + dy, cy + dx) || at(cx - dy, cy - dx)) return false;
+      }
+      return crossings > 0 || !placed.length ? b : false;
+    };
+    const put = (w, x, y, dx, dy, b) => {
+      box4 = b;
+      [...w.word].forEach((letter, i) => { const k = `${x + dx * i},${y + dy * i}`, c = cells.get(k) || { letter }; c[dx ? 'across' : 'down'] = true; cells.set(k, c); });
+      placed.push({ ...w, x, y, dx, dy });
+    };
+    for (const w of shuffle(words)) {
+      if (placed.length === 7) break;
+      if (!placed.length) { if (w.word.length <= 10) put(w, 0, 0, 1, 0, [0, 0, w.word.length - 1, 0]); continue; }
+      const options = [];
+      for (const [key, c] of cells) {
+        const [x, y] = key.split(',').map(Number), dx = c.across ? 0 : 1, dy = 1 - dx;
+        if (c.across && c.down) continue;
+        [...w.word].forEach((l, i) => { if (bare(l) === bare(c.letter)) { const b = fits(w, x - dx * i, y - dy * i, dx, dy); if (b) options.push([w, x - dx * i, y - dy * i, dx, dy, b]); } });
+      }
+      if (options.length) put(...shuffle(options)[0]);
+    }
+    if (!best || placed.length > best.placed.length) best = { placed, cells, box: box4 };
+  }
+  return best;
+}
+async function crossword() {
+  const t = ++ticket; set = null;
+  const words = (await loadBank(lang, level)).filter(q => q.type === 'type')
+    .map(q => ({ clue: q.q.split(': ').pop(), word: q.options[0].split('/')[0] })).filter(w => /^\p{L}{3,10}$/u.test(w.word));
+  if (t !== ticket) return;
+  const { placed, cells, box: [left, top, right, bottom] } = layout(words);
+  placed.sort((a, b) => a.y - b.y || a.x - b.x);
+  const numbers = new Map(); placed.forEach(w => { const k = `${w.x},${w.y}`; if (!numbers.has(k)) numbers.set(k, numbers.size + 1); });
+  const inputs = new Map(), grid = box('cross'), info = text('p', '', 'lives');
+  let current = placed[0], done = false;
+  const keysOf = w => [...w.word].map((_, i) => `${w.x + w.dx * i},${w.y + w.dy * i}`);
+  const step = (k, by) => { const list = keysOf(current), next = list[list.indexOf(k) + by]; if (next) inputs.get(next).focus(); };
+  grid.style.gridTemplateColumns = `repeat(${right - left + 1}, minmax(0, 46px))`;
+  for (const [k, c] of cells) {
+    const [x, y] = k.split(',').map(Number), input = el('input', { maxLength: 1, autocomplete: 'off', spellcheck: false, ariaLabel: `Kratka ${x - left + 1}, ${y - top + 1}` });
+    input.onfocus = () => { if (!keysOf(current).includes(k)) current = placed.find(w => keysOf(w).includes(k)); input.select(); };
+    input.oninput = () => { input.parentNode.classList.remove('good', 'bad'); if (input.value) step(k, 1); };
+    input.onkeydown = e => { if (e.key === 'Backspace' && !input.value) { e.preventDefault(); step(k, -1); } };
+    const cell = el('label', { className: 'cell' }, text('sup', numbers.get(k) || ''), input);
+    cell.style.gridColumn = x - left + 1; cell.style.gridRow = y - top + 1;
+    inputs.set(k, input); grid.append(cell);
+  }
+  const clue = w => btn(`${numbers.get(`${w.x},${w.y}`)}. ${w.clue} (${w.word.length})`, () => { current = w; inputs.get(`${w.x},${w.y}`).focus(); }, 'clue');
+  const check = () => {
+    let wrong = 0;
+    for (const [k, input] of inputs) {
+      const ok = input.value && bare(input.value) === bare(cells.get(k).letter);
+      if (!ok) wrong++;
+      input.parentNode.classList.remove('good', 'bad');
+      if (input.value) input.parentNode.classList.add(ok ? 'good' : 'bad');
+      if (ok) input.value = cells.get(k).letter;
+    }
+    info.textContent = wrong ? `Zostało kratek do poprawienia: ${wrong}.` : 'Brawo! Krzyżówka rozwiązana.';
+    if (!wrong && !done) { done = true; fly(10); const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + placed.length }); }
+  };
+  const reveal = () => { done = true; for (const [k, input] of inputs) input.value = cells.get(k).letter; info.textContent = 'To jest rozwiązanie.'; };
+  view(box('scene', art(lang), text('strong', `${LANGS[lang]}, ${level.toUpperCase()}. ${PLACE[lang]}`)), text('h2', 'Krzyżówka'),
+    text('p', 'Przetłumacz polskie słowa i wpisz je w kratki. Kliknij hasło, aby przejść do jego pierwszej kratki, a na końcu naciśnij „Sprawdź”.', 'help'),
+    grid, info, box('modes', btn('Sprawdź', check, 'primary'), btn('Pokaż rozwiązanie', reveal), btn('Nowa krzyżówka', crossword)),
+    ...[['Poziomo', 1], ['Pionowo', 0]].map(([title, dx]) => box('panel clues', text('h3', title), ...placed.filter(w => w.dx === dx).map(clue))));
 }
 async function start(only) {
   if (!only && mode === 'pairs') return pairs();
+  if (!only && mode === 'cross') return crossword();
   const t = ++ticket, bank = (await loadBank(lang, level)).filter(q => mode === 'all' || (q.type || 'choice') === (mode === 'hang' ? 'type' : mode)); if (t !== ticket) return;
   if (!bank.length) return view(el('h2', { textContent: 'Ten poziom nie ma jeszcze pytań' }), btn('Wróć i wybierz A1', home, 'primary'));
   const list = only ? shuffle(only) : mode === 'hang' ? shuffle(bank).slice(0, 10).map(q => ({ ...q, hang: true })) : pickSet(bank, progress(key()));
@@ -198,7 +278,7 @@ function question() {
       b.dataset.k = k; return b;
     }));
     draw();
-    body = [sky, lives, slots, keys];
+    body = [text('p', 'Odgadnij tłumaczenie polskiego słowa. Klikaj litery lub wpisuj je z klawiatury. Masz 6 błędów, zanim samolocik wyląduje.', 'help'), sky, lives, slots, keys];
   } else if (q.type === 'order') {
     title = `Ułóż zdanie: ${q.q}`;
     const line = box('line'), pool = box('modes');
