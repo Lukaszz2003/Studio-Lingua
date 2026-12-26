@@ -7,7 +7,7 @@ const mark = v => { if (history.state?.v !== v) history.pushState({ v }, ''); };
 const key = (l = lang) => `${l}:${level}`;
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
 const btn = (text, onclick, className = '') => el('button', { textContent: text, onclick, className });
-const view = (...nodes) => { const draw = () => { app.replaceChildren(...nodes); globalThis.scrollTo?.(0, 0); }; document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches ? document.startViewTransition(draw) : draw(); };
+const view = (...nodes) => { const inner = who() && !nodes.some(n => n.className === 'hero'); const draw = () => { app.replaceChildren(...(inner ? [btn('← Wstecz', () => history.back(), 'goback')] : []), ...nodes); globalThis.scrollTo?.(0, 0); }; document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches ? document.startViewTransition(draw) : draw(); };
 const who = () => (global('users') || []).find(u => u.id === global('user'));
 const chip = () => { document.body.classList.toggle('locked', !who()); $('#who').textContent = who()?.name || 'Zaloguj'; };
 const ART = {
