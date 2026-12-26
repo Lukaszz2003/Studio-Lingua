@@ -123,3 +123,6 @@ body[data-lang][data-lang][data-lang] .map .plane{fill:#fff;stroke:#1c140c;strok
 /* podpis licznika dziennego */
 .goal{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:230px}.goal strong{margin-top:14px}.goal span{font-size:.85rem;line-height:1.4}
 @media(max-width:600px){.goal{margin:0 auto}}
+
+/* przed zalogowaniem */
+body.locked nav,body.locked #burger,body.locked #lang,body.locked #level{display:none}body.locked main{max-width:560px}body.locked main input{display:block;width:100%;margin:0 0 14px}

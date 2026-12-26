@@ -8,7 +8,7 @@ const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.crea
 const btn = (text, onclick, className = '') => el('button', { textContent: text, onclick, className });
 const view = (...nodes) => { const draw = () => { app.replaceChildren(...nodes); globalThis.scrollTo?.(0, 0); }; document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches ? document.startViewTransition(draw) : draw(); };
 const who = () => (global('users') || []).find(u => u.id === global('user'));
-const chip = () => { $('#who').textContent = who()?.name || 'Zaloguj'; };
+const chip = () => { document.body.classList.toggle('locked', !who()); $('#who').textContent = who()?.name || 'Zaloguj'; };
 const ART = {
   en: '<path pathLength="1" d="M2 92H138M28 92V30h18v62M94 92V30h18v62M28 30l9-18 9 18M94 30l9-18 9 18M46 42h48M46 50h48M2 80Q20 72 28 40M138 80Q120 72 112 40M46 50Q70 100 94 50M34 92V76q3-7 6 0v16M100 92V76q3-7 6 0v16M2 106q12-7 24 0t24 0t24 0t24 0t24 0t18 0"/>',
   it: '<path pathLength="1" d="M8 108H134M12 108V40Q45 14 88 22L92 36l12 2 4 16 18 6v48M12 62q58-20 114 2M12 85q58-16 114 1M20 56v-9q5-7 10 0v7M40 52v-10q5-7 10 0v9M62 51v-10q5-7 10 0v10M20 80v-10q5-7 10 0v8M40 76v-10q5-7 10 0v9M62 75v-10q5-7 10 0v10M86 77V67q5-7 10 0v12M20 108V94q5-8 10 0v14M40 108V93q5-8 10 0v15M62 108V92q5-8 10 0v16M86 108V93q5-8 10 0v15M108 108V95q5-8 10 0v13"/>',
@@ -54,6 +54,7 @@ async function overview() {
   }));
 }
 async function home() {
+  if (!who()) return profile();
   const t = ++ticket; set = null; document.body.dataset.lang = lang;
   const data = await overview(); if (t !== ticket) return;
   const today = read('days', {})[day()] || 0, goal = who()?.goal || 15, s = read('stats', { n: 0, ok: 0 });
@@ -81,6 +82,7 @@ function page(kind) {
 }
 const jump = id => async () => { await home(); setTimeout(() => $('#' + id)?.scrollIntoView({ behavior: 'smooth' }), 300); };
 async function statsView() {
+  if (!who()) return profile();
   const t = ++ticket; set = null; const data = await overview(); if (t !== ticket) return;
   const days = read('days', {}), week = [6,5,4,3,2,1,0].map(i => [day(i), days[day(i)] || 0]), top = Math.max(1, ...week.map(w => w[1]));
   const chart = box('chart', ...week.map(([d, n]) => { const bar = el('i'); bar.style.height = `${100 * n / top}px`; return box('', text('b', n), bar, text('span', d.slice(8) + '.' + d.slice(5, 7))); }));
@@ -115,7 +117,8 @@ function profile() {
     if (!found || found.pin !== await hash(found.id + pin.value)) return msg.textContent = found ? 'Nieprawidłowy PIN.' : 'Nie ma takiego profilu pod tym adresem strony. Kliknij „Utwórz profil”.';
     enter(found.id);
   };
-  view(text('h1', 'Twój profil'), text('p', 'Profil zapisuje postępy tylko w tej przeglądarce. PIN nie zabezpiecza danych przed osobą z dostępem do komputera, więc nie używaj PIN-u z banku ani telefonu.'),
+  pin.onkeydown = e => { if (e.key === 'Enter') submit(false); };
+  view(text('h1', 'Witaj w Studio Lingua'), text('p', 'Aby korzystać z aplikacji, zaloguj się lub utwórz profil.', 'help'), text('p', 'Profil zapisuje postępy tylko w tej przeglądarce. PIN nie zabezpiecza danych przed osobą z dostępem do komputera, więc nie używaj PIN-u z banku ani telefonu.'),
     box('panel', name, pin, btn('Zaloguj', () => submit(false), 'primary'), btn('Utwórz profil', () => submit(true)), msg));
 }
 const leave = () => !set || !(set.i || set.touched) || confirm('Przerwać zestaw? Udzielone odpowiedzi zostaną zapisane.');
