@@ -59,7 +59,7 @@ async function home() {
   const today = read('days', {})[day()] || 0, goal = who()?.goal || 15, s = read('stats', { n: 0, ok: 0 });
   const ring = text('i', `${today}/${goal}`, 'ring'); ring.style.setProperty('--p', Math.min(100, 100 * today / goal));
   const go = (m, label, cls) => btn(label, () => { mode = m; start(); }, cls);
-  const hero = box('hero', box('', text('h1', `${HELLO[lang]} ${who()?.name || ''}`), text('p', 'Ucz się po trochu, ale codziennie. Wybierz język i zacznij.'), go('all', `Ćwicz: ${LANGS[lang].toLowerCase()} ${level.toUpperCase()}`, 'primary')), ring);
+  const hero = box('hero', box('', text('h1', `${HELLO[lang]} ${who()?.name || ''}`), text('p', 'Ucz się po trochu, ale codziennie. Wybierz język i zacznij.'), go('all', `Ćwicz: ${LANGS[lang].toLowerCase()} ${level.toUpperCase()}`, 'primary')), box('goal', ring, text('strong', 'Zadania na dziś'), text('span', today >= goal ? 'Cel wykonany! Licznik wyzeruje się jutro.' : `Zostało: ${goal - today}. Licznik zeruje się codziennie.`)));
   const cards = data.map(({ id, bank, done, weak }) => {
     const c = btn('', () => { mode = 'all'; choose(id, level); start(); }, 'card'); c.dataset.lang = id; c.disabled = !bank.length;
     c.append(art(id), text('strong', LANGS[id]), text('span', `${PLACE[id]}: opanowane ${done} z ${bank.length}, do powtórki ${weak.length}`), meter(done, bank.length));
@@ -372,3 +372,8 @@ addEventListener('keydown', e => {
   if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') $('.next')?.click();
 });
 choose(lang, level); chip(); home();
+
+let shownDay = day();
+const newDay = () => { if (day() === shownDay) return; shownDay = day(); if ($('#cwiczenia')) home(); };
+setInterval(newDay, 30000);
+addEventListener('visibilitychange', newDay);

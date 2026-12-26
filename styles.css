@@ -119,3 +119,7 @@ body[data-lang][data-lang][data-lang] .map .plane{fill:#fff;stroke:#1c140c;strok
 .suitcase:after{content:"";position:absolute;inset:0 56px;border-inline:14px solid #43301f55;pointer-events:none}
 .suitcase strong{display:inline-block;background:#fffaf0;color:#43301f;padding:6px 20px;border-radius:8px;font-size:1.35rem;rotate:-2deg}
 .packed{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}.item{background:#fffaf0;color:#43301f;padding:6px 16px;border-radius:99px;animation:thud .45s both}
+
+/* podpis licznika dziennego */
+.goal{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:230px}.goal strong{margin-top:14px}.goal span{font-size:.85rem;line-height:1.4}
+@media(max-width:600px){.goal{margin:0 auto}}
