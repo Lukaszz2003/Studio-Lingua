@@ -2,7 +2,7 @@ import { read, write } from './storage.js';
 export const valid = q => q && typeof q.id === 'string' && typeof q.q === 'string' && Array.isArray(q.options)
   && new Set(q.options).size === 4 && Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4 && typeof q.why === 'string';
 export async function loadBank(lang, level) {
-  const get = async url => { try { const r = await fetch(url); return r.ok ? await r.json() : null; } catch { return null; } };
+  const get = async url => { try { const r = await fetch(url); if (!r.ok) throw 0; return await r.json(); } catch { throw Object.assign(new Error(url), { name: 'LoadError' }); } };
   const [mc, extra] = await Promise.all([get(`data/${lang}/${level}.json`), get('extra.json')]);
   return [...(mc || []).filter(valid), ...(extra?.[`${lang}-${level}`] || [])];
 }
