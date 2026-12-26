@@ -33,6 +33,7 @@ const flight = map => {
   return map;
 };
 const ICONS = {
+  plane: 'M6 14L60 32L6 50L18 32ZM18 32H60',
   compass: 'M32 6a26 26 0 1 0 .1 0M42 22L36 36L22 42L28 28ZM32 6v5M32 53v5M6 32h5M53 32h5',
   test: 'M16 12h32v46H16ZM25 12V7h14v5M22 27l4 4 7-8M37 29h6M22 43l4 4 7-8M37 45h6',
   blocks: 'M5 14h24v17H5ZM35 10l23 4-3 17-23-4ZM17 39h27v17H17ZM12 23h10M41 19l10 2M24 48h13',
@@ -61,7 +62,7 @@ async function home() {
     c.append(art(id), text('strong', LANGS[id]), text('span', `${PLACE[id]}: opanowane ${done} z ${bank.length}, do powtórki ${weak.length}`), meter(done, bank.length));
     return c;
   });
-  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo']]
+  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik']]
     .map(([m, icon, name, info]) => { const c = go(m, '', 'type'); c.append(crayon(icon), text('strong', name), text('span', info)); return c; });
   const tasks = [[today >= goal, `Odpowiedz dziś na ${goal} zadań (${today}/${goal})`], [read('history', []).some(h => h.d === day()), 'Ukończ dziś jeden zestaw'], [streak() >= 3, `Ucz się 3 dni z rzędu (${Math.min(3, streak())}/3)`]]
     .map(([ok, label]) => text('li', label, ok ? 'done' : ''));
@@ -118,9 +119,9 @@ const leave = () => !set || !(set.i || set.touched) || confirm('Przerwać zestaw
 function choose(l, v) { lang = l; level = v; $('#lang').value = l; $('#level').value = v; write('last', { lang, level }); document.body.dataset.lang = l; }
 
 async function start(only) {
-  const t = ++ticket, bank = (await loadBank(lang, level)).filter(q => mode === 'all' || (q.type || 'choice') === mode); if (t !== ticket) return;
+  const t = ++ticket, bank = (await loadBank(lang, level)).filter(q => mode === 'all' || (q.type || 'choice') === (mode === 'hang' ? 'type' : mode)); if (t !== ticket) return;
   if (!bank.length) return view(el('h2', { textContent: 'Ten poziom nie ma jeszcze pytań' }), btn('Wróć i wybierz A1', home, 'primary'));
-  const list = only ? shuffle(only) : pickSet(bank, progress(key()));
+  const list = only ? shuffle(only) : mode === 'hang' ? shuffle(bank).slice(0, 10).map(q => ({ ...q, hang: true })) : pickSet(bank, progress(key()));
   if (!list.length) {
     const weak = bank.filter(q => progress(key()).weak.includes(q.id));
     return view(el('h2', { textContent: 'Wszystkie pytania z tego poziomu już za Tobą' }),
@@ -146,7 +147,28 @@ function question() {
     feedback.append(text('p', ok ? `Dobrze. ${q.type === 'type' && right.includes('/') ? 'Poprawne są: ' + right.split('/').join(', ') + '.' : q.why}` : `Nie tym razem. Poprawnie: ${right}. ${q.why}`), ...(q.type ? [btn('Posłuchaj', () => speak(said, lang))] : []), next); next.focus();
   };
   let title = q.q, body;
-  if (q.type === 'order') {
+  if (q.hang) {
+    const word = right.split('/')[0], base = c => c.normalize('NFD')[0].toLowerCase(), isLetter = c => /\p{L}/u.test(c);
+    const used = new Set(); let errors = 0;
+    title = `Zgadnij: ${q.q.split(': ').pop()}`;
+    const sky = box('sky'); sky.innerHTML = `<svg viewBox="0 0 320 170" aria-hidden="true"><path class="ground" d="M0 160q40-10 80 0t80 0t80 0t80 0"/><g class="glider"><g transform="translate(150 24) scale(1.7)">${PLANE.replace(/<\/?svg[^>]*>/g, '')}</g></g></svg>`;
+    const slots = box('slots'), keys = box('keys'), lives = text('p', 'Pozostało prób: 6', 'lives');
+    const draw = all => slots.replaceChildren(...[...word].map(c => text('span', !isLetter(c) ? c : all || used.has(base(c)) ? c : '', isLetter(c) ? 'slot' : 'gap')));
+    keys.append(...'abcdefghijklmnopqrstuvwxyz'.split('').map(k => {
+      const b = btn(k, () => {
+        if (answered || used.has(k)) return;
+        used.add(k); b.disabled = true;
+        const hit = [...word].some(c => base(c) === k); b.className = hit ? 'key hit' : 'key miss';
+        if (!hit) { errors++; lives.textContent = `Pozostało prób: ${6 - errors}`; sky.querySelector('.glider').style.transform = `translate(${(errors % 2 ? 1 : -1) * 18}px, ${errors * 17}px)`; }
+        draw();
+        const won = [...word].every(c => !isLetter(c) || used.has(base(c)));
+        if (won || errors === 6) { draw(true); sky.classList.add(won ? 'safe' : 'crash'); finish(won); }
+      }, 'key');
+      b.dataset.k = k; return b;
+    }));
+    draw();
+    body = [sky, lives, slots, keys];
+  } else if (q.type === 'order') {
     title = `Ułóż zdanie: ${q.q}`;
     const line = box('line'), pool = box('modes');
     const check = btn('Sprawdź', () => { if (answered) return; if (pool.children.length) { note.textContent = 'Najpierw użyj wszystkich słów.'; return; } note.textContent = ''; check.disabled = true; finish(correct(q, [...line.children].map(b => b.textContent).join(' '))); }, 'primary');
@@ -190,6 +212,7 @@ theme(global('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? '
 $('#theme').onclick = () => theme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
 addEventListener('keydown', e => {
   if (!set || e.ctrlKey || e.metaKey || e.altKey || e.target.tagName === 'SELECT') return;
+  if (/^[a-z]$/i.test(e.key) && e.target.tagName !== 'INPUT') $(`.key[data-k="${e.key.toLowerCase()}"]`)?.click();
   if (/^[1-4]$/.test(e.key)) document.querySelectorAll('.option')[e.key - 1]?.click();
   if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') $('.next')?.click();
 });

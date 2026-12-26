@@ -59,3 +59,10 @@ main{min-width:0}@keyframes unfold{from{opacity:0;transform:translateY(40px)}}
 .card:after{position:absolute;right:-6px;top:-4px;width:88px;height:88px;border-radius:50%;display:grid;place-items:center;border:2px solid #43301f99;outline:1px solid #43301f77;outline-offset:-7px;color:#43301fcc;font:700 .62rem 'Libre Baskerville',serif;letter-spacing:.08em;rotate:-16deg;pointer-events:none}
 .card[data-lang=en]:after{content:"LONDYN"}.card[data-lang=it]:after{content:"RZYM"}.card[data-lang=es]:after{content:"MADRYT"}
 .card progress{width:100%}.card:hover:enabled{transform:translateY(-6px)}
+
+/* wisielec */
+.sky{border-radius:22px;overflow:hidden;background:linear-gradient(#bfe0f5,#fff6df)}.sky svg{display:block;width:100%;max-height:220px;fill:#fff;stroke:#43301f;stroke-width:2;stroke-linejoin:round}.sky .ground{fill:none;stroke:#1d7a52;stroke-width:4}
+.glider{transition:transform .7s cubic-bezier(.3,1.5,.5,1)}.sky g g path{animation:pop 2.5s infinite}.sky.safe .glider{animation:away 1.6s forwards ease-in}.sky.crash{animation:shake .5s}@keyframes away{to{translate:260px -120px}}
+.lives{text-align:center}.slots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0}.slot{width:34px;height:48px;border-bottom:3px solid var(--ink);text-align:center;font-size:1.7rem;font-weight:700}.gap{width:18px;font-size:1.7rem;text-align:center}
+.keys{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:620px;margin:24px auto}.keys .key{min-width:46px;padding:8px 0;border-radius:12px;text-transform:uppercase}.keys .hit{background:#2e7d4f;color:#fff;opacity:1}.keys .miss{opacity:.3}
+@media(max-width:600px){.keys{gap:6px}.keys .key{min-width:40px}.slot{width:24px}}
