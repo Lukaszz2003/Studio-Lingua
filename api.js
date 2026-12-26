@@ -31,4 +31,8 @@ const clean = t => t.toLowerCase().replace(/[.,!?¿¡]/g, '').replace(/’/g, "'
 const bare = t => clean(t).replace(/^(the |a |an |il |lo |la |el |un |una |uno |l')/, '');
 // akcenty są opcjonalne, ale ñ to osobna litera
 const soft = t => bare(t).normalize('NFD').replace(/[\u0300-\u0302\u0308]/g, '').normalize('NFC');
-export const correct = (q, given) => q.type === 'order' ? clean(given) === clean(q.options[0]) : q.options[0].split('/').some(o => soft(o) === soft(given));
+// określenie czasu może stać na początku albo na końcu zdania
+const TIMES = ['yesterday', 'today', 'tomorrow', 'now', 'a year ago', 'last year', 'ieri', 'oggi', 'domani', 'adesso', 'un anno fa', "l'anno scorso", 'ayer', 'hoy', 'mañana', 'ahora', 'hace un año', 'el año pasado'];
+const moved = s => TIMES.flatMap(t => s.endsWith(' ' + t) ? [`${t} ${s.slice(0, -t.length - 1)}`] : s.startsWith(t + ' ') ? [`${s.slice(t.length + 1)} ${t}`] : []);
+const orders = q => q.options[0].split('|').map(clean).flatMap(s => [s, ...moved(s)]);
+export const correct = (q, given) => q.type === 'order' ? orders(q).includes(clean(given)) : q.options[0].split('/').some(o => soft(o) === soft(given));

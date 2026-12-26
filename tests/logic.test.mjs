@@ -33,3 +33,8 @@ test('zestaw ma najwyżej 15 zadań i nie powtarza zrobionych', () => {
   assert.equal(first.length, 15);
   assert.equal(second.length, 5);
 });
+test('rozsypanka przyjmuje dopuszczalne szyki', () => {
+  const q = { type: 'order', options: ['He bought a car yesterday|x'] };
+  assert.ok(correct(q, 'Yesterday he bought a car'));
+  assert.ok(!correct(q, 'He yesterday bought a car'));
+});

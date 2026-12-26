@@ -90,7 +90,7 @@ async function statsView() {
   const days = read('days', {}), week = [6,5,4,3,2,1,0].map(i => [day(i), days[day(i)] || 0]), top = Math.max(1, ...week.map(w => w[1]));
   const chart = box('chart', ...week.map(([d, n]) => { const bar = el('i'); bar.style.height = `${100 * n / top}px`; return box('', text('b', n), bar, text('span', d.slice(8) + '.' + d.slice(5, 7))); }));
   const mistakes = () => all.filter(x => x.weak.length).map(({ id, lv, weak }) => box('panel', text('h3', `${LANGS[id]} ${lv.toUpperCase()}: ${weak.length} do powtórki`),
-    ...weak.map(q => el('details', {}, text('summary', q.q), text('p', `Poprawnie: ${q.options[q.answer]}. ${q.why}`))),
+    ...weak.map(q => el('details', {}, text('summary', q.q), text('p', `Poprawnie: ${q.options[q.answer].split('|')[0]}. ${q.why}`))),
     btn('Powtórz te pytania', () => { mode = 'all'; choose(id, lv); start(weak.slice(0, 15)); }, 'primary')));
   const all = await Promise.all(Object.keys(LANGS).flatMap(id => LEVELS.map(async lv => {
     const weakIds = progress(`${id}:${lv}`).weak;
@@ -340,7 +340,7 @@ async function start(only) {
 }
 
 function question() {
-  const { list, i } = set, q = list[i], right = q.options[q.answer];
+  const { list, i } = set, q = list[i], right = q.options[q.answer].split('|')[0];
   const bar = el('div', { className: 'bar', ariaLabel: `Pytanie ${i + 1} z ${list.length}` }, ...list.map((_, n) => el('b', { className: n < i ? (set.missed.includes(list[n]) ? 'bad' : 'good') : n === i ? 'now' : '' })));
   const meta = text('p', `Zadanie ${i + 1} z ${list.length}. Trafność ${i ? Math.round(100 * set.ok / i) : 0}%. Seria ${set.streak}.`);
   const feedback = el('div', { role: 'status' }), note = text('p', '');
