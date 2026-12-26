@@ -66,3 +66,17 @@ main{min-width:0}@keyframes unfold{from{opacity:0;transform:translateY(40px)}}
 .lives{text-align:center}.slots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0}.slot{width:34px;height:48px;border-bottom:3px solid var(--ink);text-align:center;font-size:1.7rem;font-weight:700}.gap{width:18px;font-size:1.7rem;text-align:center}
 .keys{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:620px;margin:24px auto}.keys .key{min-width:46px;padding:8px 0;border-radius:12px;text-transform:uppercase}.keys .hit{background:#2e7d4f;color:#fff;opacity:1}.keys .miss{opacity:.3}
 @media(max-width:600px){.keys{gap:6px}.keys .key{min-width:40px}.slot{width:24px}}
+
+/* odstęp między przyciskami po odpowiedzi */
+[role=status] button{margin:8px 24px 8px 0}
+
+/* mapa i samolot w barwach wybranego języka */
+body[data-lang=en]{--f1:#012169;--f2:#fff;--f3:#c8102e}body[data-lang=it]{--f1:#008c45;--f2:#fff;--f3:#cd212a}body[data-lang=es]{--f1:#aa151b;--f2:#f1bf00;--f3:#aa151b}
+.map{position:relative;overflow:hidden;padding-top:20px;background:linear-gradient(110deg,color-mix(in srgb,var(--f1) 20%,var(--card)),var(--card) 48%,color-mix(in srgb,var(--f3) 20%,var(--card)));transition:background .5s}
+.map:before{content:"";position:absolute;inset:0 0 auto;height:12px;background:linear-gradient(90deg,var(--f1) 33.3%,var(--f2) 0 66.6%,var(--f3) 0)}
+body[data-lang=es] .map:before{background:linear-gradient(var(--f1) 25%,var(--f2) 0 75%,var(--f1) 0)}
+.map #route{stroke:var(--f3)}.map .plane{fill:var(--f1);stroke:var(--f3);stroke-width:3}.map .plane path:last-child{stroke:#fff}
+body[data-lang=es] .map .plane{fill:#f1bf00;stroke:#aa151b}body[data-lang=es] .map .plane path:last-child{stroke:#aa151b}
+body[data-lang=en] .map circle:nth-of-type(1),body[data-lang=it] .map circle:nth-of-type(2),body[data-lang=es] .map circle:nth-of-type(3){fill:var(--f1);stroke:var(--f2);stroke-width:5;r:13px}
+body[data-lang=en] .map text:nth-of-type(1),body[data-lang=it] .map text:nth-of-type(2),body[data-lang=es] .map text:nth-of-type(3){font-weight:700}
+[data-theme=dark] body[data-lang] .map #route{stroke:color-mix(in srgb,var(--f3) 55%,#fff)}[data-theme=dark] body[data-lang] .map circle{stroke:#fff}
