@@ -30,3 +30,21 @@ main>h1,main>h2,main>.panel,.scene{animation:slip .6s both}main>section,.map{ani
 @media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}.plane,.fly{display:none}}
 .art .wax path{stroke-width:3.6;opacity:.8}.art .lead path{stroke:#3b3b3b;stroke-width:.8;opacity:.75}
 .plane{stroke-width:2.5}.map .plane path{transform:scale(1.35)}
+
+/* odstępy i lżejszy wygląd */
+main{padding-top:40px}main>section{margin-top:88px}h2{margin:0 0 28px}.map{margin-top:40px}.cards,.tiles{gap:28px}.tiles{margin-top:28px}
+.map,.panel,.tile,.type,.scene{border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 36px #00000018}
+.tile,.panel{padding:24px 28px}.type{padding:30px 18px;gap:8px;text-align:center}
+button,select,input{border:1px solid var(--line);border-radius:999px;padding:9px 20px}button:hover:enabled{transform:translateY(-3px);box-shadow:0 8px 20px #0002;border-color:var(--red)}
+.tools{gap:14px;align-items:center}.tools select,.tools button{background-color:transparent}.tools option{background:var(--card)}
+.primary{border-color:var(--red)}main>.primary{margin-top:28px}
+main>.option{border-radius:18px;padding:18px 24px;margin:16px 0}main>input{border-radius:18px;padding:16px 24px;margin:28px 0 0}
+.line{margin:24px 0;min-height:76px;gap:14px}.modes{gap:14px;margin:24px 0}.scene{margin-bottom:32px}.bar{margin-bottom:8px}
+.ico svg{width:68px;height:68px;fill:none;stroke:var(--red);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.ico path{stroke-dasharray:1;animation:draw 2s ease both}.type:hover .ico{animation:wiggle .6s}.type:hover .ico path{animation:redraw 1.4s ease}
+.tasks{padding:24px 32px;margin:0}.tasks li{display:flex;gap:16px;align-items:center;padding:10px 0}.tasks li:before{content:"";flex:none;width:24px;height:24px;display:grid;place-items:center;border:2px solid var(--red);border-radius:45% 55% 50% 50%;color:var(--red);font-weight:700}.tasks li.done:before{content:"✓"}
+@media(max-width:600px){main>section{margin-top:60px}.map svg{font-size:36px}}
+/* telefon: nic nie wystaje w bok */
+main{min-width:0}@keyframes unfold{from{opacity:0;transform:translateY(40px)}}
+.cards{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+/* czytelniejsze kolory języków w trybie ciemnym */
+[data-theme=dark] [data-lang=en] :is(.scene,.bar,.line,.chart){--a:#8db4ff}[data-theme=dark] [data-lang=it] :is(.scene,.bar,.line,.chart){--a:#6fd6a4}[data-theme=dark] [data-lang=es] :is(.scene,.bar,.line,.chart){--a:#ff9d86}

@@ -32,6 +32,12 @@ const flight = map => {
   requestAnimationFrame(step);
   return map;
 };
+const ICONS = {
+  compass: 'M32 6a26 26 0 1 0 .1 0M42 22L36 36L22 42L28 28ZM32 6v5M32 53v5M6 32h5M53 32h5',
+  test: 'M16 12h32v46H16ZM25 12V7h14v5M22 27l4 4 7-8M37 29h6M22 43l4 4 7-8M37 45h6',
+  blocks: 'M5 14h24v17H5ZM35 10l23 4-3 17-23-4ZM17 39h27v17H17ZM12 23h10M41 19l10 2M24 48h13',
+  pencil: 'M6 10h34v24H22l-9 8v-8H6ZM14 19h18M14 26h11M54 16l7 7-25 27-11 4 4-11ZM48 23l7 7' };
+const crayon = name => el('span', { className: 'ico', innerHTML: `<svg viewBox="0 0 64 64" aria-hidden="true"><filter id="wax-${name}" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter><g filter="url(#wax-${name})"><path pathLength="1" d="${ICONS[name]}"/></g></svg>` });
 const box = (className, ...kids) => el('div', { className }, ...kids);
 const text = (tag, t, className = '') => el(tag, { textContent: t, className });
 const tile = (value, label) => box('tile', text('strong', value), text('span', label));
@@ -55,10 +61,10 @@ async function home() {
     c.append(art(id), text('strong', LANGS[id]), text('span', `${PLACE[id]}: opanowane ${done} z ${bank.length}, do powtórki ${weak.length}`), meter(done, bank.length));
     return c;
   });
-  const types = [['all', '🎯', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', '✅', 'Test', 'Wybierz jedną z czterech'], ['order', '🧩', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', '✍️', 'Tłumaczenia', 'Wpisz słowo']]
-    .map(([m, icon, name, info]) => { const c = go(m, '', 'type'); c.append(text('i', icon), text('strong', name), text('span', info)); return c; });
+  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo']]
+    .map(([m, icon, name, info]) => { const c = go(m, '', 'type'); c.append(crayon(icon), text('strong', name), text('span', info)); return c; });
   const tasks = [[today >= goal, `Odpowiedz dziś na ${goal} zadań (${today}/${goal})`], [read('history', []).some(h => h.d === day()), 'Ukończ dziś jeden zestaw'], [streak() >= 3, `Ucz się 3 dni z rzędu (${Math.min(3, streak())}/3)`]]
-    .map(([ok, label]) => text('li', `${ok ? '✅' : '⬜'} ${label}`));
+    .map(([ok, label]) => text('li', label, ok ? 'done' : ''));
   const section = (id, title, ...kids) => el('section', { id }, text('h2', title), ...kids);
   view(hero, flight(el('div', { className: 'map', innerHTML: MAP })), section('jezyki', 'Języki', box('cards', ...cards)), section('cwiczenia', 'Ćwiczenia', box('tiles', ...types)),
     section('zadania', 'Zadania', el('ul', { className: 'panel tasks' }, ...tasks), box('tiles', tile(streak(), 'dni z rzędu'), tile(s.n, 'odpowiedzi'), tile(s.n ? Math.round(100 * s.ok / s.n) + '%' : '0%', 'trafność'), tile(read('done', read('history', []).length), 'ukończone zestawy'))));
