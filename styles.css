@@ -91,3 +91,17 @@ body[data-lang] .map #route,[data-theme=dark] body[data-lang] .map #route{stroke
 body[data-lang][data-lang] .map circle{fill:#1c140c;stroke:#fff;stroke-width:4;r:9px}
 body[data-lang=en] .map circle:nth-of-type(1),body[data-lang=it] .map circle:nth-of-type(2),body[data-lang=es] .map circle:nth-of-type(3){stroke-width:6;r:15px}
 body[data-lang][data-lang][data-lang] .map .plane{fill:#fff;stroke:#1c140c;stroke-width:3;filter:drop-shadow(0 4px 4px #0008)}body[data-lang][data-lang][data-lang] .map .plane path{stroke:#1c140c}
+
+/* pary */
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:24px 0;perspective:900px}
+.memo,.memo:hover:enabled{position:relative;min-height:130px;padding:0;border:0;border-radius:0;background:none;box-shadow:none;transform-style:preserve-3d;transition:transform .55s,translate .2s;animation:slip .5s both}.memo:hover{translate:0 -4px}
+.memo.up,.memo.up:hover:enabled{transform:rotateY(180deg)}.face{position:absolute;inset:0;display:grid;place-items:center;padding:12px;backface-visibility:hidden;border:6px dotted var(--bg);outline:2px solid var(--line);background:#fffaf0;color:#43301f;overflow-wrap:anywhere}
+.front{background:var(--a)}.front svg{width:56px;fill:#fff;stroke:#43301f;stroke-width:2}.back{transform:rotateY(180deg);font-weight:700}.back.target{color:var(--a)}
+.memo.done .back{background:#d7efdd;border-color:#2e7d4f;animation:stamped .5s}@keyframes stamped{50%{scale:1.1}}
+@media(max-width:600px){.board{grid-template-columns:repeat(3,1fr);gap:10px}.memo{min-height:100px}.face{font-size:.85rem;padding:6px}}
+/* obrót kart bez 3D: przyciski nie obsługują go poprawnie */
+.memo,.memo:hover:enabled,.memo.up,.memo.up:hover:enabled{transform:none;transform-style:flat}
+.face{backface-visibility:visible}.back,.back.target{transform:none;visibility:hidden}
+.memo.up .front{visibility:hidden}.memo.up .back{visibility:visible;animation:turn .35s}
+.memo.done .back{animation:stamped .5s}
+@keyframes turn{from{transform:scaleX(0)}}

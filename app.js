@@ -33,6 +33,7 @@ const flight = map => {
   return map;
 };
 const ICONS = {
+  stamps: 'M8 8h32v36H8ZM24 20h32v36H24ZM32 30h16v16H32Z',
   plane: 'M6 14L60 32L6 50L18 32ZM18 32H60',
   compass: 'M32 6a26 26 0 1 0 .1 0M42 22L36 36L22 42L28 28ZM32 6v5M32 53v5M6 32h5M53 32h5',
   test: 'M16 12h32v46H16ZM25 12V7h14v5M22 27l4 4 7-8M37 29h6M22 43l4 4 7-8M37 45h6',
@@ -62,7 +63,7 @@ async function home() {
     c.append(art(id), text('strong', LANGS[id]), text('span', `${PLACE[id]}: opanowane ${done} z ${bank.length}, do powtórki ${weak.length}`), meter(done, bank.length));
     return c;
   });
-  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik']]
+  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik'], ['pairs', 'stamps', 'Pary', 'Połącz słowa ze znaczków']]
     .map(([m, icon, name, info]) => { const c = go(m, '', 'type'); c.append(crayon(icon), text('strong', name), text('span', info)); return c; });
   const tasks = [[today >= goal, `Odpowiedz dziś na ${goal} zadań (${today}/${goal})`], [read('history', []).some(h => h.d === day()), 'Ukończ dziś jeden zestaw'], [streak() >= 3, `Ucz się 3 dni z rzędu (${Math.min(3, streak())}/3)`]]
     .map(([ok, label]) => text('li', label, ok ? 'done' : ''));
@@ -118,7 +119,37 @@ function profile() {
 const leave = () => !set || !(set.i || set.touched) || confirm('Przerwać zestaw? Udzielone odpowiedzi zostaną zapisane.');
 function choose(l, v) { lang = l; level = v; $('#lang').value = l; $('#level').value = v; write('last', { lang, level }); document.body.dataset.lang = l; }
 
+async function pairs() {
+  const t = ++ticket; set = null;
+  const words = shuffle((await loadBank(lang, level)).filter(q => q.type === 'type')).slice(0, 6); if (t !== ticket) return;
+  let open = [], found = 0, moves = 0, busy = false;
+  const info = text('p', `Pary: 0 z ${words.length}. Ruchy: 0.`, 'lives'), end = box('modes');
+  const deck = shuffle(words.flatMap(q => [{ id: q.id, label: q.q.split(': ').pop() }, { id: q.id, label: q.options[0].split('/')[0], target: true }]));
+  const cards = deck.map((c, n) => {
+    const b = btn('', () => {
+      if (busy || b.classList.contains('up')) return;
+      b.classList.add('up'); b.ariaLabel = c.label; open.push({ b, c, n }); if (c.target) speak(c.label, lang);
+      if (open.length < 2) return;
+      moves++; const [x, y] = open;
+      if (x.c.id === y.c.id) {
+        open = []; found++; x.b.classList.add('done'); y.b.classList.add('done');
+        const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + 1 });
+        if (found === words.length) { fly(10); end.append(btn('Jeszcze raz', pairs, 'primary'), btn('Wróć na start', home)); }
+      } else {
+        busy = true;
+        setTimeout(() => { [x, y].forEach(o => { o.b.classList.remove('up'); o.b.ariaLabel = `Karta ${o.n + 1}`; }); open = []; busy = false; }, 1100);
+      }
+      info.textContent = found === words.length ? `Wszystkie pary znalezione! Ruchy: ${moves}.` : `Pary: ${found} z ${words.length}. Ruchy: ${moves}.`;
+    }, 'memo');
+    b.ariaLabel = `Karta ${n + 1}`;
+    b.append(el('span', { className: 'face front', innerHTML: PLANE, ariaHidden: 'true' }), text('span', c.label, c.target ? 'face back target' : 'face back'));
+    b.style.animationDelay = `${n * 0.05}s`;
+    return b;
+  });
+  view(box('scene', art(lang), text('strong', `${LANGS[lang]}, ${level.toUpperCase()}. ${PLACE[lang]}`)), text('h2', 'Znajdź pary'), info, box('board', ...cards), end);
+}
 async function start(only) {
+  if (!only && mode === 'pairs') return pairs();
   const t = ++ticket, bank = (await loadBank(lang, level)).filter(q => mode === 'all' || (q.type || 'choice') === (mode === 'hang' ? 'type' : mode)); if (t !== ticket) return;
   if (!bank.length) return view(el('h2', { textContent: 'Ten poziom nie ma jeszcze pytań' }), btn('Wróć i wybierz A1', home, 'primary'));
   const list = only ? shuffle(only) : mode === 'hang' ? shuffle(bank).slice(0, 10).map(q => ({ ...q, hang: true })) : pickSet(bank, progress(key()));
