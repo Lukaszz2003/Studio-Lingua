@@ -33,6 +33,7 @@ const flight = map => {
   return map;
 };
 const ICONS = {
+  case: 'M8 20h48v36H8ZM23 20v-9h18v9M20 20v36M44 20v36',
   grid: 'M22 6h20v52H22ZM6 22h52v20H6Z',
   stamps: 'M8 8h32v36H8ZM24 20h32v36H24ZM32 30h16v16H32Z',
   plane: 'M6 14L60 32L6 50L18 32ZM18 32H60',
@@ -64,7 +65,7 @@ async function home() {
     c.append(art(id), text('strong', LANGS[id]), text('span', `${PLACE[id]}: opanowane ${done} z ${bank.length}, do powtórki ${weak.length}`), meter(done, bank.length));
     return c;
   });
-  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik'], ['pairs', 'stamps', 'Pary', 'Połącz słowa ze znaczków'], ['cross', 'grid', 'Krzyżówka', 'Wpisz słowa w kratki']]
+  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik'], ['pairs', 'stamps', 'Pary', 'Połącz słowa ze znaczków'], ['cross', 'grid', 'Krzyżówka', 'Wpisz słowa w kratki'], ['bag', 'case', 'Walizka', 'Spakuj słowa na temat']]
     .map(([m, icon, name, info]) => { const c = go(m, '', 'type'); c.append(crayon(icon), text('strong', name), text('span', info)); return c; });
   const tasks = [[today >= goal, `Odpowiedz dziś na ${goal} zadań (${today}/${goal})`], [read('history', []).some(h => h.d === day()), 'Ukończ dziś jeden zestaw'], [streak() >= 3, `Ucz się 3 dni z rzędu (${Math.min(3, streak())}/3)`]]
     .map(([ok, label]) => text('li', label, ok ? 'done' : ''));
@@ -227,7 +228,50 @@ async function crossword() {
     grid, info, box('modes', btn('Sprawdź', check, 'primary'), btn('Pokaż rozwiązanie', reveal), btn('Nowa krzyżówka', crossword)),
     ...[['Poziomo', 1], ['Pionowo', 0]].map(([title, dx]) => box('panel clues', text('h3', title), ...placed.filter(w => w.dx === dx).map(clue))));
 }
+// temat i słowa: polski|angielski|włoski|hiszpański
+const THEMES = `lotnisko|airport|aeroporto|aeropuerto;samolot|plane|aereo|avión;bagaż|luggage|bagaglio|equipaje;paszport|passport|passaporto|pasaporte;wycieczka|trip|viaggio|viaje;pilot|pilot|pilota|piloto;bilet|ticket|biglietto|billete;odlot|departure|partenza|salida
+restauracja|restaurant|ristorante|restaurante;kelner|waiter|cameriere|camarero;widelec|fork|forchetta|tenedor;talerz|plate|piatto|plato;rachunek|bill|conto|cuenta;zupa|soup|zuppa|sopa;kucharz|chef|cuoco|cocinero;deser|dessert|dolce|postre
+plaża|beach|spiaggia|playa;piasek|sand|sabbia|arena;fala|wave|onda|ola;muszla|shell|conchiglia|concha;morze|sea|mare|mar;parasol|parasol|ombrellone|sombrilla;krem z filtrem|sunscreen|crema solare|protector solar
+szkoła|school|scuola|escuela;nauczyciel|teacher|insegnante|profesor;ołówek|pencil|matita|lápiz;tablica|blackboard|lavagna|pizarra;lekcja|lesson|lezione|clase;zeszyt|notebook|quaderno|cuaderno;zadanie domowe|homework|compiti|deberes
+szpital|hospital|ospedale|hospital;pielęgniarka|nurse|infermiera|enfermera;lekarstwo|medicine|medicina|medicamento;pacjent|patient|paziente|paciente;karetka|ambulance|ambulanza|ambulancia;bandaż|bandage|benda|venda;operacja|surgery|intervento|operación
+gospodarstwo|farm|fattoria|granja;krowa|cow|mucca|vaca;traktor|tractor|trattore|tractor;stodoła|barn|fienile|granero;siano|hay|fieno|heno;owca|sheep|pecora|oveja;rolnik|farmer|contadino|granjero
+łazienka|bathroom|bagno|baño;mydło|soap|sapone|jabón;szczoteczka do zębów|toothbrush|spazzolino|cepillo de dientes;prysznic|shower|doccia|ducha;lustro|mirror|specchio|espejo;ręcznik|towel|asciugamano|toalla;wanna|bathtub|vasca|bañera
+las|forest|foresta|bosque;drzewo|tree|albero|árbol;grzyb|mushroom|fungo|seta;wiewiórka|squirrel|scoiattolo|ardilla;sowa|owl|gufo|búho;mech|moss|muschio|musgo;lis|fox|volpe|zorro`.split('\n').map(line => line.split(';').map(item => item.split('|')));
+let lastTheme = -1;
+function luggage() {
+  ++ticket; set = null;
+  const col = { en: 1, it: 2, es: 3 }[lang];
+  let n; do { n = Math.floor(Math.random() * THEMES.length); } while (n === lastTheme);
+  lastTheme = n;
+  const [theme, ...own] = THEMES[n];
+  const good = shuffle(own).slice(0, 5), other = shuffle(THEMES.filter((_, i) => i !== n).flatMap(t => t.slice(1))).slice(0, 5);
+  let packed = 0, errors = 0;
+  const info = text('p', 'W walizce: 0 z 5.', 'lives'), list = box('packed'), end = box('modes'), pool = box('pool');
+  const suitcase = box('suitcase', text('strong', `${theme[col]} · ${theme[0]}`), list);
+  const pack = (chip, w, ok) => {
+    if (chip.disabled || packed === 5) return;
+    chip.disabled = true; chip.textContent = `${w[col]} = ${w[0]}`; speak(w[col], lang);
+    if (ok) {
+      packed++; list.append(text('span', w[col], 'item')); chip.classList.add('in');
+      const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + 1 });
+    } else { errors++; chip.classList.add('no'); }
+    info.textContent = packed === 5 ? `Walizka spakowana! Pomyłki: ${errors}.` : `W walizce: ${packed} z 5.${ok ? '' : ' To słowo tu nie pasuje.'}`;
+    if (packed === 5) { fly(8); end.append(btn('Następna walizka', luggage, 'primary'), btn('Wróć na start', home)); }
+  };
+  const chips = shuffle([...good.map(w => [w, true]), ...other.map(w => [w, false])]).map(([w, ok]) => {
+    const chip = btn(w[col], () => pack(chip, w, ok), 'chip');
+    chip.draggable = true; chip.ondragstart = e => e.dataTransfer.setData('text', String(chips.indexOf(chip)));
+    chip.pack = () => pack(chip, w, ok);
+    return chip;
+  });
+  suitcase.ondragover = e => e.preventDefault();
+  suitcase.ondrop = e => { e.preventDefault(); chips[e.dataTransfer.getData('text')]?.pack(); };
+  pool.append(...chips);
+  view(box('scene', art(lang), text('strong', `${LANGS[lang]}. ${PLACE[lang]}`)), text('h2', 'Spakuj walizkę'),
+    text('p', 'Przeczytaj hasło na walizce i wrzuć do niej 5 słów, które do niego pasują. Kliknij słowo lub przeciągnij je na walizkę.', 'help'), pool, suitcase, info, end);
+}
 async function start(only) {
+  if (!only && mode === 'bag') return luggage();
   if (!only && mode === 'pairs') return pairs();
   if (!only && mode === 'cross') return crossword();
   const t = ++ticket, bank = (await loadBank(lang, level)).filter(q => mode === 'all' || (q.type || 'choice') === (mode === 'hang' ? 'type' : mode)); if (t !== ticket) return;

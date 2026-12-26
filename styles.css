@@ -111,3 +111,11 @@ body[data-lang][data-lang][data-lang] .map .plane{fill:#fff;stroke:#1c140c;strok
 .cross{display:grid;gap:3px;justify-content:center;margin:24px 0}.cell{position:relative;aspect-ratio:1}.cell input{width:100%;height:100%;min-height:0;padding:0;border:1.5px solid #43301f;border-radius:6px;background:#fffaf0;color:#43301f;text-align:center;text-transform:uppercase;font-weight:700;font-size:clamp(.9rem,4vw,1.4rem)}
 .cell sup{position:absolute;left:3px;top:8px;font-size:.6rem;color:#43301f;pointer-events:none}.cell.good input{background:#cfeeda}.cell.bad input{background:#f8cfc5}
 .clues .clue{display:block;width:100%;text-align:left;border-radius:12px;margin:8px 0}
+
+/* walizka */
+.pool{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:24px 0 48px}.chip{cursor:grab;animation:drop .4s both}.chip:disabled{opacity:1;cursor:default}.chip.in{background:#cfeeda;color:#1d4b2d}.chip.no{background:#f8cfc5;color:#6b1f10;animation:shake .4s}
+.suitcase{position:relative;max-width:560px;min-height:220px;margin:40px auto 16px;padding:28px 20px;border-radius:26px;background:var(--red);color:var(--card);border:3px solid #43301f;box-shadow:0 18px 30px #0004;text-align:center}
+.suitcase:before{content:"";position:absolute;left:50%;top:-34px;width:120px;height:31px;margin-left:-60px;border:8px solid #43301f;border-bottom:0;border-radius:18px 18px 0 0}
+.suitcase:after{content:"";position:absolute;inset:0 56px;border-inline:14px solid #43301f55;pointer-events:none}
+.suitcase strong{display:inline-block;background:#fffaf0;color:#43301f;padding:6px 20px;border-radius:8px;font-size:1.35rem;rotate:-2deg}
+.packed{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}.item{background:#fffaf0;color:#43301f;padding:6px 16px;border-radius:99px;animation:thud .45s both}
