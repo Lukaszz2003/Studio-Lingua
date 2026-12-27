@@ -133,3 +133,10 @@ main>.goback{display:inline-block;margin:0 0 24px}
 /* nagłówek w jednym układzie, samoloty pod treścią */
 @media(max-width:1240px){#burger{display:block}nav{display:none;order:3;width:100%;flex-direction:column}nav.open{display:flex}}
 .fly{z-index:-1}.savewarn{margin:0;padding:10px;background:#a4432c;color:#fff;text-align:center}
+
+/* odstępy przycisków, baner kraju */
+.hero button{margin:8px 20px 0 0}
+.scene{flex-wrap:wrap;padding:14px 24px}.tags{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.tags small{width:100%}
+.tag{padding:6px 18px;border-radius:99px;background:var(--a);color:#fff;font-weight:700}.tag.level{background:none;color:inherit;border:2px dashed var(--a)}
+.decor{display:flex;gap:14px;margin-left:auto}.decor .ico svg{width:52px;height:52px;stroke:var(--a)}
+@media(max-width:600px){.scene>.art svg{width:80px}.decor{margin:0}.decor .ico svg{width:38px;height:38px}}
