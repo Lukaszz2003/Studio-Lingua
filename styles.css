@@ -140,3 +140,12 @@ main>.goback{display:inline-block;margin:0 0 24px}
 .tag{padding:6px 18px;border-radius:99px;background:var(--a);color:#fff;font-weight:700}.tag.level{background:none;color:inherit;border:2px dashed var(--a)}
 .decor{display:flex;gap:14px;margin-left:auto}.decor .ico svg{width:52px;height:52px;stroke:var(--a)}
 @media(max-width:600px){.scene>.art svg{width:80px}.decor{margin:0}.decor .ico svg{width:38px;height:38px}}
+
+/* karuzela zestawów */
+.carousel{display:flex;align-items:center;gap:10px;margin:24px 0}.track{position:relative;flex:1;min-width:0;display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 6px 24px;scrollbar-width:none}
+.ticket{flex:0 0 210px;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;padding:22px 16px;background:var(--card);border:2px dashed var(--line);border-radius:22px;box-shadow:0 10px 24px #0002;transition:transform .25s;animation:slip .5s both}.ticket:hover{transform:translateY(-6px)}
+.ticket strong{font-size:3rem;line-height:1.1}.ticket small{text-transform:uppercase;letter-spacing:.12em;font-size:.7rem}.ticket button{margin-top:8px;width:100%}
+.ticket.done{background:#d7efdd;border:2px solid #2e7d4f;color:#1d4b2d}.ticket.done button{background:#2e7d4f;border-color:#2e7d4f;color:#fff}.ticket.open{border:2px solid var(--red)}
+.arrow{flex:none;width:46px;padding:0;font-size:1.6rem}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.dots .dot{width:40px;min-height:40px;padding:0;font-size:.85rem}.dots .done{background:#2e7d4f;border-color:#2e7d4f;color:#fff}.dots .open{border:2px solid var(--red)}
+@media(max-width:600px){.arrow{display:none}.ticket{flex-basis:70%}}

@@ -178,15 +178,25 @@ async function picker(m) {
   mark('play'); const t = ++ticket; set = null; mode = m;
   const bank = (await loadBank(lang, level)).filter(q => m === 'all' || (q.type || 'choice') === (m === 'hang' ? 'type' : m));
   if (t !== ticket) return;
-  const count = Math.ceil(bank.length / 10), size = Math.ceil(bank.length / count), saved = read('sets', {});
-  const tiles = Array.from({ length: count }, (_, n) => {
-    const list = bank.slice(n * size, (n + 1) * size).map(q => m === 'hang' ? { ...q, hang: true } : q), key = `${lang}:${level}:${m}:${n + 1}`, st = saved[key];
-    const done = st && st.i >= st.ids.length;
-    const b = btn('', () => st && !done ? resume(st) : (set = { list, i: 0, ok: 0, streak: 0, missed: [], key }, question()), 'type');
-    b.append(text('strong', `Zestaw ${n + 1}`), text('span', done ? `Ukończony: ${st.ok} z ${st.ids.length}. Zagraj ponownie` : st ? `W trakcie: ${st.i} z ${st.ids.length}` : `Zadań: ${list.length}`));
-    return b;
+  const count = Math.ceil(bank.length / 10), saved = read('sets', {});
+  const sets = Array.from({ length: count }, (_, n) => {
+    const list = bank.slice(Math.floor(n * bank.length / count), Math.floor((n + 1) * bank.length / count)).map(q => m === 'hang' ? { ...q, hang: true } : q);
+    const key = `${lang}:${level}:${m}:${n + 1}`, st = saved[key], state = !st ? 'new' : st.i >= st.ids.length ? 'done' : 'open';
+    const play = () => state === 'open' ? resume(st) : (set = { list, i: 0, ok: 0, streak: 0, missed: [], key }, question());
+    const info = state === 'done' ? `Wynik: ${st.ok} z ${st.ids.length}` : state === 'open' ? `Zrobione: ${st.i} z ${st.ids.length}` : `Zadań: ${list.length}`;
+    const card = box(`ticket ${state}`, text('small', state === 'done' ? '✓ Ukończony' : state === 'open' ? 'W trakcie' : 'Nowy'), text('strong', n + 1), text('span', info),
+      btn({ new: 'Start', open: 'Kontynuuj', done: 'Powtórz' }[state], play, state === 'done' ? '' : 'primary'));
+    return { card, state };
   });
-  view(banner(), text('h2', 'Wybierz zestaw'), box('tiles', ...tiles));
+  const track = box('track', ...sets.map(x => x.card));
+  const center = (n, behavior = 'smooth') => { const c = sets[n].card; track.scrollTo({ left: c.offsetLeft - (track.clientWidth - c.offsetWidth) / 2, behavior }); };
+  const slide = dir => track.scrollBy({ left: dir * track.clientWidth * .8, behavior: 'smooth' });
+  const arrow = (label, dir, name) => { const b = btn(label, () => slide(dir), 'arrow'); b.ariaLabel = name; return b; };
+  const dots = box('dots', ...sets.map((x, n) => { const b = btn(n + 1, () => center(n), `dot ${x.state}`); b.ariaLabel = `Pokaż zestaw ${n + 1}`; return b; }));
+  const done = sets.filter(x => x.state === 'done').length;
+  view(banner(), text('h2', 'Wybierz zestaw'), text('p', `Ukończone: ${done} z ${count}`), meter(done, count),
+    box('carousel', arrow('‹', -1, 'Poprzednie zestawy'), track, arrow('›', 1, 'Następne zestawy')), dots);
+  setTimeout(() => center(Math.max(0, sets.findIndex(x => x.state !== 'done')), 'auto'), 120);
 }
 const leave = () => {
   if (game && !confirm('Przerwać grę? Jej stan nie zostanie zapisany.')) return false;
