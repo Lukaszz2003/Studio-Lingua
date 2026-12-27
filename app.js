@@ -178,7 +178,7 @@ async function picker(m) {
   mark('play'); const t = ++ticket; set = null; mode = m;
   const bank = (await loadBank(lang, level)).filter(q => m === 'all' || (q.type || 'choice') === (m === 'hang' ? 'type' : m));
   if (t !== ticket) return;
-  const count = Math.ceil(bank.length / (m === 'hang' ? 10 : 15)), size = Math.ceil(bank.length / count), saved = read('sets', {});
+  const count = Math.ceil(bank.length / 10), size = Math.ceil(bank.length / count), saved = read('sets', {});
   const tiles = Array.from({ length: count }, (_, n) => {
     const list = bank.slice(n * size, (n + 1) * size).map(q => m === 'hang' ? { ...q, hang: true } : q), key = `${lang}:${level}:${m}:${n + 1}`, st = saved[key];
     const done = st && st.i >= st.ids.length;
