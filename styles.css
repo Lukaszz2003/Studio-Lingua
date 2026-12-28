@@ -149,3 +149,13 @@ main>.goback{display:inline-block;margin:0 0 24px}
 .arrow{flex:none;width:46px;padding:0;font-size:1.6rem}
 .dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.dots .dot{width:40px;min-height:40px;padding:0;font-size:.85rem}.dots .done{background:#2e7d4f;border-color:#2e7d4f;color:#fff}.dots .open{border:2px solid var(--red)}
 @media(max-width:600px){.arrow{display:none}.ticket{flex-basis:70%}}
+
+/* niski baner nad zadaniem */
+.scene{gap:14px;padding:8px 18px;margin-bottom:20px;border-radius:16px}.scene>.art svg,.scene .art svg{width:64px}.tags small{display:none}.tag{padding:3px 14px;font-size:.85rem}.decor .ico svg{width:30px;height:30px}
+@media(max-width:600px){.scene>.art,.decor{display:none}}
+#cwiczenia h3{margin:24px 0 16px;font:600 1.9rem Caveat,cursive;color:var(--red)}#cwiczenia .tiles{margin-top:0}#cwiczenia .ico svg{width:92px;height:92px}
+.games .type{background:linear-gradient(160deg,var(--card) 55%,color-mix(in srgb,var(--red) 18%,var(--card)));border:2px dashed var(--red)}
+@media(max-width:1240px){header .tools{order:1;margin-left:auto}#burger{order:2}header nav{order:3}}
+.passport{display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:center;text-align:center;margin:0 0 28px;padding:32px 24px;background:var(--card);border-radius:22px;border:2px solid var(--red);box-shadow:0 14px 36px #0002}
+.passport h2{margin:6px 0}.stars{font-size:3rem;letter-spacing:8px;color:#d99a1c;animation:thud .6s .5s both}
+.visa{display:flex;flex-direction:column;justify-content:center;width:180px;height:180px;border-radius:50%;border:5px double var(--red);color:var(--red);rotate:-10deg;animation:thud .5s both}.visa strong{font-size:1.7rem}

@@ -80,8 +80,8 @@ async function home() {
   const section = (id, title, ...kids) => el('section', { id }, text('h2', title), ...kids);
   const saved = read('resume', null);
   if (saved?.i) hero.firstChild.append(btn(`Dokończ zestaw (${saved.i} z ${saved.ids.length})`, () => resume()));
-  view(hero, flight(el('div', { className: 'map', innerHTML: MAP })), section('jezyki', 'Języki', box('cards', ...cards)), section('cwiczenia', 'Ćwiczenia', box('tiles', ...types)),
-    section('zadania', 'Zadania', el('ul', { className: 'panel tasks' }, ...tasks), box('tiles', tile(streak(), 'dni z rzędu'), tile(s.n, 'odpowiedzi'), tile(s.n ? Math.round(100 * s.ok / s.n) + '%' : '0%', 'trafność'), tile(read('done', read('history', []).length), 'ukończone zestawy'))));
+  view(hero, section('jezyki', 'Języki', box('cards', ...cards)), flight(el('div', { className: 'map', innerHTML: MAP })), section('cwiczenia', 'Ćwiczenia', text('h3', 'Zadania'), box('tiles', ...types.slice(0, 4)), text('h3', 'Gry'), box('tiles games', ...types.slice(4))),
+    section('zadania', 'Cel dnia', el('ul', { className: 'panel tasks' }, ...tasks), box('tiles', tile(streak(), 'dni z rzędu'), tile(s.n, 'odpowiedzi'), tile(s.n ? Math.round(100 * s.ok / s.n) + '%' : '0%', 'trafność'), tile(read('done', read('history', []).length), 'ukończone zestawy'))));
 }
 function page(kind) {
   mark(kind); ++ticket; set = null;
@@ -465,7 +465,10 @@ function summary() {
     write('done', read('done', read('history', []).length) + 1);
     write('history', [...read('history', []), { d: day(), lang, level, ok, n: list.length }].slice(-100));
   }
-  view(el('h2', { textContent: `Wynik: ${ok} z ${list.length}` }), el('p', { textContent: missed.length ? 'Błędne odpowiedzi możesz od razu powtórzyć.' : 'Cały zestaw bezbłędnie. Świetna robota.' }),
+  const stars = ok >= list.length * .9 ? 3 : ok >= list.length * .6 ? 2 : ok >= list.length * .3 ? 1 : 0;
+  const passport = box('passport', box('visa', text('small', 'Studio Lingua · pieczątka'), text('strong', PLACE[lang]), text('small', new Date().toLocaleDateString('pl-PL'))),
+    box('', el('div', { className: 'stars', textContent: '★'.repeat(stars) + '☆'.repeat(3 - stars), ariaLabel: `${stars} z 3 gwiazdek` }), text('h2', `Wynik: ${ok} z ${list.length}`), text('span', `${LANGS[lang]}, poziom ${level.toUpperCase()}`)));
+  view(passport, el('p', { textContent: missed.length ? 'Błędne odpowiedzi możesz od razu powtórzyć.' : 'Cały zestaw bezbłędnie. Świetna robota.' }),
     btn('Następny zestaw', () => start(), 'primary'), ...(missed.length ? [btn('Powtórz błędne', () => start(missed))] : []), btn('Zmień poziom lub język', home));
 }
 
