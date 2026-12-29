@@ -1,0 +1,914 @@
+[
+ {
+  "id": "en-c2-001",
+  "q": "Had it not been for her help, I ___.",
+  "options": [
+   "would have failed",
+   "will fail",
+   "had failed",
+   "would fail have"
+  ],
+  "answer": 0,
+  "why": "Inwersja w trybie warunkowym."
+ },
+ {
+  "id": "en-c2-002",
+  "q": "His argument does not hold ___.",
+  "options": [
+   "water",
+   "air",
+   "ground",
+   "weight"
+  ],
+  "answer": 0,
+  "why": "„Hold water” to mieć sens."
+ },
+ {
+  "id": "en-c2-003",
+  "q": "Scarcely had we left ___ it began to pour.",
+  "options": [
+   "when",
+   "than",
+   "then",
+   "that"
+  ],
+  "answer": 0,
+  "why": "„Scarcely … when”."
+ },
+ {
+  "id": "en-c2-004",
+  "q": "The new rules are tantamount ___ a ban.",
+  "options": [
+   "to",
+   "with",
+   "for",
+   "of"
+  ],
+  "answer": 0,
+  "why": "„Tantamount to”."
+ },
+ {
+  "id": "en-c2-005",
+  "q": "So ___ was the storm that flights stopped.",
+  "options": [
+   "severe",
+   "severely",
+   "severity",
+   "much severe"
+  ],
+  "answer": 0,
+  "why": "Inwersja po „so + przymiotnik”."
+ },
+ {
+  "id": "en-c2-006",
+  "q": "On no ___ should you open it.",
+  "options": [
+   "account",
+   "reason",
+   "way",
+   "cause of"
+  ],
+  "answer": 0,
+  "why": "„On no account”: pod żadnym pozorem."
+ },
+ {
+  "id": "en-c2-007",
+  "q": "He is nothing if not ___.",
+  "options": [
+   "thorough",
+   "thoroughly",
+   "thoroughness",
+   "a thorough"
+  ],
+  "answer": 0,
+  "why": "„Nothing if not”: bardzo."
+ },
+ {
+  "id": "en-c2-008",
+  "q": "The scandal brought the firm to its ___.",
+  "options": [
+   "knees",
+   "feet",
+   "legs",
+   "elbows"
+  ],
+  "answer": 0,
+  "why": "Idiom: rzucić na kolana."
+ },
+ {
+  "id": "en-c2-009",
+  "q": "Her success is in no small ___ due to luck.",
+  "options": [
+   "measure",
+   "amount of",
+   "size",
+   "quantity"
+  ],
+  "answer": 0,
+  "why": "„In no small measure”."
+ },
+ {
+  "id": "en-c2-010",
+  "q": "___ be it from me to criticise.",
+  "options": [
+   "Far",
+   "Long",
+   "Away",
+   "Distant"
+  ],
+  "answer": 0,
+  "why": "„Far be it from me”."
+ },
+ {
+  "id": "en-c2-011",
+  "q": "The report glosses ___ the risks.",
+  "options": [
+   "over",
+   "off",
+   "up to",
+   "across"
+  ],
+  "answer": 0,
+  "why": "„Gloss over”: przemilczeć."
+ },
+ {
+  "id": "en-c2-012",
+  "q": "He took it upon ___ to complain.",
+  "options": [
+   "himself",
+   "his own",
+   "him",
+   "oneself"
+  ],
+  "answer": 0,
+  "why": "„Take it upon oneself”."
+ },
+ {
+  "id": "en-c2-013",
+  "q": "Come what ___, we will finish.",
+  "options": [
+   "may",
+   "might be",
+   "will",
+   "would"
+  ],
+  "answer": 0,
+  "why": "„Come what may”."
+ },
+ {
+  "id": "en-c2-014",
+  "q": "Her argument is riddled ___ errors.",
+  "options": [
+   "with",
+   "of",
+   "by means of",
+   "from"
+  ],
+  "answer": 0,
+  "why": "„Riddled with”."
+ },
+ {
+  "id": "en-c2-015",
+  "q": "They agreed, albeit ___.",
+  "options": [
+   "reluctantly",
+   "reluctant to",
+   "reluctance",
+   "they were reluctant"
+  ],
+  "answer": 0,
+  "why": "„Albeit” + przysłówek."
+ },
+ {
+  "id": "en-c2-016",
+  "q": "The deal is all ___ done.",
+  "options": [
+   "but",
+   "than",
+   "except of",
+   "only"
+  ],
+  "answer": 0,
+  "why": "„All but”: prawie."
+ },
+ {
+  "id": "en-c2-017",
+  "q": "I would sooner you ___ nothing.",
+  "options": [
+   "said",
+   "say",
+   "will say",
+   "to say"
+  ],
+  "answer": 0,
+  "why": "„Would sooner you” + przeszły."
+ },
+ {
+  "id": "en-c2-018",
+  "q": "The evidence does not bear him ___.",
+  "options": [
+   "out",
+   "off",
+   "up to",
+   "through"
+  ],
+  "answer": 0,
+  "why": "„Bear out”: potwierdzać."
+ },
+ {
+  "id": "en-c2-019",
+  "q": "His remarks were beside the ___.",
+  "options": [
+   "point",
+   "matter",
+   "question of",
+   "case"
+  ],
+  "answer": 0,
+  "why": "„Beside the point”: nie na temat."
+ },
+ {
+  "id": "en-c2-020",
+  "q": "___ for your advice, I’d be lost.",
+  "options": [
+   "But",
+   "Except if",
+   "Without of",
+   "Unless"
+  ],
+  "answer": 0,
+  "why": "„But for”: gdyby nie."
+ },
+ {
+  "id": "en-c2-021",
+  "q": "She has an axe to ___.",
+  "options": [
+   "grind",
+   "sharpen",
+   "cut",
+   "swing"
+  ],
+  "answer": 0,
+  "why": "Mieć ukryty interes."
+ },
+ {
+  "id": "en-c2-022",
+  "q": "The plan is fraught ___ difficulty.",
+  "options": [
+   "with",
+   "of",
+   "in",
+   "by"
+  ],
+  "answer": 0,
+  "why": "„Fraught with”."
+ },
+ {
+  "id": "en-c2-023",
+  "q": "Such ___ the noise that we left.",
+  "options": [
+   "was",
+   "were",
+   "did",
+   "had"
+  ],
+  "answer": 0,
+  "why": "„Such was …”."
+ },
+ {
+  "id": "en-c2-024",
+  "q": "He paid lip ___ to reform.",
+  "options": [
+   "service",
+   "speech",
+   "word",
+   "talk"
+  ],
+  "answer": 0,
+  "why": "Puste deklaracje."
+ },
+ {
+  "id": "en-c2-025",
+  "q": "Co znaczy „lavish”?",
+  "options": [
+   "rozrzutny",
+   "pobłażliwość",
+   "wyrafinowany",
+   "zaduma"
+  ],
+  "answer": 0,
+  "why": "„lavish” to po polsku „rozrzutny”."
+ },
+ {
+  "id": "en-c2-026",
+  "q": "Jak powiedzieć po angielsku „mglisty”?",
+  "options": [
+   "nebulous",
+   "refined",
+   "hubbub",
+   "naive"
+  ],
+  "answer": 0,
+  "why": "„mglisty” to „nebulous”."
+ },
+ {
+  "id": "en-c2-027",
+  "q": "Co znaczy „shirk”?",
+  "options": [
+   "uchylać się",
+   "sedno",
+   "surowość",
+   "roztrwonić"
+  ],
+  "answer": 0,
+  "why": "„shirk” to po polsku „uchylać się”."
+ },
+ {
+  "id": "en-c2-028",
+  "q": "Jak powiedzieć po angielsku „sedno”?",
+  "options": [
+   "crux",
+   "serendipity",
+   "modesty",
+   "amass"
+  ],
+  "answer": 0,
+  "why": "„sedno” to „crux”."
+ },
+ {
+  "id": "en-c2-029",
+  "q": "Co znaczy „aloofness”?",
+  "options": [
+   "oziębłość",
+   "wyplenić",
+   "życzliwość",
+   "mrzonka"
+  ],
+  "answer": 0,
+  "why": "„aloofness” to po polsku „oziębłość”."
+ },
+ {
+  "id": "en-c2-030",
+  "q": "Jak powiedzieć po angielsku „zgiełk”?",
+  "options": [
+   "hubbub",
+   "expatiate",
+   "slander",
+   "ubiquitous"
+  ],
+  "answer": 0,
+  "why": "„zgiełk” to „hubbub”."
+ },
+ {
+  "id": "en-c2-031",
+  "q": "Co znaczy „intransigent”?",
+  "options": [
+   "nieprzejednany",
+   "niedostatek",
+   "mrzonka",
+   "przypadek szczęśliwy"
+  ],
+  "answer": 0,
+  "why": "„intransigent” to po polsku „nieprzejednany”."
+ },
+ {
+  "id": "en-c2-032",
+  "q": "Jak powiedzieć po angielsku „zaduma”?",
+  "options": [
+   "reverie",
+   "negligible",
+   "haughty",
+   "modesty"
+  ],
+  "answer": 0,
+  "why": "„zaduma” to „reverie”."
+ },
+ {
+  "id": "en-c2-033",
+  "q": "Co znaczy „naive”?",
+  "options": [
+   "naiwny",
+   "przeniknąć",
+   "popierać",
+   "unieważnić"
+  ],
+  "answer": 0,
+  "why": "„naive” to po polsku „naiwny”."
+ },
+ {
+  "id": "en-c2-034",
+  "q": "Jak powiedzieć po angielsku „niedostatek”?",
+  "options": [
+   "penury",
+   "denigrate",
+   "negligible",
+   "scheme"
+  ],
+  "answer": 0,
+  "why": "„niedostatek” to „penury”."
+ },
+ {
+  "id": "en-c2-035",
+  "q": "Co znaczy „pernicious”?",
+  "options": [
+   "zgubny",
+   "potępić",
+   "wzniecić",
+   "niestrudzony"
+  ],
+  "answer": 0,
+  "why": "„pernicious” to po polsku „zgubny”."
+ },
+ {
+  "id": "en-c2-036",
+  "q": "Jak powiedzieć po angielsku „wyrafinowany”?",
+  "options": [
+   "refined",
+   "ephemeral",
+   "subterfuge",
+   "nebulous"
+  ],
+  "answer": 0,
+  "why": "„wyrafinowany” to „refined”."
+ },
+ {
+  "id": "en-c2-037",
+  "q": "Co znaczy „brevity”?",
+  "options": [
+   "zwięzłość",
+   "krętactwo",
+   "pogarszać",
+   "sporadyczny"
+  ],
+  "answer": 0,
+  "why": "„brevity” to po polsku „zwięzłość”."
+ },
+ {
+  "id": "en-c2-038",
+  "q": "Jak powiedzieć po angielsku „skromność”?",
+  "options": [
+   "modesty",
+   "penury",
+   "stubbornness",
+   "condemn"
+  ],
+  "answer": 0,
+  "why": "„skromność” to „modesty”."
+ },
+ {
+  "id": "en-c2-039",
+  "q": "Co znaczy „annul”?",
+  "options": [
+   "unieważnić",
+   "jawny",
+   "przeniknąć",
+   "zniechęcić"
+  ],
+  "answer": 0,
+  "why": "„annul” to po polsku „unieważnić”."
+ },
+ {
+  "id": "en-c2-040",
+  "q": "Jak powiedzieć po angielsku „niezrównany”?",
+  "options": [
+   "unrivalled",
+   "hubbub",
+   "infallible",
+   "caustic"
+  ],
+  "answer": 0,
+  "why": "„niezrównany” to „unrivalled”."
+ },
+ {
+  "id": "en-c2-041",
+  "q": "Co znaczy „talkative”?",
+  "options": [
+   "gadatliwy",
+   "zgryźliwy",
+   "jawny",
+   "znikomy"
+  ],
+  "answer": 0,
+  "why": "„talkative” to po polsku „gadatliwy”."
+ },
+ {
+  "id": "en-c2-042",
+  "q": "Jak powiedzieć po angielsku „niechęć”?",
+  "options": [
+   "reluctance",
+   "beguile",
+   "caustic",
+   "denigrate"
+  ],
+  "answer": 0,
+  "why": "„niechęć” to „reluctance”."
+ },
+ {
+  "id": "en-c2-043",
+  "q": "Co znaczy „pipe dream”?",
+  "options": [
+   "mrzonka",
+   "zawiły",
+   "uległy",
+   "nieuchronny"
+  ],
+  "answer": 0,
+  "why": "„pipe dream” to po polsku „mrzonka”."
+ },
+ {
+  "id": "en-c2-044",
+  "q": "Jak powiedzieć po angielsku „wyniosły”?",
+  "options": [
+   "haughty",
+   "steadfast",
+   "deny",
+   "tacit"
+  ],
+  "answer": 0,
+  "why": "„wyniosły” to „haughty”."
+ },
+ {
+  "id": "en-c2-045",
+  "q": "Co znaczy „shrewd”?",
+  "options": [
+   "przenikliwy",
+   "oczerniać",
+   "przypadek szczęśliwy",
+   "sporadyczny"
+  ],
+  "answer": 0,
+  "why": "„shrewd” to po polsku „przenikliwy”."
+ },
+ {
+  "id": "en-c2-046",
+  "q": "Jak powiedzieć po angielsku „ubolewać”?",
+  "options": [
+   "lament",
+   "meticulous",
+   "intransigent",
+   "thwart"
+  ],
+  "answer": 0,
+  "why": "„ubolewać” to „lament”."
+ },
+ {
+  "id": "en-c2-047",
+  "q": "Co znaczy „permeate”?",
+  "options": [
+   "przeniknąć",
+   "niechęć",
+   "zwięzłość",
+   "kwestionować"
+  ],
+  "answer": 0,
+  "why": "„permeate” to po polsku „przeniknąć”."
+ },
+ {
+  "id": "en-c2-048",
+  "q": "Jak powiedzieć po angielsku „nieuchronny”?",
+  "options": [
+   "inevitable",
+   "longing",
+   "flatter",
+   "meticulous"
+  ],
+  "answer": 0,
+  "why": "„nieuchronny” to „inevitable”."
+ },
+ {
+  "id": "en-c2-049",
+  "q": "Co znaczy „squander”?",
+  "options": [
+   "roztrwonić",
+   "niedostatek",
+   "mrzonka",
+   "zwięzłość"
+  ],
+  "answer": 0,
+  "why": "„squander” to po polsku „roztrwonić”."
+ },
+ {
+  "id": "en-c2-050",
+  "q": "Jak powiedzieć po angielsku „pogarszać”?",
+  "options": [
+   "exacerbate",
+   "pernicious",
+   "condemn",
+   "infallible"
+  ],
+  "answer": 0,
+  "why": "„pogarszać” to „exacerbate”."
+ },
+ {
+  "id": "en-c2-051",
+  "q": "Co znaczy „denigrate”?",
+  "options": [
+   "oczerniać",
+   "wybredny",
+   "zbawienny",
+   "mamić"
+  ],
+  "answer": 0,
+  "why": "„denigrate” to po polsku „oczerniać”."
+ },
+ {
+  "id": "en-c2-052",
+  "q": "Jak powiedzieć po angielsku „potępić”?",
+  "options": [
+   "condemn",
+   "exacerbate",
+   "leniency",
+   "subterfuge"
+  ],
+  "answer": 0,
+  "why": "„potępić” to „condemn”."
+ },
+ {
+  "id": "en-c2-053",
+  "q": "Co znaczy „zeal”?",
+  "options": [
+   "zapał",
+   "przepych",
+   "zgubny",
+   "rozrzutny"
+  ],
+  "answer": 0,
+  "why": "„zeal” to po polsku „zapał”."
+ },
+ {
+  "id": "en-c2-054",
+  "q": "Jak powiedzieć po angielsku „skrupulatny”?",
+  "options": [
+   "meticulous",
+   "fastidious",
+   "caustic",
+   "verbosity"
+  ],
+  "answer": 0,
+  "why": "„skrupulatny” to „meticulous”."
+ },
+ {
+  "id": "en-c2-055",
+  "q": "Co znaczy „dissuade”?",
+  "options": [
+   "zniechęcić",
+   "kwestionować",
+   "oczerniać",
+   "przebiegły"
+  ],
+  "answer": 0,
+  "why": "„dissuade” to po polsku „zniechęcić”."
+ },
+ {
+  "id": "en-c2-056",
+  "q": "Jak powiedzieć po angielsku „schlebiać”?",
+  "options": [
+   "flatter",
+   "sporadic",
+   "intransigent",
+   "exacerbate"
+  ],
+  "answer": 0,
+  "why": "„schlebiać” to „flatter”."
+ },
+ {
+  "id": "en-c2-057",
+  "q": "Co znaczy „ephemeral”?",
+  "options": [
+   "ulotny",
+   "rozrzutny",
+   "mrzonka",
+   "zaprzeczać"
+  ],
+  "answer": 0,
+  "why": "„ephemeral” to po polsku „ulotny”."
+ },
+ {
+  "id": "en-c2-058",
+  "q": "Jak powiedzieć po angielsku „wychwalać”?",
+  "options": [
+   "extol",
+   "serendipity",
+   "flattery",
+   "slander"
+  ],
+  "answer": 0,
+  "why": "„wychwalać” to „extol”."
+ },
+ {
+  "id": "en-c2-059",
+  "q": "Co znaczy „kindness”?",
+  "options": [
+   "życzliwość",
+   "przepych",
+   "jawny",
+   "upór"
+  ],
+  "answer": 0,
+  "why": "„kindness” to po polsku „życzliwość”."
+ },
+ {
+  "id": "en-c2-060",
+  "q": "Jak powiedzieć po angielsku „popierać”?",
+  "options": [
+   "endorse",
+   "denigrate",
+   "scheme",
+   "exacerbate"
+  ],
+  "answer": 0,
+  "why": "„popierać” to „endorse”."
+ },
+ {
+  "id": "en-c2-061",
+  "q": "Co znaczy „tacit”?",
+  "options": [
+   "dorozumiany",
+   "popierać",
+   "zapał",
+   "upór"
+  ],
+  "answer": 0,
+  "why": "„tacit” to po polsku „dorozumiany”."
+ },
+ {
+  "id": "en-c2-062",
+  "q": "Jak powiedzieć po angielsku „pochlebstwo”?",
+  "options": [
+   "flattery",
+   "hubbub",
+   "longing",
+   "unrivalled"
+  ],
+  "answer": 0,
+  "why": "„pochlebstwo” to „flattery”."
+ },
+ {
+  "id": "en-c2-063",
+  "q": "Co znaczy „deny”?",
+  "options": [
+   "zaprzeczać",
+   "mglisty",
+   "nieuchronny",
+   "porywczy"
+  ],
+  "answer": 0,
+  "why": "„deny” to po polsku „zaprzeczać”."
+ },
+ {
+  "id": "en-c2-064",
+  "q": "Jak powiedzieć po angielsku „sporadyczny”?",
+  "options": [
+   "sporadic",
+   "refined",
+   "squander",
+   "steadfast"
+  ],
+  "answer": 0,
+  "why": "„sporadyczny” to „sporadic”."
+ },
+ {
+  "id": "en-c2-065",
+  "q": "Co znaczy „longing”?",
+  "options": [
+   "tęsknota",
+   "biegłość",
+   "mrzonka",
+   "zbawienny"
+  ],
+  "answer": 0,
+  "why": "„longing” to po polsku „tęsknota”."
+ },
+ {
+  "id": "en-c2-066",
+  "q": "Jak powiedzieć po angielsku „ospały”?",
+  "options": [
+   "sluggish",
+   "annul",
+   "cunning",
+   "nebulous"
+  ],
+  "answer": 0,
+  "why": "„ospały” to „sluggish”."
+ },
+ {
+  "id": "en-c2-067",
+  "q": "Co znaczy „leniency”?",
+  "options": [
+   "pobłażliwość",
+   "skrupulatny",
+   "jawny",
+   "naiwny"
+  ],
+  "answer": 0,
+  "why": "„leniency” to po polsku „pobłażliwość”."
+ },
+ {
+  "id": "en-c2-068",
+  "q": "Jak powiedzieć po angielsku „knuć”?",
+  "options": [
+   "scheme",
+   "aloofness",
+   "amass",
+   "ephemeral"
+  ],
+  "answer": 0,
+  "why": "„knuć” to „scheme”."
+ },
+ {
+  "id": "en-c2-069",
+  "q": "Co znaczy „acumen”?",
+  "options": [
+   "przenikliwość",
+   "zuchwałość",
+   "wybredny",
+   "krętactwo"
+  ],
+  "answer": 0,
+  "why": "„acumen” to po polsku „przenikliwość”."
+ },
+ {
+  "id": "en-c2-070",
+  "q": "Jak powiedzieć po angielsku „zgryźliwy”?",
+  "options": [
+   "caustic",
+   "impetuous",
+   "infallible",
+   "sporadic"
+  ],
+  "answer": 0,
+  "why": "„zgryźliwy” to „caustic”."
+ },
+ {
+  "id": "en-c2-071",
+  "q": "Co znaczy „audacity”?",
+  "options": [
+   "zuchwałość",
+   "zaprzeczać",
+   "mamić",
+   "zgubny"
+  ],
+  "answer": 0,
+  "why": "„audacity” to po polsku „zuchwałość”."
+ },
+ {
+  "id": "en-c2-072",
+  "q": "Jak powiedzieć po angielsku „zawiły”?",
+  "options": [
+   "intricate",
+   "proficiency",
+   "squander",
+   "fastidious"
+  ],
+  "answer": 0,
+  "why": "„zawiły” to „intricate”."
+ },
+ {
+  "id": "en-c2-073",
+  "q": "Co znaczy „kindle”?",
+  "options": [
+   "wzniecić",
+   "zwięzłość",
+   "zaprzeczać",
+   "zgiełk"
+  ],
+  "answer": 0,
+  "why": "„kindle” to po polsku „wzniecić”."
+ },
+ {
+  "id": "en-c2-074",
+  "q": "Jak powiedzieć po angielsku „obłuda”?",
+  "options": [
+   "hypocrisy",
+   "severity",
+   "eradicate",
+   "infallible"
+  ],
+  "answer": 0,
+  "why": "„obłuda” to „hypocrisy”."
+ },
+ {
+  "id": "en-c2-075",
+  "q": "Co znaczy „subterfuge”?",
+  "options": [
+   "krętactwo",
+   "wychwalać",
+   "niechęć",
+   "wyniosły"
+  ],
+  "answer": 0,
+  "why": "„subterfuge” to po polsku „krętactwo”."
+ },
+ {
+  "id": "en-c2-076",
+  "q": "Jak powiedzieć po angielsku „rozwodzić się”?",
+  "options": [
+   "expatiate",
+   "dissuade",
+   "kindle",
+   "crux"
+  ],
+  "answer": 0,
+  "why": "„rozwodzić się” to „expatiate”."
+ }
+]

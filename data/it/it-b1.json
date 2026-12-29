@@ -1,0 +1,914 @@
+[
+ {
+  "id": "it-b1-001",
+  "q": "Domani ___ a Milano.",
+  "options": [
+   "andrò",
+   "andavo",
+   "andai",
+   "andassi"
+  ],
+  "answer": 0,
+  "why": "Czas przyszły."
+ },
+ {
+  "id": "it-b1-002",
+  "q": "Penso che lui ___ ragione.",
+  "options": [
+   "abbia",
+   "ha",
+   "avrà avuto",
+   "avesse avuto"
+  ],
+  "answer": 0,
+  "why": "Po „penso che” congiuntivo."
+ },
+ {
+  "id": "it-b1-003",
+  "q": "Vorrei un caffè, ___ favore.",
+  "options": [
+   "per",
+   "di",
+   "a",
+   "da"
+  ],
+  "answer": 0,
+  "why": "„Per favore”."
+ },
+ {
+  "id": "it-b1-004",
+  "q": "Quante volte vai in palestra? ___ vado due volte.",
+  "options": [
+   "Ci",
+   "Ne",
+   "Lo",
+   "Gli"
+  ],
+  "answer": 0,
+  "why": "„Ci” zastępuje miejsce."
+ },
+ {
+  "id": "it-b1-005",
+  "q": "Se avrò tempo, ___.",
+  "options": [
+   "verrò",
+   "venivo",
+   "venissi",
+   "sono venuto"
+  ],
+  "answer": 0,
+  "why": "Okres warunkowy realny."
+ },
+ {
+  "id": "it-b1-006",
+  "q": "Quando sono arrivato, lui ___ già uscito.",
+  "options": [
+   "era",
+   "è stato",
+   "sarà",
+   "fosse"
+  ],
+  "answer": 0,
+  "why": "Trapassato prossimo."
+ },
+ {
+  "id": "it-b1-007",
+  "q": "Spero che voi ___ bene.",
+  "options": [
+   "stiate",
+   "state",
+   "starete",
+   "stavate"
+  ],
+  "answer": 0,
+  "why": "Congiuntivo po „spero che”."
+ },
+ {
+  "id": "it-b1-008",
+  "q": "Credo che domani ___.",
+  "options": [
+   "pioverà",
+   "piovesse",
+   "piovuto",
+   "piovendo"
+  ],
+  "answer": 0,
+  "why": "Przypuszczenie o przyszłości."
+ },
+ {
+  "id": "it-b1-009",
+  "q": "La ragazza ___ hai conosciuto è mia cugina.",
+  "options": [
+   "che",
+   "cui",
+   "chi",
+   "la cui"
+  ],
+  "answer": 0,
+  "why": "Zaimek względny „che”."
+ },
+ {
+  "id": "it-b1-010",
+  "q": "Mi presti la penna? Sì, ___ presto.",
+  "options": [
+   "te la",
+   "la ti",
+   "ti lo",
+   "gliela"
+  ],
+  "answer": 0,
+  "why": "Zaimki łączone."
+ },
+ {
+  "id": "it-b1-011",
+  "q": "Quando ero piccolo, mi ___ leggere.",
+  "options": [
+   "piaceva",
+   "è piaciuto spesso",
+   "piacerà",
+   "piaccia"
+  ],
+  "answer": 0,
+  "why": "Stan w przeszłości."
+ },
+ {
+  "id": "it-b1-012",
+  "q": "___ un caffè volentieri.",
+  "options": [
+   "Berrei",
+   "Bevessi",
+   "Bevuto",
+   "Bevendo"
+  ],
+  "answer": 0,
+  "why": "Grzeczne życzenie."
+ },
+ {
+  "id": "it-b1-013",
+  "q": "Lavoro qui ___ 2020.",
+  "options": [
+   "dal",
+   "da il",
+   "nel",
+   "fra il"
+  ],
+  "answer": 0,
+  "why": "„Da” + il."
+ },
+ {
+  "id": "it-b1-014",
+  "q": "Non c’è ___ di interessante in TV.",
+  "options": [
+   "niente",
+   "nessuno",
+   "alcuni",
+   "qualche"
+  ],
+  "answer": 0,
+  "why": "„Niente di”."
+ },
+ {
+  "id": "it-b1-015",
+  "q": "Bisogna ___ presto.",
+  "options": [
+   "partire",
+   "partiamo",
+   "partito",
+   "partendo"
+  ],
+  "answer": 0,
+  "why": "„Bisogna” + bezokolicznik."
+ },
+ {
+  "id": "it-b1-016",
+  "q": "Ho smesso ___ fumare.",
+  "options": [
+   "di",
+   "a",
+   "da",
+   "per"
+  ],
+  "answer": 0,
+  "why": "„Smettere di”."
+ },
+ {
+  "id": "it-b1-017",
+  "q": "Ho cominciato ___ studiare.",
+  "options": [
+   "a",
+   "di",
+   "da",
+   "con di"
+  ],
+  "answer": 0,
+  "why": "„Cominciare a”."
+ },
+ {
+  "id": "it-b1-018",
+  "q": "Questo film è il più bello ___ abbia visto.",
+  "options": [
+   "che",
+   "di cui",
+   "quale",
+   "chi"
+  ],
+  "answer": 0,
+  "why": "Po stopniu najwyższym."
+ },
+ {
+  "id": "it-b1-019",
+  "q": "Ci siamo ___ ieri.",
+  "options": [
+   "incontrati",
+   "incontrato",
+   "incontrare",
+   "incontrando"
+  ],
+  "answer": 0,
+  "why": "Zgoda imiesłowu."
+ },
+ {
+  "id": "it-b1-020",
+  "q": "Appena ___ a casa, ti chiamo.",
+  "options": [
+   "arriverò",
+   "arrivassi",
+   "arrivavo",
+   "arrivando"
+  ],
+  "answer": 0,
+  "why": "Czas przyszły po „appena”."
+ },
+ {
+  "id": "it-b1-021",
+  "q": "Se fossi in te, ___ un medico.",
+  "options": [
+   "chiamerei",
+   "chiamo",
+   "chiamassi",
+   "ho chiamato"
+  ],
+  "answer": 0,
+  "why": "Rada w condizionale."
+ },
+ {
+  "id": "it-b1-022",
+  "q": "Sono stanco, ___ vado a letto.",
+  "options": [
+   "quindi",
+   "perché",
+   "benché",
+   "mentre che"
+  ],
+  "answer": 0,
+  "why": "„Quindi”: więc."
+ },
+ {
+  "id": "it-b1-023",
+  "q": "Di ___ è questa borsa?",
+  "options": [
+   "chi",
+   "che cosa",
+   "quale",
+   "cui"
+  ],
+  "answer": 0,
+  "why": "„Di chi”: czyja."
+ },
+ {
+  "id": "it-b1-024",
+  "q": "Qui si ___ bene.",
+  "options": [
+   "mangia",
+   "mangiano",
+   "mangiare",
+   "mangiato"
+  ],
+  "answer": 0,
+  "why": "„Si” bezosobowe."
+ },
+ {
+  "id": "it-b1-025",
+  "q": "Co znaczy „amicizia”?",
+  "options": [
+   "przyjaźń",
+   "podróżnik",
+   "umowa",
+   "ocena"
+  ],
+  "answer": 0,
+  "why": "„amicizia” to po polsku „przyjaźń”."
+ },
+ {
+  "id": "it-b1-026",
+  "q": "Jak powiedzieć po włosku „strona internetowa”?",
+  "options": [
+   "sito web",
+   "amicizia",
+   "riunione",
+   "ricerca"
+  ],
+  "answer": 0,
+  "why": "„strona internetowa” to „sito web”."
+ },
+ {
+  "id": "it-b1-027",
+  "q": "Co znaczy „messaggio”?",
+  "options": [
+   "wiadomość",
+   "pokój na świecie",
+   "szef",
+   "wynająć"
+  ],
+  "answer": 0,
+  "why": "„messaggio” to po polsku „wiadomość”."
+ },
+ {
+  "id": "it-b1-028",
+  "q": "Jak powiedzieć po włosku „przesiadka”?",
+  "options": [
+   "coincidenza",
+   "legge",
+   "messaggio",
+   "elezioni"
+  ],
+  "answer": 0,
+  "why": "„przesiadka” to „coincidenza”."
+ },
+ {
+  "id": "it-b1-029",
+  "q": "Co znaczy „colloquio”?",
+  "options": [
+   "rozmowa kwalifikacyjna",
+   "przesiadka",
+   "złość",
+   "czynsz"
+  ],
+  "answer": 0,
+  "why": "„colloquio” to po polsku „rozmowa kwalifikacyjna”."
+ },
+ {
+  "id": "it-b1-030",
+  "q": "Jak powiedzieć po włosku „przewodnik”?",
+  "options": [
+   "guida",
+   "affitto",
+   "ritardo",
+   "legge"
+  ],
+  "answer": 0,
+  "why": "„przewodnik” to „guida”."
+ },
+ {
+  "id": "it-b1-031",
+  "q": "Co znaczy „quartiere”?",
+  "options": [
+   "sąsiedztwo",
+   "martwić się",
+   "ból",
+   "oszczędności"
+  ],
+  "answer": 0,
+  "why": "„quartiere” to po polsku „sąsiedztwo”."
+ },
+ {
+  "id": "it-b1-032",
+  "q": "Jak powiedzieć po włosku „zakwaterowanie”?",
+  "options": [
+   "alloggio",
+   "conoscenza",
+   "fiducia",
+   "febbre"
+  ],
+  "answer": 0,
+  "why": "„zakwaterowanie” to „alloggio”."
+ },
+ {
+  "id": "it-b1-033",
+  "q": "Co znaczy „dipendente”?",
+  "options": [
+   "pracownik",
+   "skutek",
+   "przygoda",
+   "spotkanie"
+  ],
+  "answer": 0,
+  "why": "„dipendente” to po polsku „pracownik”."
+ },
+ {
+  "id": "it-b1-034",
+  "q": "Jak powiedzieć po włosku „doświadczenie”?",
+  "options": [
+   "esperienza",
+   "ricordare",
+   "poliziotto",
+   "preoccuparsi"
+  ],
+  "answer": 0,
+  "why": "„doświadczenie” to „esperienza”."
+ },
+ {
+  "id": "it-b1-035",
+  "q": "Co znaczy „visita turistica”?",
+  "options": [
+   "zwiedzanie",
+   "pamiętać",
+   "podróżnik",
+   "ból"
+  ],
+  "answer": 0,
+  "why": "„visita turistica” to po polsku „zwiedzanie”."
+ },
+ {
+  "id": "it-b1-036",
+  "q": "Jak powiedzieć po włosku „rezerwacja”?",
+  "options": [
+   "prenotazione",
+   "guerra",
+   "riunione",
+   "ambiente"
+  ],
+  "answer": 0,
+  "why": "„rezerwacja” to „prenotazione”."
+ },
+ {
+  "id": "it-b1-037",
+  "q": "Co znaczy „salute”?",
+  "options": [
+   "zdrowie",
+   "sąsiedztwo",
+   "zaufanie",
+   "pokój na świecie"
+  ],
+  "answer": 0,
+  "why": "„salute” to po polsku „zdrowie”."
+ },
+ {
+  "id": "it-b1-038",
+  "q": "Jak powiedzieć po włosku „ból”?",
+  "options": [
+   "dolore",
+   "viaggiatore",
+   "messaggio",
+   "paura"
+  ],
+  "answer": 0,
+  "why": "„ból” to „dolore”."
+ },
+ {
+  "id": "it-b1-039",
+  "q": "Co znaczy „rabbia”?",
+  "options": [
+   "złość",
+   "strona internetowa",
+   "egzamin",
+   "recepta"
+  ],
+  "answer": 0,
+  "why": "„rabbia” to po polsku „złość”."
+ },
+ {
+  "id": "it-b1-040",
+  "q": "Jak powiedzieć po włosku „środowisko”?",
+  "options": [
+   "ambiente",
+   "matrimonio",
+   "negozio",
+   "riunione"
+  ],
+  "answer": 0,
+  "why": "„środowisko” to „ambiente”."
+ },
+ {
+  "id": "it-b1-041",
+  "q": "Co znaczy „legge”?",
+  "options": [
+   "prawo",
+   "zwyczaj",
+   "kariera",
+   "czynsz"
+  ],
+  "answer": 0,
+  "why": "„legge” to po polsku „prawo”."
+ },
+ {
+  "id": "it-b1-042",
+  "q": "Jak powiedzieć po włosku „młodość”?",
+  "options": [
+   "gioventù",
+   "prendere in prestito",
+   "dispositivo",
+   "festa"
+  ],
+  "answer": 0,
+  "why": "„młodość” to „gioventù”."
+ },
+ {
+  "id": "it-b1-043",
+  "q": "Co znaczy „dispositivo”?",
+  "options": [
+   "urządzenie",
+   "zaufanie",
+   "ból",
+   "wiadomość"
+  ],
+  "answer": 0,
+  "why": "„dispositivo” to po polsku „urządzenie”."
+ },
+ {
+  "id": "it-b1-044",
+  "q": "Jak powiedzieć po włosku „pokój na świecie”?",
+  "options": [
+   "pace",
+   "abitudine",
+   "motivo",
+   "voto"
+  ],
+  "answer": 0,
+  "why": "„pokój na świecie” to „pace”."
+ },
+ {
+  "id": "it-b1-045",
+  "q": "Co znaczy „ordinare”?",
+  "options": [
+   "zamówić",
+   "opinia",
+   "przygoda",
+   "spotkanie"
+  ],
+  "answer": 0,
+  "why": "„ordinare” to po polsku „zamówić”."
+ },
+ {
+  "id": "it-b1-046",
+  "q": "Jak powiedzieć po włosku „rząd”?",
+  "options": [
+   "governo",
+   "ritardo",
+   "gioia",
+   "ordinare"
+  ],
+  "answer": 0,
+  "why": "„rząd” to „governo”."
+ },
+ {
+  "id": "it-b1-047",
+  "q": "Co znaczy „energia”?",
+  "options": [
+   "energia",
+   "oszczędności",
+   "opinia",
+   "hasło"
+  ],
+  "answer": 0,
+  "why": "„energia” to po polsku „energia”."
+ },
+ {
+  "id": "it-b1-048",
+  "q": "Jak powiedzieć po włosku „policjant”?",
+  "options": [
+   "poliziotto",
+   "affittare",
+   "alloggio",
+   "dolore"
+  ],
+  "answer": 0,
+  "why": "„policjant” to „poliziotto”."
+ },
+ {
+  "id": "it-b1-049",
+  "q": "Co znaczy „conoscenza”?",
+  "options": [
+   "wiedza",
+   "radość",
+   "przygoda",
+   "złość"
+  ],
+  "answer": 0,
+  "why": "„conoscenza” to po polsku „wiedza”."
+ },
+ {
+  "id": "it-b1-050",
+  "q": "Jak powiedzieć po włosku „wojna”?",
+  "options": [
+   "guerra",
+   "sentimento",
+   "contratto",
+   "avventura"
+  ],
+  "answer": 0,
+  "why": "„wojna” to „guerra”."
+ },
+ {
+  "id": "it-b1-051",
+  "q": "Co znaczy „ritardo”?",
+  "options": [
+   "opóźnienie",
+   "przyjaźń",
+   "wybór",
+   "czynsz"
+  ],
+  "answer": 0,
+  "why": "„ritardo” to po polsku „opóźnienie”."
+ },
+ {
+  "id": "it-b1-052",
+  "q": "Jak powiedzieć po włosku „błąd”?",
+  "options": [
+   "errore",
+   "visita turistica",
+   "dispositivo",
+   "ritardo"
+  ],
+  "answer": 0,
+  "why": "„błąd” to „errore”."
+ },
+ {
+  "id": "it-b1-053",
+  "q": "Co znaczy „festa”?",
+  "options": [
+   "święto",
+   "ubezpieczenie",
+   "wybrzeże",
+   "smutek"
+  ],
+  "answer": 0,
+  "why": "„festa” to po polsku „święto”."
+ },
+ {
+  "id": "it-b1-054",
+  "q": "Jak powiedzieć po włosku „sukces”?",
+  "options": [
+   "successo",
+   "ricordo",
+   "preoccuparsi",
+   "febbre"
+  ],
+  "answer": 0,
+  "why": "„sukces” to „successo”."
+ },
+ {
+  "id": "it-b1-055",
+  "q": "Co znaczy „stipendio”?",
+  "options": [
+   "pensja",
+   "badanie",
+   "recepta",
+   "choroba"
+  ],
+  "answer": 0,
+  "why": "„stipendio” to po polsku „pensja”."
+ },
+ {
+  "id": "it-b1-056",
+  "q": "Jak powiedzieć po włosku „podróżnik”?",
+  "options": [
+   "viaggiatore",
+   "poliziotto",
+   "guida",
+   "avventura"
+  ],
+  "answer": 0,
+  "why": "„podróżnik” to „viaggiatore”."
+ },
+ {
+  "id": "it-b1-057",
+  "q": "Co znaczy „affitto”?",
+  "options": [
+   "czynsz",
+   "śmieci",
+   "strach",
+   "przyjaźń"
+  ],
+  "answer": 0,
+  "why": "„affitto” to po polsku „czynsz”."
+ },
+ {
+  "id": "it-b1-058",
+  "q": "Jak powiedzieć po włosku „badanie”?",
+  "options": [
+   "ricerca",
+   "distanza",
+   "contratto",
+   "dipendente"
+  ],
+  "answer": 0,
+  "why": "„badanie” to „ricerca”."
+ },
+ {
+  "id": "it-b1-059",
+  "q": "Co znaczy „opinione”?",
+  "options": [
+   "opinia",
+   "skutek",
+   "pracownik",
+   "sukces"
+  ],
+  "answer": 0,
+  "why": "„opinione” to po polsku „opinia”."
+ },
+ {
+  "id": "it-b1-060",
+  "q": "Jak powiedzieć po włosku „skutek”?",
+  "options": [
+   "effetto",
+   "guerra",
+   "visita turistica",
+   "stipendio"
+  ],
+  "answer": 0,
+  "why": "„skutek” to „effetto”."
+ },
+ {
+  "id": "it-b1-061",
+  "q": "Co znaczy „capo”?",
+  "options": [
+   "szef",
+   "wybory",
+   "radość",
+   "hasło"
+  ],
+  "answer": 0,
+  "why": "„capo” to po polsku „szef”."
+ },
+ {
+  "id": "it-b1-062",
+  "q": "Jak powiedzieć po włosku „gorączka”?",
+  "options": [
+   "febbre",
+   "avventura",
+   "capo",
+   "pericoloso"
+  ],
+  "answer": 0,
+  "why": "„gorączka” to „febbre”."
+ },
+ {
+  "id": "it-b1-063",
+  "q": "Co znaczy „esame”?",
+  "options": [
+   "egzamin",
+   "skutek",
+   "oszczędności",
+   "rezerwacja"
+  ],
+  "answer": 0,
+  "why": "„esame” to po polsku „egzamin”."
+ },
+ {
+  "id": "it-b1-064",
+  "q": "Jak powiedzieć po włosku „sklep”?",
+  "options": [
+   "negozio",
+   "effetto",
+   "viaggiatore",
+   "quartiere"
+  ],
+  "answer": 0,
+  "why": "„sklep” to „negozio”."
+ },
+ {
+  "id": "it-b1-065",
+  "q": "Co znaczy „risparmi”?",
+  "options": [
+   "oszczędności",
+   "obiecać",
+   "sukces",
+   "błąd"
+  ],
+  "answer": 0,
+  "why": "„risparmi” to po polsku „oszczędności”."
+ },
+ {
+  "id": "it-b1-066",
+  "q": "Jak powiedzieć po włosku „przygoda”?",
+  "options": [
+   "avventura",
+   "paura",
+   "malattia",
+   "negozio"
+  ],
+  "answer": 0,
+  "why": "„przygoda” to „avventura”."
+ },
+ {
+  "id": "it-b1-067",
+  "q": "Co znaczy „prendere in prestito”?",
+  "options": [
+   "pożyczać od kogoś",
+   "złość",
+   "błąd",
+   "pensja"
+  ],
+  "answer": 0,
+  "why": "„prendere in prestito” to po polsku „pożyczać od kogoś”."
+ },
+ {
+  "id": "it-b1-068",
+  "q": "Jak powiedzieć po włosku „wspomnienie”?",
+  "options": [
+   "ricordo",
+   "guerra",
+   "risparmi",
+   "voto"
+  ],
+  "answer": 0,
+  "why": "„wspomnienie” to „ricordo”."
+ },
+ {
+  "id": "it-b1-069",
+  "q": "Co znaczy „promettere”?",
+  "options": [
+   "obiecać",
+   "radość",
+   "sąsiedztwo",
+   "policjant"
+  ],
+  "answer": 0,
+  "why": "„promettere” to po polsku „obiecać”."
+ },
+ {
+  "id": "it-b1-070",
+  "q": "Jak powiedzieć po włosku „małżeństwo”?",
+  "options": [
+   "matrimonio",
+   "riunione",
+   "guida",
+   "prenotazione"
+  ],
+  "answer": 0,
+  "why": "„małżeństwo” to „matrimonio”."
+ },
+ {
+  "id": "it-b1-071",
+  "q": "Co znaczy „paura”?",
+  "options": [
+   "strach",
+   "wybory",
+   "martwić się",
+   "obiecać"
+  ],
+  "answer": 0,
+  "why": "„paura” to po polsku „strach”."
+ },
+ {
+  "id": "it-b1-072",
+  "q": "Jak powiedzieć po włosku „wybór”?",
+  "options": [
+   "scelta",
+   "salute",
+   "costa",
+   "voto"
+  ],
+  "answer": 0,
+  "why": "„wybór” to „scelta”."
+ },
+ {
+  "id": "it-b1-073",
+  "q": "Co znaczy „ricordare”?",
+  "options": [
+   "pamiętać",
+   "zaufanie",
+   "małżeństwo",
+   "ubezpieczenie"
+  ],
+  "answer": 0,
+  "why": "„ricordare” to po polsku „pamiętać”."
+ },
+ {
+  "id": "it-b1-074",
+  "q": "Jak powiedzieć po włosku „kariera”?",
+  "options": [
+   "carriera",
+   "rifiuti",
+   "ricordare",
+   "guerra"
+  ],
+  "answer": 0,
+  "why": "„kariera” to „carriera”."
+ },
+ {
+  "id": "it-b1-075",
+  "q": "Co znaczy „password”?",
+  "options": [
+   "hasło",
+   "śmieci",
+   "pensja",
+   "badanie"
+  ],
+  "answer": 0,
+  "why": "„password” to po polsku „hasło”."
+ },
+ {
+  "id": "it-b1-076",
+  "q": "Jak powiedzieć po włosku „powód”?",
+  "options": [
+   "motivo",
+   "malattia",
+   "rabbia",
+   "viaggiatore"
+  ],
+  "answer": 0,
+  "why": "„powód” to „motivo”."
+ }
+]

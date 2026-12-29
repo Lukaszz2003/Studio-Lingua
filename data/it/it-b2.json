@@ -1,0 +1,914 @@
+[
+ {
+  "id": "it-b2-001",
+  "q": "Se avessi tempo, ___ di più.",
+  "options": [
+   "leggerei",
+   "leggo",
+   "leggessi",
+   "leggerò"
+  ],
+  "answer": 0,
+  "why": "Okres warunkowy nierzeczywisty."
+ },
+ {
+  "id": "it-b2-002",
+  "q": "Il libro ___ ho parlato è ottimo.",
+  "options": [
+   "di cui",
+   "che",
+   "il quale",
+   "a cui"
+  ],
+  "answer": 0,
+  "why": "„Parlare di” daje „di cui”."
+ },
+ {
+  "id": "it-b2-003",
+  "q": "Benché ___ tardi, restiamo.",
+  "options": [
+   "sia",
+   "è",
+   "sarà",
+   "era"
+  ],
+  "answer": 0,
+  "why": "Po „benché” congiuntivo."
+ },
+ {
+  "id": "it-b2-004",
+  "q": "La lettera è stata ___ da Anna.",
+  "options": [
+   "scritta",
+   "scritto",
+   "scrivere",
+   "scrivendo"
+  ],
+  "answer": 0,
+  "why": "Strona bierna: zgoda rodzaju."
+ },
+ {
+  "id": "it-b2-005",
+  "q": "Penso che ieri lui ___ a casa.",
+  "options": [
+   "sia rimasto",
+   "è rimasto",
+   "rimarrà",
+   "rimanesse domani"
+  ],
+  "answer": 0,
+  "why": "Congiuntivo passato."
+ },
+ {
+  "id": "it-b2-006",
+  "q": "Volevo che tu ___ la verità.",
+  "options": [
+   "sapessi",
+   "sappia",
+   "sai",
+   "saprai"
+  ],
+  "answer": 0,
+  "why": "Congiuntivo imperfetto."
+ },
+ {
+  "id": "it-b2-007",
+  "q": "Se avessi studiato, ___ l’esame.",
+  "options": [
+   "avrei superato",
+   "supererò",
+   "superavo mai",
+   "avessi superato"
+  ],
+  "answer": 0,
+  "why": "Condizionale passato."
+ },
+ {
+  "id": "it-b2-008",
+  "q": "Mi ha detto che ___ il giorno dopo.",
+  "options": [
+   "sarebbe venuto",
+   "verrà",
+   "venga",
+   "viene"
+  ],
+  "answer": 0,
+  "why": "Przyszłość w przeszłości."
+ },
+ {
+  "id": "it-b2-009",
+  "q": "Il ragazzo ___ padre è medico studia qui.",
+  "options": [
+   "il cui",
+   "che il",
+   "di cui il suo",
+   "chi"
+  ],
+  "answer": 0,
+  "why": "„Il cui”: którego."
+ },
+ {
+  "id": "it-b2-010",
+  "q": "Esco, a meno che non ___.",
+  "options": [
+   "piova",
+   "piove",
+   "pioverà",
+   "pioveva"
+  ],
+  "answer": 0,
+  "why": "„A meno che” + congiuntivo."
+ },
+ {
+  "id": "it-b2-011",
+  "q": "Parla come se ___ tutto.",
+  "options": [
+   "sapesse",
+   "sa",
+   "sappia",
+   "saprà"
+  ],
+  "answer": 0,
+  "why": "„Come se” + imperfetto."
+ },
+ {
+  "id": "it-b2-012",
+  "q": "Il museo è stato ___ nel 1900.",
+  "options": [
+   "aperto",
+   "aprire",
+   "aperta",
+   "aprendo"
+  ],
+  "answer": 0,
+  "why": "Strona bierna."
+ },
+ {
+  "id": "it-b2-013",
+  "q": "Prima che tu ___, saluta.",
+  "options": [
+   "vada",
+   "vai",
+   "andrai",
+   "andare"
+  ],
+  "answer": 0,
+  "why": "„Prima che” + congiuntivo."
+ },
+ {
+  "id": "it-b2-014",
+  "q": "Ce l’ho ___.",
+  "options": [
+   "fatta",
+   "fatto",
+   "fare",
+   "facendo"
+  ],
+  "answer": 0,
+  "why": "„Farcela”: dać radę."
+ },
+ {
+  "id": "it-b2-015",
+  "q": "Non me ne ___ niente.",
+  "options": [
+   "importa",
+   "importo",
+   "importano",
+   "importi"
+  ],
+  "answer": 0,
+  "why": "„Importare”: obchodzić."
+ },
+ {
+  "id": "it-b2-016",
+  "q": "___ di uscire, ho chiuso le finestre.",
+  "options": [
+   "Prima",
+   "Dopo",
+   "Senza che",
+   "Poiché"
+  ],
+  "answer": 0,
+  "why": "„Prima di” + bezokolicznik."
+ },
+ {
+  "id": "it-b2-017",
+  "q": "Dopo ___ mangiato, ho dormito.",
+  "options": [
+   "aver",
+   "essere",
+   "di aver",
+   "avendo"
+  ],
+  "answer": 0,
+  "why": "„Dopo aver”."
+ },
+ {
+  "id": "it-b2-018",
+  "q": "Qualunque cosa tu ___, ti aiuto.",
+  "options": [
+   "faccia",
+   "fai",
+   "farai",
+   "facevi"
+  ],
+  "answer": 0,
+  "why": "„Qualunque” + congiuntivo."
+ },
+ {
+  "id": "it-b2-019",
+  "q": "Si dice che ___ molto ricco.",
+  "options": [
+   "sia",
+   "è stato mai",
+   "essere",
+   "sarebbe stato"
+  ],
+  "answer": 0,
+  "why": "Po „si dice che”."
+ },
+ {
+  "id": "it-b2-020",
+  "q": "La cena va ___ calda.",
+  "options": [
+   "servita",
+   "servire",
+   "servendo",
+   "serve"
+  ],
+  "answer": 0,
+  "why": "„Andare” + imiesłów: trzeba."
+ },
+ {
+  "id": "it-b2-021",
+  "q": "Me ne sono ___ presto.",
+  "options": [
+   "andato",
+   "andare",
+   "andando",
+   "andata io"
+  ],
+  "answer": 0,
+  "why": "„Andarsene”."
+ },
+ {
+  "id": "it-b2-022",
+  "q": "Nonostante ___ stanco, continuò.",
+  "options": [
+   "fosse",
+   "era",
+   "è",
+   "sarà"
+  ],
+  "answer": 0,
+  "why": "„Nonostante” + congiuntivo."
+ },
+ {
+  "id": "it-b2-023",
+  "q": "Mi fa ___ ridere.",
+  "options": [
+   "proprio",
+   "proprio di",
+   "a",
+   "da"
+  ],
+  "answer": 0,
+  "why": "„Fare ridere”."
+ },
+ {
+  "id": "it-b2-024",
+  "q": "Ha agito ___ saperlo.",
+  "options": [
+   "senza",
+   "senza di che",
+   "non",
+   "né"
+  ],
+  "answer": 0,
+  "why": "„Senza” + bezokolicznik."
+ },
+ {
+  "id": "it-b2-025",
+  "q": "Co znaczy „investimento”?",
+  "options": [
+   "inwestycja",
+   "równość",
+   "zanieczyszczenie",
+   "cel"
+  ],
+  "answer": 0,
+  "why": "„investimento” to po polsku „inwestycja”."
+ },
+ {
+  "id": "it-b2-026",
+  "q": "Jak powiedzieć po włosku „równość”?",
+  "options": [
+   "uguaglianza",
+   "timido",
+   "sostenere",
+   "pena"
+  ],
+  "answer": 0,
+  "why": "„równość” to „uguaglianza”."
+ },
+ {
+  "id": "it-b2-027",
+  "q": "Co znaczy „raggiungibile”?",
+  "options": [
+   "osiągalny",
+   "hojny",
+   "sąd",
+   "negocjacje"
+  ],
+  "answer": 0,
+  "why": "„raggiungibile” to po polsku „osiągalny”."
+ },
+ {
+  "id": "it-b2-028",
+  "q": "Jak powiedzieć po włosku „odwaga”?",
+  "options": [
+   "coraggio",
+   "comportamento",
+   "sviluppo",
+   "disoccupazione"
+  ],
+  "answer": 0,
+  "why": "„odwaga” to „coraggio”."
+ },
+ {
+  "id": "it-b2-029",
+  "q": "Co znaczy „progresso”?",
+  "options": [
+   "postęp",
+   "doświadczenie naukowe",
+   "sąd",
+   "przyczyna"
+  ],
+  "answer": 0,
+  "why": "„progresso” to po polsku „postęp”."
+ },
+ {
+  "id": "it-b2-030",
+  "q": "Jak powiedzieć po włosku „godny zaufania”?",
+  "options": [
+   "affidabile",
+   "incoraggiare",
+   "pena",
+   "cittadino"
+  ],
+  "answer": 0,
+  "why": "„godny zaufania” to „affidabile”."
+ },
+ {
+  "id": "it-b2-031",
+  "q": "Co znaczy „obiettivo”?",
+  "options": [
+   "cel",
+   "strata",
+   "leniwy",
+   "wysiłek"
+  ],
+  "answer": 0,
+  "why": "„obiettivo” to po polsku „cel”."
+ },
+ {
+  "id": "it-b2-032",
+  "q": "Jak powiedzieć po włosku „zazdrosny”?",
+  "options": [
+   "geloso",
+   "scoperta",
+   "teoria",
+   "sviluppo"
+  ],
+  "answer": 0,
+  "why": "„zazdrosny” to „geloso”."
+ },
+ {
+  "id": "it-b2-033",
+  "q": "Co znaczy „prova”?",
+  "options": [
+   "dowód",
+   "ostrzegać",
+   "wzrost",
+   "zachowanie"
+  ],
+  "answer": 0,
+  "why": "„prova” to po polsku „dowód”."
+ },
+ {
+  "id": "it-b2-034",
+  "q": "Jak powiedzieć po włosku „spadek”?",
+  "options": [
+   "calo",
+   "inquinamento",
+   "temporaneo",
+   "opportunità"
+  ],
+  "answer": 0,
+  "why": "„spadek” to „calo”."
+ },
+ {
+  "id": "it-b2-035",
+  "q": "Co znaczy „raggiungere”?",
+  "options": [
+   "osiągnąć",
+   "ryzyko",
+   "wydatki",
+   "wolność"
+  ],
+  "answer": 0,
+  "why": "„raggiungere” to po polsku „osiągnąć”."
+ },
+ {
+  "id": "it-b2-036",
+  "q": "Jak powiedzieć po włosku „sprawiedliwość”?",
+  "options": [
+   "giustizia",
+   "spese",
+   "generoso",
+   "saggezza"
+  ],
+  "answer": 0,
+  "why": "„sprawiedliwość” to „giustizia”."
+ },
+ {
+  "id": "it-b2-037",
+  "q": "Co znaczy „causa”?",
+  "options": [
+   "przyczyna",
+   "cel",
+   "wysiłek",
+   "bezrobocie"
+  ],
+  "answer": 0,
+  "why": "„causa” to po polsku „przyczyna”."
+ },
+ {
+  "id": "it-b2-038",
+  "q": "Jak powiedzieć po włosku „doświadczenie naukowe”?",
+  "options": [
+   "esperimento",
+   "affidabile",
+   "orgoglioso",
+   "cittadino"
+  ],
+  "answer": 0,
+  "why": "„doświadczenie naukowe” to „esperimento”."
+ },
+ {
+  "id": "it-b2-039",
+  "q": "Co znaczy „crescita”?",
+  "options": [
+   "wzrost",
+   "świadek",
+   "nieśmiały",
+   "przyczyna"
+  ],
+  "answer": 0,
+  "why": "„crescita” to po polsku „wzrost”."
+ },
+ {
+  "id": "it-b2-040",
+  "q": "Jak powiedzieć po włosku „wydatki”?",
+  "options": [
+   "spese",
+   "pigro",
+   "abilità",
+   "agricoltura"
+  ],
+  "answer": 0,
+  "why": "„wydatki” to „spese”."
+ },
+ {
+  "id": "it-b2-041",
+  "q": "Co znaczy „abilità”?",
+  "options": [
+   "umiejętność",
+   "pożyczka",
+   "równość",
+   "oferta"
+  ],
+  "answer": 0,
+  "why": "„abilità” to po polsku „umiejętność”."
+ },
+ {
+  "id": "it-b2-042",
+  "q": "Jak powiedzieć po włosku „ryzyko”?",
+  "options": [
+   "rischio",
+   "accordo",
+   "calo",
+   "offerta"
+  ],
+  "answer": 0,
+  "why": "„ryzyko” to „rischio”."
+ },
+ {
+  "id": "it-b2-043",
+  "q": "Co znaczy „traguardo”?",
+  "options": [
+   "osiągnięcie",
+   "wdzięczny",
+   "wyzwanie",
+   "tymczasowy"
+  ],
+  "answer": 0,
+  "why": "„traguardo” to po polsku „osiągnięcie”."
+ },
+ {
+  "id": "it-b2-044",
+  "q": "Jak powiedzieć po włosku „dumny”?",
+  "options": [
+   "orgoglioso",
+   "sforzo",
+   "sfida",
+   "offerta"
+  ],
+  "answer": 0,
+  "why": "„dumny” to „orgoglioso”."
+ },
+ {
+  "id": "it-b2-045",
+  "q": "Co znaczy „testimone”?",
+  "options": [
+   "świadek",
+   "stały",
+   "nieśmiały",
+   "zaleta"
+  ],
+  "answer": 0,
+  "why": "„testimone” to po polsku „świadek”."
+ },
+ {
+  "id": "it-b2-046",
+  "q": "Jak powiedzieć po włosku „oferta”?",
+  "options": [
+   "offerta",
+   "prevenire",
+   "scoperta",
+   "cittadino"
+  ],
+  "answer": 0,
+  "why": "„oferta” to „offerta”."
+ },
+ {
+  "id": "it-b2-047",
+  "q": "Co znaczy „libertà”?",
+  "options": [
+   "wolność",
+   "dowód",
+   "osiągnąć",
+   "umiejętność"
+  ],
+  "answer": 0,
+  "why": "„libertà” to po polsku „wolność”."
+ },
+ {
+  "id": "it-b2-048",
+  "q": "Jak powiedzieć po włosku „wyzwanie”?",
+  "options": [
+   "sfida",
+   "tribunale",
+   "crescita",
+   "progresso"
+  ],
+  "answer": 0,
+  "why": "„wyzwanie” to „sfida”."
+ },
+ {
+  "id": "it-b2-049",
+  "q": "Co znaczy „incoraggiare”?",
+  "options": [
+   "zachęcać",
+   "rolnictwo",
+   "podatek",
+   "wynalazek"
+  ],
+  "answer": 0,
+  "why": "„incoraggiare” to po polsku „zachęcać”."
+ },
+ {
+  "id": "it-b2-050",
+  "q": "Jak powiedzieć po włosku „źródło”?",
+  "options": [
+   "fonte",
+   "testardo",
+   "incoraggiare",
+   "giustizia"
+  ],
+  "answer": 0,
+  "why": "„źródło” to „fonte”."
+ },
+ {
+  "id": "it-b2-051",
+  "q": "Co znaczy „saggezza”?",
+  "options": [
+   "mądrość",
+   "przyczyna",
+   "szansa",
+   "wolność"
+  ],
+  "answer": 0,
+  "why": "„saggezza” to po polsku „mądrość”."
+ },
+ {
+  "id": "it-b2-052",
+  "q": "Jak powiedzieć po włosku „przemysł”?",
+  "options": [
+   "industria",
+   "causa",
+   "indispensabile",
+   "timido"
+  ],
+  "answer": 0,
+  "why": "„przemysł” to „industria”."
+ },
+ {
+  "id": "it-b2-053",
+  "q": "Co znaczy „invenzione”?",
+  "options": [
+   "wynalazek",
+   "oferta",
+   "popyt",
+   "przyczyna"
+  ],
+  "answer": 0,
+  "why": "„invenzione” to po polsku „wynalazek”."
+ },
+ {
+  "id": "it-b2-054",
+  "q": "Jak powiedzieć po włosku „stały”?",
+  "options": [
+   "permanente",
+   "tribunale",
+   "profitto",
+   "orgoglioso"
+  ],
+  "answer": 0,
+  "why": "„stały” to „permanente”."
+ },
+ {
+  "id": "it-b2-055",
+  "q": "Co znaczy „disoccupazione”?",
+  "options": [
+   "bezrobocie",
+   "godny zaufania",
+   "zachowanie",
+   "unikać"
+  ],
+  "answer": 0,
+  "why": "„disoccupazione” to po polsku „bezrobocie”."
+ },
+ {
+  "id": "it-b2-056",
+  "q": "Jak powiedzieć po włosku „wdzięczny”?",
+  "options": [
+   "grato",
+   "pena",
+   "evitare",
+   "coraggio"
+  ],
+  "answer": 0,
+  "why": "„wdzięczny” to „grato”."
+ },
+ {
+  "id": "it-b2-057",
+  "q": "Co znaczy „ammettere”?",
+  "options": [
+   "przyznać",
+   "dumny",
+   "leniwy",
+   "społeczeństwo"
+  ],
+  "answer": 0,
+  "why": "„ammettere” to po polsku „przyznać”."
+ },
+ {
+  "id": "it-b2-058",
+  "q": "Jak powiedzieć po włosku „nieśmiały”?",
+  "options": [
+   "timido",
+   "agricoltura",
+   "fallimento",
+   "pigro"
+  ],
+  "answer": 0,
+  "why": "„nieśmiały” to „timido”."
+ },
+ {
+  "id": "it-b2-059",
+  "q": "Co znaczy „profitto”?",
+  "options": [
+   "zysk",
+   "zanieczyszczenie",
+   "dowód",
+   "porozumienie"
+  ],
+  "answer": 0,
+  "why": "„profitto” to po polsku „zysk”."
+ },
+ {
+  "id": "it-b2-060",
+  "q": "Jak powiedzieć po włosku „porażka”?",
+  "options": [
+   "fallimento",
+   "sforzo",
+   "orgoglioso",
+   "trattative"
+  ],
+  "answer": 0,
+  "why": "„porażka” to „fallimento”."
+ },
+ {
+  "id": "it-b2-061",
+  "q": "Co znaczy „ricerca”?",
+  "options": [
+   "badanie naukowe",
+   "porozumienie",
+   "źródło",
+   "wynalazek"
+  ],
+  "answer": 0,
+  "why": "„ricerca” to po polsku „badanie naukowe”."
+ },
+ {
+  "id": "it-b2-062",
+  "q": "Jak powiedzieć po włosku „strata”?",
+  "options": [
+   "perdita",
+   "tassa",
+   "scoperta",
+   "crescita"
+  ],
+  "answer": 0,
+  "why": "„strata” to „perdita”."
+ },
+ {
+  "id": "it-b2-063",
+  "q": "Co znaczy „migliorare”?",
+  "options": [
+   "poprawić",
+   "zachęcać",
+   "godny zaufania",
+   "ryzyko"
+  ],
+  "answer": 0,
+  "why": "„migliorare” to po polsku „poprawić”."
+ },
+ {
+  "id": "it-b2-064",
+  "q": "Jak powiedzieć po włosku „odmówić”?",
+  "options": [
+   "rifiutare",
+   "affidabile",
+   "uguaglianza",
+   "azienda"
+  ],
+  "answer": 0,
+  "why": "„odmówić” to „rifiutare”."
+ },
+ {
+  "id": "it-b2-065",
+  "q": "Co znaczy „società”?",
+  "options": [
+   "społeczeństwo",
+   "godny zaufania",
+   "inwestycja",
+   "cel"
+  ],
+  "answer": 0,
+  "why": "„società” to po polsku „społeczeństwo”."
+ },
+ {
+  "id": "it-b2-066",
+  "q": "Jak powiedzieć po włosku „uparty”?",
+  "options": [
+   "testardo",
+   "giustizia",
+   "concorrenza",
+   "perdita"
+  ],
+  "answer": 0,
+  "why": "„uparty” to „testardo”."
+ },
+ {
+  "id": "it-b2-067",
+  "q": "Co znaczy „tribunale”?",
+  "options": [
+   "sąd",
+   "osiągnięcie",
+   "leniwy",
+   "twierdzić"
+  ],
+  "answer": 0,
+  "why": "„tribunale” to po polsku „sąd”."
+ },
+ {
+  "id": "it-b2-068",
+  "q": "Jak powiedzieć po włosku „pożyczka”?",
+  "options": [
+   "prestito",
+   "affidabile",
+   "uguaglianza",
+   "rischio"
+  ],
+  "answer": 0,
+  "why": "„pożyczka” to „prestito”."
+ },
+ {
+  "id": "it-b2-069",
+  "q": "Co znaczy „domanda”?",
+  "options": [
+   "popyt",
+   "porozumienie",
+   "postęp",
+   "wysiłek"
+  ],
+  "answer": 0,
+  "why": "„domanda” to po polsku „popyt”."
+ },
+ {
+  "id": "it-b2-070",
+  "q": "Jak powiedzieć po włosku „rozwój”?",
+  "options": [
+   "sviluppo",
+   "economia",
+   "ricerca",
+   "azienda"
+  ],
+  "answer": 0,
+  "why": "„rozwój” to „sviluppo”."
+ },
+ {
+  "id": "it-b2-071",
+  "q": "Co znaczy „accordo”?",
+  "options": [
+   "porozumienie",
+   "poprawić",
+   "społeczeństwo",
+   "podatek"
+  ],
+  "answer": 0,
+  "why": "„accordo” to po polsku „porozumienie”."
+ },
+ {
+  "id": "it-b2-072",
+  "q": "Jak powiedzieć po włosku „zagrożenie”?",
+  "options": [
+   "minaccia",
+   "giustizia",
+   "teoria",
+   "indispensabile"
+  ],
+  "answer": 0,
+  "why": "„zagrożenie” to „minaccia”."
+ },
+ {
+  "id": "it-b2-073",
+  "q": "Co znaczy „concorrenza”?",
+  "options": [
+   "konkurencja",
+   "poprawić",
+   "porażka",
+   "odkrycie"
+  ],
+  "answer": 0,
+  "why": "„concorrenza” to po polsku „konkurencja”."
+ },
+ {
+  "id": "it-b2-074",
+  "q": "Jak powiedzieć po włosku „zaleta”?",
+  "options": [
+   "vantaggio",
+   "sviluppo",
+   "temporaneo",
+   "laborioso"
+  ],
+  "answer": 0,
+  "why": "„zaleta” to „vantaggio”."
+ },
+ {
+  "id": "it-b2-075",
+  "q": "Co znaczy „comportamento”?",
+  "options": [
+   "zachowanie",
+   "zysk",
+   "źródło",
+   "wydatki"
+  ],
+  "answer": 0,
+  "why": "„comportamento” to po polsku „zachowanie”."
+ },
+ {
+  "id": "it-b2-076",
+  "q": "Jak powiedzieć po włosku „kara”?",
+  "options": [
+   "pena",
+   "testimone",
+   "coraggio",
+   "libertà"
+  ],
+  "answer": 0,
+  "why": "„kara” to „pena”."
+ }
+]

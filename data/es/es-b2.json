@@ -1,0 +1,914 @@
+[
+ {
+  "id": "es-b2-001",
+  "q": "Si tuviera dinero, ___ por el mundo.",
+  "options": [
+   "viajaría",
+   "viajo",
+   "viajara",
+   "viajaré"
+  ],
+  "answer": 0,
+  "why": "Tryb warunkowy."
+ },
+ {
+  "id": "es-b2-002",
+  "q": "No creo que ___ verdad.",
+  "options": [
+   "sea",
+   "es",
+   "será",
+   "era"
+  ],
+  "answer": 0,
+  "why": "Przeczenie wymaga subjuntivo."
+ },
+ {
+  "id": "es-b2-003",
+  "q": "La casa fue ___ en 1900.",
+  "options": [
+   "construida",
+   "construido",
+   "construir",
+   "construyendo"
+  ],
+  "answer": 0,
+  "why": "Strona bierna: zgoda rodzaju."
+ },
+ {
+  "id": "es-b2-004",
+  "q": "Llevo dos años ___ español.",
+  "options": [
+   "estudiando",
+   "estudiado",
+   "estudiar",
+   "estudio"
+  ],
+  "answer": 0,
+  "why": "„Llevar” + gerundio."
+ },
+ {
+  "id": "es-b2-005",
+  "q": "Quería que ___ antes.",
+  "options": [
+   "vinieras",
+   "vengas",
+   "vienes",
+   "vendrás"
+  ],
+  "answer": 0,
+  "why": "Imperfecto de subjuntivo."
+ },
+ {
+  "id": "es-b2-006",
+  "q": "Creo que ya ___ cuando lleguemos.",
+  "options": [
+   "habrán comido",
+   "comieran",
+   "hayan comer",
+   "comían mañana"
+  ],
+  "answer": 0,
+  "why": "Futuro perfecto."
+ },
+ {
+  "id": "es-b2-007",
+  "q": "Si hubiera estudiado, ___.",
+  "options": [
+   "habría aprobado",
+   "apruebo",
+   "aprobaré",
+   "apruebe"
+  ],
+  "answer": 0,
+  "why": "Condicional compuesto."
+ },
+ {
+  "id": "es-b2-008",
+  "q": "Me dijo que ___ al día siguiente.",
+  "options": [
+   "vendría",
+   "venga",
+   "vendrá ayer",
+   "viene ayer"
+  ],
+  "answer": 0,
+  "why": "Przyszłość w przeszłości."
+ },
+ {
+  "id": "es-b2-009",
+  "q": "El chico ___ padre es médico estudia aquí.",
+  "options": [
+   "cuyo",
+   "que su",
+   "quien",
+   "el cual su"
+  ],
+  "answer": 0,
+  "why": "„Cuyo”: którego."
+ },
+ {
+  "id": "es-b2-010",
+  "q": "Saldré a menos que ___.",
+  "options": [
+   "llueva",
+   "llueve",
+   "lloverá",
+   "llovía"
+  ],
+  "answer": 0,
+  "why": "„A menos que” + subjuntivo."
+ },
+ {
+  "id": "es-b2-011",
+  "q": "Habla como si ___ todo.",
+  "options": [
+   "supiera",
+   "sabe",
+   "sepa",
+   "sabrá"
+  ],
+  "answer": 0,
+  "why": "„Como si” + imperfecto."
+ },
+ {
+  "id": "es-b2-012",
+  "q": "No me parece que ___ razón.",
+  "options": [
+   "tenga",
+   "tiene",
+   "tendrá",
+   "tener"
+  ],
+  "answer": 0,
+  "why": "Zaprzeczona opinia."
+ },
+ {
+  "id": "es-b2-013",
+  "q": "Aunque me lo ___, no iré.",
+  "options": [
+   "pidas",
+   "pedir",
+   "pidiendo",
+   "pedirás"
+  ],
+  "answer": 0,
+  "why": "„Aunque” + subjuntivo."
+ },
+ {
+  "id": "es-b2-014",
+  "q": "Cuando lo ___, avísame.",
+  "options": [
+   "hayas terminado",
+   "terminarás",
+   "has terminar",
+   "terminabas"
+  ],
+  "answer": 0,
+  "why": "Przyszła czynność dokonana."
+ },
+ {
+  "id": "es-b2-015",
+  "q": "Se ___ las llaves. (a mí)",
+  "options": [
+   "me olvidaron",
+   "me olvidé",
+   "olvidó me",
+   "olvidaron mí"
+  ],
+  "answer": 0,
+  "why": "Konstrukcja mimowolności."
+ },
+ {
+  "id": "es-b2-016",
+  "q": "___ de salir, cerré la ventana.",
+  "options": [
+   "Antes",
+   "Después que",
+   "Sin que",
+   "Ya"
+  ],
+  "answer": 0,
+  "why": "„Antes de”."
+ },
+ {
+  "id": "es-b2-017",
+  "q": "Después de ___ comido, dormí.",
+  "options": [
+   "haber",
+   "estar",
+   "ser",
+   "habiendo"
+  ],
+  "answer": 0,
+  "why": "„Después de haber”."
+ },
+ {
+  "id": "es-b2-018",
+  "q": "Hagas lo que ___, te apoyo.",
+  "options": [
+   "hagas",
+   "haces",
+   "harás",
+   "hacías"
+  ],
+  "answer": 0,
+  "why": "Powtórzone subjuntivo."
+ },
+ {
+  "id": "es-b2-019",
+  "q": "La reunión ___ en la sala 3.",
+  "options": [
+   "es",
+   "está",
+   "hay",
+   "tiene lugar es"
+  ],
+  "answer": 0,
+  "why": "Miejsce wydarzenia: „ser”."
+ },
+ {
+  "id": "es-b2-020",
+  "q": "No sé ___ venir mañana.",
+  "options": [
+   "si podré",
+   "que pueda",
+   "si pueda",
+   "como podré si"
+  ],
+  "answer": 0,
+  "why": "„Si” + futuro."
+ },
+ {
+  "id": "es-b2-021",
+  "q": "Ojalá lo ___ sabido antes.",
+  "options": [
+   "hubiera",
+   "habría",
+   "he",
+   "había de"
+  ],
+  "answer": 0,
+  "why": "Żal o przeszłości."
+ },
+ {
+  "id": "es-b2-022",
+  "q": "Por ___ que sea, no lo compro.",
+  "options": [
+   "barato",
+   "baratamente",
+   "abaratar",
+   "barata vez"
+  ],
+  "answer": 0,
+  "why": "„Por … que” + subjuntivo."
+ },
+ {
+  "id": "es-b2-023",
+  "q": "Lleva tres horas ___ dormir.",
+  "options": [
+   "sin",
+   "no",
+   "con no",
+   "de no"
+  ],
+  "answer": 0,
+  "why": "„Llevar sin”."
+ },
+ {
+  "id": "es-b2-024",
+  "q": "Me alegro de que ___ aquí.",
+  "options": [
+   "estés",
+   "estás",
+   "estarás",
+   "estar tú"
+  ],
+  "answer": 0,
+  "why": "Emocja + subjuntivo."
+ },
+ {
+  "id": "es-b2-025",
+  "q": "Co znaczy „terco”?",
+  "options": [
+   "uparty",
+   "twierdzić",
+   "postęp",
+   "tymczasowy"
+  ],
+  "answer": 0,
+  "why": "„terco” to po polsku „uparty”."
+ },
+ {
+  "id": "es-b2-026",
+  "q": "Jak powiedzieć po hiszpańsku „bezrobocie”?",
+  "options": [
+   "desempleo",
+   "investigación",
+   "justicia",
+   "empresa"
+  ],
+  "answer": 0,
+  "why": "„bezrobocie” to „desempleo”."
+ },
+ {
+  "id": "es-b2-027",
+  "q": "Co znaczy „fuente”?",
+  "options": [
+   "źródło",
+   "społeczeństwo",
+   "zysk",
+   "porażka"
+  ],
+  "answer": 0,
+  "why": "„fuente” to po polsku „źródło”."
+ },
+ {
+  "id": "es-b2-028",
+  "q": "Jak powiedzieć po hiszpańsku „wydatki”?",
+  "options": [
+   "gastos",
+   "caída",
+   "habilidad",
+   "desarrollo"
+  ],
+  "answer": 0,
+  "why": "„wydatki” to „gastos”."
+ },
+ {
+  "id": "es-b2-029",
+  "q": "Co znaczy „riesgo”?",
+  "options": [
+   "ryzyko",
+   "spadek",
+   "odpowiedzialność",
+   "nieśmiały"
+  ],
+  "answer": 0,
+  "why": "„riesgo” to po polsku „ryzyko”."
+ },
+ {
+  "id": "es-b2-030",
+  "q": "Jak powiedzieć po hiszpańsku „rolnictwo”?",
+  "options": [
+   "agricultura",
+   "gastos",
+   "generoso",
+   "desarrollo"
+  ],
+  "answer": 0,
+  "why": "„rolnictwo” to „agricultura”."
+ },
+ {
+  "id": "es-b2-031",
+  "q": "Co znaczy „economía”?",
+  "options": [
+   "gospodarka",
+   "podatek",
+   "doświadczenie naukowe",
+   "osiągnięcie"
+  ],
+  "answer": 0,
+  "why": "„economía” to po polsku „gospodarka”."
+ },
+ {
+  "id": "es-b2-032",
+  "q": "Jak powiedzieć po hiszpańsku „ostrzegać”?",
+  "options": [
+   "advertir",
+   "empresa",
+   "delito",
+   "sociedad"
+  ],
+  "answer": 0,
+  "why": "„ostrzegać” to „advertir”."
+ },
+ {
+  "id": "es-b2-033",
+  "q": "Co znaczy „inversión”?",
+  "options": [
+   "inwestycja",
+   "doświadczenie naukowe",
+   "obywatel",
+   "zapobiegać"
+  ],
+  "answer": 0,
+  "why": "„inversión” to po polsku „inwestycja”."
+ },
+ {
+  "id": "es-b2-034",
+  "q": "Jak powiedzieć po hiszpańsku „zapobiegać”?",
+  "options": [
+   "prevenir",
+   "causa",
+   "generoso",
+   "negociaciones"
+  ],
+  "answer": 0,
+  "why": "„zapobiegać” to „prevenir”."
+ },
+ {
+  "id": "es-b2-035",
+  "q": "Co znaczy „descuidar”?",
+  "options": [
+   "zaniedbać",
+   "świadek",
+   "przedsiębiorstwo",
+   "dowód"
+  ],
+  "answer": 0,
+  "why": "„descuidar” to po polsku „zaniedbać”."
+ },
+ {
+  "id": "es-b2-036",
+  "q": "Jak powiedzieć po hiszpańsku „spadek”?",
+  "options": [
+   "caída",
+   "economía",
+   "afirmar",
+   "riesgo"
+  ],
+  "answer": 0,
+  "why": "„spadek” to „caída”."
+ },
+ {
+  "id": "es-b2-037",
+  "q": "Co znaczy „testigo”?",
+  "options": [
+   "świadek",
+   "odpowiedzialność",
+   "tymczasowy",
+   "przyznać"
+  ],
+  "answer": 0,
+  "why": "„testigo” to po polsku „świadek”."
+ },
+ {
+  "id": "es-b2-038",
+  "q": "Jak powiedzieć po hiszpańsku „odkrycie”?",
+  "options": [
+   "descubrimiento",
+   "cortés",
+   "negociaciones",
+   "invento"
+  ],
+  "answer": 0,
+  "why": "„odkrycie” to „descubrimiento”."
+ },
+ {
+  "id": "es-b2-039",
+  "q": "Co znaczy „fiable”?",
+  "options": [
+   "godny zaufania",
+   "uparty",
+   "oferta",
+   "przedsiębiorstwo"
+  ],
+  "answer": 0,
+  "why": "„fiable” to po polsku „godny zaufania”."
+ },
+ {
+  "id": "es-b2-040",
+  "q": "Jak powiedzieć po hiszpańsku „uprzejmy”?",
+  "options": [
+   "cortés",
+   "generoso",
+   "celoso",
+   "prevenir"
+  ],
+  "answer": 0,
+  "why": "„uprzejmy” to „cortés”."
+ },
+ {
+  "id": "es-b2-041",
+  "q": "Co znaczy „temporal”?",
+  "options": [
+   "tymczasowy",
+   "wolność",
+   "przedsiębiorstwo",
+   "świadek"
+  ],
+  "answer": 0,
+  "why": "„temporal” to po polsku „tymczasowy”."
+ },
+ {
+  "id": "es-b2-042",
+  "q": "Jak powiedzieć po hiszpańsku „zachowanie”?",
+  "options": [
+   "comportamiento",
+   "demanda",
+   "prevenir",
+   "afirmar"
+  ],
+  "answer": 0,
+  "why": "„zachowanie” to „comportamiento”."
+ },
+ {
+  "id": "es-b2-043",
+  "q": "Co znaczy „progreso”?",
+  "options": [
+   "postęp",
+   "porażka",
+   "rolnictwo",
+   "odkrycie"
+  ],
+  "answer": 0,
+  "why": "„progreso” to po polsku „postęp”."
+ },
+ {
+  "id": "es-b2-044",
+  "q": "Jak powiedzieć po hiszpańsku „dowód”?",
+  "options": [
+   "prueba",
+   "libertad",
+   "amenaza",
+   "reto"
+  ],
+  "answer": 0,
+  "why": "„dowód” to „prueba”."
+ },
+ {
+  "id": "es-b2-045",
+  "q": "Co znaczy „alcanzable”?",
+  "options": [
+   "osiągalny",
+   "doświadczenie naukowe",
+   "leniwy",
+   "zapobiegać"
+  ],
+  "answer": 0,
+  "why": "„alcanzable” to po polsku „osiągalny”."
+ },
+ {
+  "id": "es-b2-046",
+  "q": "Jak powiedzieć po hiszpańsku „umiejętność”?",
+  "options": [
+   "habilidad",
+   "mejorar",
+   "tímido",
+   "celoso"
+  ],
+  "answer": 0,
+  "why": "„umiejętność” to „habilidad”."
+ },
+ {
+  "id": "es-b2-047",
+  "q": "Co znaczy „amenaza”?",
+  "options": [
+   "zagrożenie",
+   "cel",
+   "wyzwanie",
+   "nieśmiały"
+  ],
+  "answer": 0,
+  "why": "„amenaza” to po polsku „zagrożenie”."
+ },
+ {
+  "id": "es-b2-048",
+  "q": "Jak powiedzieć po hiszpańsku „poprawić”?",
+  "options": [
+   "mejorar",
+   "fracaso",
+   "igualdad",
+   "tímido"
+  ],
+  "answer": 0,
+  "why": "„poprawić” to „mejorar”."
+ },
+ {
+  "id": "es-b2-049",
+  "q": "Co znaczy „perezoso”?",
+  "options": [
+   "leniwy",
+   "ostrzegać",
+   "zachęcać",
+   "uprzejmy"
+  ],
+  "answer": 0,
+  "why": "„perezoso” to po polsku „leniwy”."
+ },
+ {
+  "id": "es-b2-050",
+  "q": "Jak powiedzieć po hiszpańsku „doświadczenie naukowe”?",
+  "options": [
+   "experimento",
+   "investigación",
+   "desventaja",
+   "testigo"
+  ],
+  "answer": 0,
+  "why": "„doświadczenie naukowe” to „experimento”."
+ },
+ {
+  "id": "es-b2-051",
+  "q": "Co znaczy „tímido”?",
+  "options": [
+   "nieśmiały",
+   "uparty",
+   "leniwy",
+   "badanie naukowe"
+  ],
+  "answer": 0,
+  "why": "„tímido” to po polsku „nieśmiały”."
+ },
+ {
+  "id": "es-b2-052",
+  "q": "Jak powiedzieć po hiszpańsku „zachęcać”?",
+  "options": [
+   "animar",
+   "economía",
+   "desarrollo",
+   "igualdad"
+  ],
+  "answer": 0,
+  "why": "„zachęcać” to „animar”."
+ },
+ {
+  "id": "es-b2-053",
+  "q": "Co znaczy „teoría”?",
+  "options": [
+   "teoria",
+   "niezbędny",
+   "odwaga",
+   "zanieczyszczenie"
+  ],
+  "answer": 0,
+  "why": "„teoría” to po polsku „teoria”."
+ },
+ {
+  "id": "es-b2-054",
+  "q": "Jak powiedzieć po hiszpańsku „wynalazek”?",
+  "options": [
+   "invento",
+   "ventaja",
+   "igualdad",
+   "contaminación"
+  ],
+  "answer": 0,
+  "why": "„wynalazek” to „invento”."
+ },
+ {
+  "id": "es-b2-055",
+  "q": "Co znaczy „competencia”?",
+  "options": [
+   "konkurencja",
+   "popyt",
+   "twierdzić",
+   "porażka"
+  ],
+  "answer": 0,
+  "why": "„competencia” to po polsku „konkurencja”."
+ },
+ {
+  "id": "es-b2-056",
+  "q": "Jak powiedzieć po hiszpańsku „strata”?",
+  "options": [
+   "pérdida",
+   "sociedad",
+   "acuerdo",
+   "préstamo"
+  ],
+  "answer": 0,
+  "why": "„strata” to „pérdida”."
+ },
+ {
+  "id": "es-b2-057",
+  "q": "Co znaczy „objetivo”?",
+  "options": [
+   "cel",
+   "dumny",
+   "osiągnąć",
+   "odpowiedzialność"
+  ],
+  "answer": 0,
+  "why": "„objetivo” to po polsku „cel”."
+ },
+ {
+  "id": "es-b2-058",
+  "q": "Jak powiedzieć po hiszpańsku „badanie naukowe”?",
+  "options": [
+   "investigación",
+   "teoría",
+   "prevenir",
+   "gastos"
+  ],
+  "answer": 0,
+  "why": "„badanie naukowe” to „investigación”."
+ },
+ {
+  "id": "es-b2-059",
+  "q": "Co znaczy „agradecido”?",
+  "options": [
+   "wdzięczny",
+   "zachowanie",
+   "pracowity",
+   "leniwy"
+  ],
+  "answer": 0,
+  "why": "„agradecido” to po polsku „wdzięczny”."
+ },
+ {
+  "id": "es-b2-060",
+  "q": "Jak powiedzieć po hiszpańsku „hojny”?",
+  "options": [
+   "generoso",
+   "industria",
+   "justicia",
+   "testigo"
+  ],
+  "answer": 0,
+  "why": "„hojny” to „generoso”."
+ },
+ {
+  "id": "es-b2-061",
+  "q": "Co znaczy „admitir”?",
+  "options": [
+   "przyznać",
+   "nieśmiały",
+   "odkrycie",
+   "pożyczka"
+  ],
+  "answer": 0,
+  "why": "„admitir” to po polsku „przyznać”."
+ },
+ {
+  "id": "es-b2-062",
+  "q": "Jak powiedzieć po hiszpańsku „wada”?",
+  "options": [
+   "desventaja",
+   "caída",
+   "sabiduría",
+   "castigo"
+  ],
+  "answer": 0,
+  "why": "„wada” to „desventaja”."
+ },
+ {
+  "id": "es-b2-063",
+  "q": "Co znaczy „beneficio”?",
+  "options": [
+   "zysk",
+   "odmówić",
+   "negocjacje",
+   "wolność"
+  ],
+  "answer": 0,
+  "why": "„beneficio” to po polsku „zysk”."
+ },
+ {
+  "id": "es-b2-064",
+  "q": "Jak powiedzieć po hiszpańsku „rozwój”?",
+  "options": [
+   "desarrollo",
+   "castigo",
+   "pérdida",
+   "rechazar"
+  ],
+  "answer": 0,
+  "why": "„rozwój” to „desarrollo”."
+ },
+ {
+  "id": "es-b2-065",
+  "q": "Co znaczy „fracaso”?",
+  "options": [
+   "porażka",
+   "leniwy",
+   "przestępstwo",
+   "popyt"
+  ],
+  "answer": 0,
+  "why": "„fracaso” to po polsku „porażka”."
+ },
+ {
+  "id": "es-b2-066",
+  "q": "Jak powiedzieć po hiszpańsku „przemysł”?",
+  "options": [
+   "industria",
+   "sociedad",
+   "habilidad",
+   "celoso"
+  ],
+  "answer": 0,
+  "why": "„przemysł” to „industria”."
+ },
+ {
+  "id": "es-b2-067",
+  "q": "Co znaczy „valentía”?",
+  "options": [
+   "odwaga",
+   "odkrycie",
+   "leniwy",
+   "postęp"
+  ],
+  "answer": 0,
+  "why": "„valentía” to po polsku „odwaga”."
+ },
+ {
+  "id": "es-b2-068",
+  "q": "Jak powiedzieć po hiszpańsku „dumny”?",
+  "options": [
+   "orgulloso",
+   "gastos",
+   "agricultura",
+   "evitar"
+  ],
+  "answer": 0,
+  "why": "„dumny” to „orgulloso”."
+ },
+ {
+  "id": "es-b2-069",
+  "q": "Co znaczy „justicia”?",
+  "options": [
+   "sprawiedliwość",
+   "porozumienie",
+   "wolność",
+   "wysiłek"
+  ],
+  "answer": 0,
+  "why": "„justicia” to po polsku „sprawiedliwość”."
+ },
+ {
+  "id": "es-b2-070",
+  "q": "Jak powiedzieć po hiszpańsku „pracowity”?",
+  "options": [
+   "trabajador",
+   "castigo",
+   "negociaciones",
+   "pérdida"
+  ],
+  "answer": 0,
+  "why": "„pracowity” to „trabajador”."
+ },
+ {
+  "id": "es-b2-071",
+  "q": "Co znaczy „celoso”?",
+  "options": [
+   "zazdrosny",
+   "porozumienie",
+   "odmówić",
+   "badanie naukowe"
+  ],
+  "answer": 0,
+  "why": "„celoso” to po polsku „zazdrosny”."
+ },
+ {
+  "id": "es-b2-072",
+  "q": "Jak powiedzieć po hiszpańsku „podatek”?",
+  "options": [
+   "impuesto",
+   "paciencia",
+   "oportunidad",
+   "progreso"
+  ],
+  "answer": 0,
+  "why": "„podatek” to „impuesto”."
+ },
+ {
+  "id": "es-b2-073",
+  "q": "Co znaczy „préstamo”?",
+  "options": [
+   "pożyczka",
+   "wyzwanie",
+   "zachęcać",
+   "obywatel"
+  ],
+  "answer": 0,
+  "why": "„préstamo” to po polsku „pożyczka”."
+ },
+ {
+  "id": "es-b2-074",
+  "q": "Jak powiedzieć po hiszpańsku „odmówić”?",
+  "options": [
+   "rechazar",
+   "tímido",
+   "terco",
+   "competencia"
+  ],
+  "answer": 0,
+  "why": "„odmówić” to „rechazar”."
+ },
+ {
+  "id": "es-b2-075",
+  "q": "Co znaczy „oportunidad”?",
+  "options": [
+   "szansa",
+   "cel",
+   "dowód",
+   "społeczeństwo"
+  ],
+  "answer": 0,
+  "why": "„oportunidad” to po polsku „szansa”."
+ },
+ {
+  "id": "es-b2-076",
+  "q": "Jak powiedzieć po hiszpańsku „cierpliwość”?",
+  "options": [
+   "paciencia",
+   "habilidad",
+   "agricultura",
+   "tímido"
+  ],
+  "answer": 0,
+  "why": "„cierpliwość” to „paciencia”."
+ }
+]

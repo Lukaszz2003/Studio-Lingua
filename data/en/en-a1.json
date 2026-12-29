@@ -1,0 +1,914 @@
+[
+ {
+  "id": "en-a1-001",
+  "q": "She ___ a teacher.",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Po „she” używamy „is”."
+ },
+ {
+  "id": "en-a1-002",
+  "q": "They ___ from Spain.",
+  "options": [
+   "are",
+   "is",
+   "am",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Po „they” używamy „are”."
+ },
+ {
+  "id": "en-a1-003",
+  "q": "I ___ coffee every morning.",
+  "options": [
+   "drink",
+   "drinks",
+   "drinking",
+   "am drink"
+  ],
+  "answer": 0,
+  "why": "Po „I” czasownik nie ma końcówki -s."
+ },
+ {
+  "id": "en-a1-004",
+  "q": "He ___ to school by bus.",
+  "options": [
+   "goes",
+   "go",
+   "going",
+   "gone"
+  ],
+  "answer": 0,
+  "why": "W 3. osobie dodajemy -es."
+ },
+ {
+  "id": "en-a1-005",
+  "q": "___ you like music?",
+  "options": [
+   "Do",
+   "Does",
+   "Are",
+   "Is"
+  ],
+  "answer": 0,
+  "why": "Pytanie z „you” tworzymy z „do”."
+ },
+ {
+  "id": "en-a1-006",
+  "q": "There ___ two cats in the garden.",
+  "options": [
+   "are",
+   "is",
+   "be",
+   "am"
+  ],
+  "answer": 0,
+  "why": "Liczba mnoga: „there are”."
+ },
+ {
+  "id": "en-a1-007",
+  "q": "It is ___ apple.",
+  "options": [
+   "an",
+   "a",
+   "some",
+   "any"
+  ],
+  "answer": 0,
+  "why": "Przed samogłoską stoi „an”."
+ },
+ {
+  "id": "en-a1-008",
+  "q": "This is my brother. ___ name is Tom.",
+  "options": [
+   "His",
+   "Her",
+   "Its",
+   "Their"
+  ],
+  "answer": 0,
+  "why": "O mężczyźnie: „his”."
+ },
+ {
+  "id": "en-a1-009",
+  "q": "We ___ TV now.",
+  "options": [
+   "are watching",
+   "watch",
+   "watches",
+   "watched"
+  ],
+  "answer": 0,
+  "why": "„Now” wymaga Present Continuous."
+ },
+ {
+  "id": "en-a1-010",
+  "q": "I was born ___ May.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": 0,
+  "why": "Z miesiącami: „in”."
+ },
+ {
+  "id": "en-a1-011",
+  "q": "The meeting is ___ Monday.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "of"
+  ],
+  "answer": 0,
+  "why": "Z dniami tygodnia: „on”."
+ },
+ {
+  "id": "en-a1-012",
+  "q": "What is the opposite of “big”?",
+  "options": [
+   "small",
+   "tall",
+   "long",
+   "old"
+  ],
+  "answer": 0,
+  "why": "„Small” znaczy mały."
+ },
+ {
+  "id": "en-a1-013",
+  "q": "Which one is a fruit?",
+  "options": [
+   "pear",
+   "chair",
+   "window",
+   "shoe"
+  ],
+  "answer": 0,
+  "why": "„Pear” to gruszka."
+ },
+ {
+  "id": "en-a1-014",
+  "q": "She can ___ very well.",
+  "options": [
+   "swim",
+   "swims",
+   "swimming",
+   "to swim"
+  ],
+  "answer": 0,
+  "why": "Po „can” stoi forma podstawowa."
+ },
+ {
+  "id": "en-a1-015",
+  "q": "How ___ is this bag?",
+  "options": [
+   "much",
+   "many",
+   "long",
+   "old"
+  ],
+  "answer": 0,
+  "why": "O cenę pytamy „how much”."
+ },
+ {
+  "id": "en-a1-016",
+  "q": "These ___ my keys.",
+  "options": [
+   "are",
+   "is",
+   "am",
+   "has"
+  ],
+  "answer": 0,
+  "why": "„These” to liczba mnoga."
+ },
+ {
+  "id": "en-a1-017",
+  "q": "We ___ friends.",
+  "options": [
+   "are",
+   "is",
+   "am",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Czasownik „to be” zależy od osoby."
+ },
+ {
+  "id": "en-a1-018",
+  "q": "I ___ a student.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Czasownik „to be” zależy od osoby."
+ },
+ {
+  "id": "en-a1-019",
+  "q": "___ he at home?",
+  "options": [
+   "Is",
+   "Are",
+   "Am",
+   "Do"
+  ],
+  "answer": 0,
+  "why": "Czasownik „to be” zależy od osoby."
+ },
+ {
+  "id": "en-a1-020",
+  "q": "You ___ very kind.",
+  "options": [
+   "are",
+   "is",
+   "am",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Czasownik „to be” zależy od osoby."
+ },
+ {
+  "id": "en-a1-021",
+  "q": "My mum ___ in a bank.",
+  "options": [
+   "works",
+   "work",
+   "working",
+   "to work"
+  ],
+  "answer": 0,
+  "why": "W 3. osobie liczby pojedynczej czasownik ma -s."
+ },
+ {
+  "id": "en-a1-022",
+  "q": "Tom ___ football on Sundays.",
+  "options": [
+   "plays",
+   "play",
+   "playing",
+   "to play"
+  ],
+  "answer": 0,
+  "why": "W 3. osobie liczby pojedynczej czasownik ma -s."
+ },
+ {
+  "id": "en-a1-023",
+  "q": "She ___ TV in the evening.",
+  "options": [
+   "watches",
+   "watch",
+   "watching",
+   "watchs"
+  ],
+  "answer": 0,
+  "why": "W 3. osobie liczby pojedynczej czasownik ma -s."
+ },
+ {
+  "id": "en-a1-024",
+  "q": "The shop ___ at nine.",
+  "options": [
+   "opens",
+   "open",
+   "opening",
+   "to open"
+  ],
+  "answer": 0,
+  "why": "W 3. osobie liczby pojedynczej czasownik ma -s."
+ },
+ {
+  "id": "en-a1-025",
+  "q": "I ___ like fish.",
+  "options": [
+   "don’t",
+   "doesn’t",
+   "not",
+   "isn’t"
+  ],
+  "answer": 0,
+  "why": "Przeczenia i pytania tworzymy z „do” lub „does”."
+ },
+ {
+  "id": "en-a1-026",
+  "q": "He ___ speak French.",
+  "options": [
+   "doesn’t",
+   "don’t",
+   "isn’t",
+   "not"
+  ],
+  "answer": 0,
+  "why": "Przeczenia i pytania tworzymy z „do” lub „does”."
+ },
+ {
+  "id": "en-a1-027",
+  "q": "___ she live here?",
+  "options": [
+   "Does",
+   "Do",
+   "Is",
+   "Has"
+  ],
+  "answer": 0,
+  "why": "Przeczenia i pytania tworzymy z „do” lub „does”."
+ },
+ {
+  "id": "en-a1-028",
+  "q": "Where ___ you live?",
+  "options": [
+   "do",
+   "does",
+   "are",
+   "is"
+  ],
+  "answer": 0,
+  "why": "Przeczenia i pytania tworzymy z „do” lub „does”."
+ },
+ {
+  "id": "en-a1-029",
+  "q": "I have a dog. ___ name is Max.",
+  "options": [
+   "Its",
+   "His name",
+   "Our",
+   "Their"
+  ],
+  "answer": 0,
+  "why": "Zaimek dzierżawczy zależy od właściciela."
+ },
+ {
+  "id": "en-a1-030",
+  "q": "We love ___ house.",
+  "options": [
+   "our",
+   "we",
+   "us",
+   "ours"
+  ],
+  "answer": 0,
+  "why": "Zaimek dzierżawczy zależy od właściciela."
+ },
+ {
+  "id": "en-a1-031",
+  "q": "They are with ___ parents.",
+  "options": [
+   "their",
+   "they",
+   "them",
+   "there"
+  ],
+  "answer": 0,
+  "why": "Zaimek dzierżawczy zależy od właściciela."
+ },
+ {
+  "id": "en-a1-032",
+  "q": "The keys are ___ the table.",
+  "options": [
+   "on",
+   "at",
+   "to",
+   "of"
+  ],
+  "answer": 0,
+  "why": "Przyimek opisuje czas lub miejsce."
+ },
+ {
+  "id": "en-a1-033",
+  "q": "I get up ___ seven o’clock.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "answer": 0,
+  "why": "Przyimek opisuje czas lub miejsce."
+ },
+ {
+  "id": "en-a1-034",
+  "q": "My birthday is ___ July.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "of"
+  ],
+  "answer": 0,
+  "why": "Przyimek opisuje czas lub miejsce."
+ },
+ {
+  "id": "en-a1-035",
+  "q": "She is ___ the kitchen.",
+  "options": [
+   "in",
+   "to",
+   "of",
+   "from"
+  ],
+  "answer": 0,
+  "why": "Przyimek opisuje czas lub miejsce."
+ },
+ {
+  "id": "en-a1-036",
+  "q": "I eat ___ orange every day.",
+  "options": [
+   "an",
+   "a",
+   "some",
+   "two"
+  ],
+  "answer": 0,
+  "why": "„A”, „an” i liczba mnoga."
+ },
+ {
+  "id": "en-a1-037",
+  "q": "There are three ___ in the room.",
+  "options": [
+   "children",
+   "child",
+   "childs",
+   "childrens"
+  ],
+  "answer": 0,
+  "why": "„A”, „an” i liczba mnoga."
+ },
+ {
+  "id": "en-a1-038",
+  "q": "He has two ___.",
+  "options": [
+   "brothers",
+   "brother",
+   "brotheres",
+   "brother’s"
+  ],
+  "answer": 0,
+  "why": "„A”, „an” i liczba mnoga."
+ },
+ {
+  "id": "en-a1-039",
+  "q": "Can you ___ a bike?",
+  "options": [
+   "ride",
+   "rides",
+   "riding",
+   "to ride"
+  ],
+  "answer": 0,
+  "why": "„Can” łączy się z formą podstawową."
+ },
+ {
+  "id": "en-a1-040",
+  "q": "I can’t ___ you.",
+  "options": [
+   "hear",
+   "hearing",
+   "hears",
+   "to hear"
+  ],
+  "answer": 0,
+  "why": "„Can” łączy się z formą podstawową."
+ },
+ {
+  "id": "en-a1-041",
+  "q": "Co znaczy „cheese”?",
+  "options": [
+   "ser",
+   "mały",
+   "usta",
+   "ojciec"
+  ],
+  "answer": 0,
+  "why": "„cheese” to po polsku „ser”."
+ },
+ {
+  "id": "en-a1-042",
+  "q": "Co znaczy „red”?",
+  "options": [
+   "czerwony",
+   "kawa",
+   "matka",
+   "niebieski"
+  ],
+  "answer": 0,
+  "why": "„red” to po polsku „czerwony”."
+ },
+ {
+  "id": "en-a1-043",
+  "q": "Co znaczy „head”?",
+  "options": [
+   "głowa",
+   "usta",
+   "chleb",
+   "stół"
+  ],
+  "answer": 0,
+  "why": "„head” to po polsku „głowa”."
+ },
+ {
+  "id": "en-a1-044",
+  "q": "Co znaczy „school”?",
+  "options": [
+   "szkoła",
+   "trzy",
+   "tydzień",
+   "ser"
+  ],
+  "answer": 0,
+  "why": "„school” to po polsku „szkoła”."
+ },
+ {
+  "id": "en-a1-045",
+  "q": "Co znaczy „table”?",
+  "options": [
+   "stół",
+   "kawa",
+   "herbata",
+   "telefon"
+  ],
+  "answer": 0,
+  "why": "„table” to po polsku „stół”."
+ },
+ {
+  "id": "en-a1-046",
+  "q": "Co znaczy „old”?",
+  "options": [
+   "stary",
+   "niebieski",
+   "rok",
+   "kapelusz"
+  ],
+  "answer": 0,
+  "why": "„old” to po polsku „stary”."
+ },
+ {
+  "id": "en-a1-047",
+  "q": "Co znaczy „friend”?",
+  "options": [
+   "przyjaciel",
+   "okno",
+   "jabłko",
+   "drzewo"
+  ],
+  "answer": 0,
+  "why": "„friend” to po polsku „przyjaciel”."
+ },
+ {
+  "id": "en-a1-048",
+  "q": "Co znaczy „juice”?",
+  "options": [
+   "sok",
+   "czarny",
+   "okno",
+   "kot"
+  ],
+  "answer": 0,
+  "why": "„juice” to po polsku „sok”."
+ },
+ {
+  "id": "en-a1-049",
+  "q": "Co znaczy „cat”?",
+  "options": [
+   "kot",
+   "jajko",
+   "tydzień",
+   "kapelusz"
+  ],
+  "answer": 0,
+  "why": "„cat” to po polsku „kot”."
+ },
+ {
+  "id": "en-a1-050",
+  "q": "Co znaczy „yellow”?",
+  "options": [
+   "żółty",
+   "kwiat",
+   "pomarańcza",
+   "kawa"
+  ],
+  "answer": 0,
+  "why": "„yellow” to po polsku „żółty”."
+ },
+ {
+  "id": "en-a1-051",
+  "q": "Co znaczy „grandmother”?",
+  "options": [
+   "babcia",
+   "pies",
+   "biały",
+   "sok"
+  ],
+  "answer": 0,
+  "why": "„grandmother” to po polsku „babcia”."
+ },
+ {
+  "id": "en-a1-052",
+  "q": "Co znaczy „milk”?",
+  "options": [
+   "mleko",
+   "siostra",
+   "rower",
+   "noc"
+  ],
+  "answer": 0,
+  "why": "„milk” to po polsku „mleko”."
+ },
+ {
+  "id": "en-a1-053",
+  "q": "Co znaczy „apple”?",
+  "options": [
+   "jabłko",
+   "żółty",
+   "kot",
+   "dziadek"
+  ],
+  "answer": 0,
+  "why": "„apple” to po polsku „jabłko”."
+ },
+ {
+  "id": "en-a1-054",
+  "q": "Co znaczy „leg”?",
+  "options": [
+   "noga",
+   "kwiat",
+   "słońce",
+   "szafa"
+  ],
+  "answer": 0,
+  "why": "„leg” to po polsku „noga”."
+ },
+ {
+  "id": "en-a1-055",
+  "q": "Co znaczy „nose”?",
+  "options": [
+   "nos",
+   "głowa",
+   "żółty",
+   "krzesło"
+  ],
+  "answer": 0,
+  "why": "„nose” to po polsku „nos”."
+ },
+ {
+  "id": "en-a1-056",
+  "q": "Co znaczy „window”?",
+  "options": [
+   "okno",
+   "siostra",
+   "kapelusz",
+   "ucho"
+  ],
+  "answer": 0,
+  "why": "„window” to po polsku „okno”."
+ },
+ {
+  "id": "en-a1-057",
+  "q": "Co znaczy „bed”?",
+  "options": [
+   "łóżko",
+   "dwa",
+   "kwiat",
+   "ryba"
+  ],
+  "answer": 0,
+  "why": "„bed” to po polsku „łóżko”."
+ },
+ {
+  "id": "en-a1-058",
+  "q": "Co znaczy „bread”?",
+  "options": [
+   "chleb",
+   "koszula",
+   "dwa",
+   "kwiat"
+  ],
+  "answer": 0,
+  "why": "„bread” to po polsku „chleb”."
+ },
+ {
+  "id": "en-a1-059",
+  "q": "Co znaczy „tree”?",
+  "options": [
+   "drzewo",
+   "usta",
+   "sok",
+   "pomarańcza"
+  ],
+  "answer": 0,
+  "why": "„tree” to po polsku „drzewo”."
+ },
+ {
+  "id": "en-a1-060",
+  "q": "Co znaczy „good”?",
+  "options": [
+   "dobry",
+   "drzwi",
+   "czerwony",
+   "krzesło"
+  ],
+  "answer": 0,
+  "why": "„good” to po polsku „dobry”."
+ },
+ {
+  "id": "en-a1-061",
+  "q": "Co znaczy „book”?",
+  "options": [
+   "książka",
+   "brat",
+   "matka",
+   "łóżko"
+  ],
+  "answer": 0,
+  "why": "„book” to po polsku „książka”."
+ },
+ {
+  "id": "en-a1-062",
+  "q": "Co znaczy „ear”?",
+  "options": [
+   "ucho",
+   "drzwi",
+   "woda",
+   "niebieski"
+  ],
+  "answer": 0,
+  "why": "„ear” to po polsku „ucho”."
+ },
+ {
+  "id": "en-a1-063",
+  "q": "Co znaczy „flower”?",
+  "options": [
+   "kwiat",
+   "pieniądze",
+   "brat",
+   "ogród"
+  ],
+  "answer": 0,
+  "why": "„flower” to po polsku „kwiat”."
+ },
+ {
+  "id": "en-a1-064",
+  "q": "Co znaczy „two”?",
+  "options": [
+   "dwa",
+   "kwiat",
+   "dom",
+   "ręka"
+  ],
+  "answer": 0,
+  "why": "„two” to po polsku „dwa”."
+ },
+ {
+  "id": "en-a1-065",
+  "q": "Co znaczy „car”?",
+  "options": [
+   "samochód",
+   "usta",
+   "dobry",
+   "sól"
+  ],
+  "answer": 0,
+  "why": "„car” to po polsku „samochód”."
+ },
+ {
+  "id": "en-a1-066",
+  "q": "Co znaczy „egg”?",
+  "options": [
+   "jajko",
+   "rower",
+   "dzień",
+   "ser"
+  ],
+  "answer": 0,
+  "why": "„egg” to po polsku „jajko”."
+ },
+ {
+  "id": "en-a1-067",
+  "q": "Co znaczy „mouth”?",
+  "options": [
+   "usta",
+   "słońce",
+   "mały",
+   "szkoła"
+  ],
+  "answer": 0,
+  "why": "„mouth” to po polsku „usta”."
+ },
+ {
+  "id": "en-a1-068",
+  "q": "Co znaczy „bird”?",
+  "options": [
+   "ptak",
+   "spodnie",
+   "trzy",
+   "oko"
+  ],
+  "answer": 0,
+  "why": "„bird” to po polsku „ptak”."
+ },
+ {
+  "id": "en-a1-069",
+  "q": "Co znaczy „trousers”?",
+  "options": [
+   "spodnie",
+   "głowa",
+   "oko",
+   "miasto"
+  ],
+  "answer": 0,
+  "why": "„trousers” to po polsku „spodnie”."
+ },
+ {
+  "id": "en-a1-070",
+  "q": "Co znaczy „shoes”?",
+  "options": [
+   "buty",
+   "zielony",
+   "oko",
+   "kot"
+  ],
+  "answer": 0,
+  "why": "„shoes” to po polsku „buty”."
+ },
+ {
+  "id": "en-a1-071",
+  "q": "Co znaczy „hat”?",
+  "options": [
+   "kapelusz",
+   "córka",
+   "okno",
+   "dziecko"
+  ],
+  "answer": 0,
+  "why": "„hat” to po polsku „kapelusz”."
+ },
+ {
+  "id": "en-a1-072",
+  "q": "Co znaczy „son”?",
+  "options": [
+   "syn",
+   "buty",
+   "matka",
+   "samochód"
+  ],
+  "answer": 0,
+  "why": "„son” to po polsku „syn”."
+ },
+ {
+  "id": "en-a1-073",
+  "q": "Co znaczy „eye”?",
+  "options": [
+   "oko",
+   "ryż",
+   "telefon",
+   "szkoła"
+  ],
+  "answer": 0,
+  "why": "„eye” to po polsku „oko”."
+ },
+ {
+  "id": "en-a1-074",
+  "q": "Co znaczy „small”?",
+  "options": [
+   "mały",
+   "miasto",
+   "dom",
+   "dzień"
+  ],
+  "answer": 0,
+  "why": "„small” to po polsku „mały”."
+ },
+ {
+  "id": "en-a1-075",
+  "q": "Co znaczy „dog”?",
+  "options": [
+   "pies",
+   "matka",
+   "dobry",
+   "miasto"
+  ],
+  "answer": 0,
+  "why": "„dog” to po polsku „pies”."
+ },
+ {
+  "id": "en-a1-076",
+  "q": "Co znaczy „black”?",
+  "options": [
+   "czarny",
+   "sok",
+   "rower",
+   "książka"
+  ],
+  "answer": 0,
+  "why": "„black” to po polsku „czarny”."
+ }
+]

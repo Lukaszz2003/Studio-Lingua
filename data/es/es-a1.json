@@ -1,0 +1,914 @@
+[
+ {
+  "id": "es-a1-001",
+  "q": "Yo ___ español.",
+  "options": [
+   "hablo",
+   "hablas",
+   "habla",
+   "hablan"
+  ],
+  "answer": 0,
+  "why": "Dla „yo” końcówka -o."
+ },
+ {
+  "id": "es-a1-002",
+  "q": "Tú ___ en Madrid.",
+  "options": [
+   "vives",
+   "vivo",
+   "vive",
+   "viven"
+  ],
+  "answer": 0,
+  "why": "Dla „tú” końcówka -es."
+ },
+ {
+  "id": "es-a1-003",
+  "q": "Ella ___ médica.",
+  "options": [
+   "es",
+   "está",
+   "son",
+   "eres"
+  ],
+  "answer": 0,
+  "why": "Zawód opisuje „ser”."
+ },
+ {
+  "id": "es-a1-004",
+  "q": "Nosotros ___ en casa.",
+  "options": [
+   "estamos",
+   "somos",
+   "están",
+   "estáis"
+  ],
+  "answer": 0,
+  "why": "Położenie opisuje „estar”."
+ },
+ {
+  "id": "es-a1-005",
+  "q": "___ casa es grande.",
+  "options": [
+   "La",
+   "El",
+   "Los",
+   "Las"
+  ],
+  "answer": 0,
+  "why": "„Casa” jest rodzaju żeńskiego."
+ },
+ {
+  "id": "es-a1-006",
+  "q": "Tengo dos ___.",
+  "options": [
+   "hermanos",
+   "hermano",
+   "hermanito",
+   "hermana"
+  ],
+  "answer": 0,
+  "why": "Po „dos” liczba mnoga."
+ },
+ {
+  "id": "es-a1-007",
+  "q": "¿Cómo te ___?",
+  "options": [
+   "llamas",
+   "llamo",
+   "llama",
+   "llaman"
+  ],
+  "answer": 0,
+  "why": "Pytanie o imię."
+ },
+ {
+  "id": "es-a1-008",
+  "q": "¿Cuántos años ___?",
+  "options": [
+   "tienes",
+   "eres",
+   "estás",
+   "es"
+  ],
+  "answer": 0,
+  "why": "Wiek wyrażamy przez „tener”."
+ },
+ {
+  "id": "es-a1-009",
+  "q": "Me ___ el chocolate.",
+  "options": [
+   "gusta",
+   "gustan",
+   "gusto",
+   "gustas"
+  ],
+  "answer": 0,
+  "why": "Jedna rzecz: „gusta”."
+ },
+ {
+  "id": "es-a1-010",
+  "q": "Voy ___ la escuela.",
+  "options": [
+   "a",
+   "en",
+   "de",
+   "con"
+  ],
+  "answer": 0,
+  "why": "Kierunek: „a”."
+ },
+ {
+  "id": "es-a1-011",
+  "q": "¿Qué significa “gracias”?",
+  "options": [
+   "dziękuję",
+   "proszę",
+   "przepraszam",
+   "cześć"
+  ],
+  "answer": 0,
+  "why": "„Gracias” to dziękuję."
+ },
+ {
+  "id": "es-a1-012",
+  "q": "¿Qué significa “manzana”?",
+  "options": [
+   "jabłko",
+   "pomarańcza",
+   "gruszka",
+   "masło"
+  ],
+  "answer": 0,
+  "why": "„Manzana” to jabłko."
+ },
+ {
+  "id": "es-a1-013",
+  "q": "Ellos ___ al cine.",
+  "options": [
+   "van",
+   "va",
+   "vamos",
+   "voy"
+  ],
+  "answer": 0,
+  "why": "„Ir”, „ellos”: „van”."
+ },
+ {
+  "id": "es-a1-014",
+  "q": "Hoy ___ calor.",
+  "options": [
+   "hace",
+   "es",
+   "está",
+   "tiene"
+  ],
+  "answer": 0,
+  "why": "O pogodzie: „hace calor”."
+ },
+ {
+  "id": "es-a1-015",
+  "q": "Yo ___ veinte euros.",
+  "options": [
+   "tengo",
+   "tiene",
+   "soy",
+   "estoy"
+  ],
+  "answer": 0,
+  "why": "„Tener”, „yo”: „tengo”."
+ },
+ {
+  "id": "es-a1-016",
+  "q": "Lo contrario de “frío” es ___.",
+  "options": [
+   "caliente",
+   "alto",
+   "nuevo",
+   "largo"
+  ],
+  "answer": 0,
+  "why": "„Caliente” to gorący."
+ },
+ {
+  "id": "es-a1-017",
+  "q": "Nosotros ___ amigos.",
+  "options": [
+   "somos",
+   "sois",
+   "son",
+   "eres"
+  ],
+  "answer": 0,
+  "why": "„Ser” opisuje cechy i tożsamość."
+ },
+ {
+  "id": "es-a1-018",
+  "q": "Yo ___ estudiante.",
+  "options": [
+   "soy",
+   "eres",
+   "es",
+   "somos"
+  ],
+  "answer": 0,
+  "why": "„Ser” opisuje cechy i tożsamość."
+ },
+ {
+  "id": "es-a1-019",
+  "q": "Tú ___ muy amable.",
+  "options": [
+   "eres",
+   "soy",
+   "es",
+   "sois"
+  ],
+  "answer": 0,
+  "why": "„Ser” opisuje cechy i tożsamość."
+ },
+ {
+  "id": "es-a1-020",
+  "q": "Ellos ___ de Polonia.",
+  "options": [
+   "son",
+   "somos",
+   "sois",
+   "es"
+  ],
+  "answer": 0,
+  "why": "„Ser” opisuje cechy i tożsamość."
+ },
+ {
+  "id": "es-a1-021",
+  "q": "Yo ___ en casa.",
+  "options": [
+   "estoy",
+   "estás",
+   "está",
+   "están"
+  ],
+  "answer": 0,
+  "why": "„Estar” opisuje położenie i stan."
+ },
+ {
+  "id": "es-a1-022",
+  "q": "¿Dónde ___ tú?",
+  "options": [
+   "estás",
+   "estoy",
+   "está",
+   "estáis"
+  ],
+  "answer": 0,
+  "why": "„Estar” opisuje położenie i stan."
+ },
+ {
+  "id": "es-a1-023",
+  "q": "El libro ___ en la mesa.",
+  "options": [
+   "está",
+   "estoy",
+   "están",
+   "estamos"
+  ],
+  "answer": 0,
+  "why": "„Estar” opisuje położenie i stan."
+ },
+ {
+  "id": "es-a1-024",
+  "q": "Los niños ___ cansados.",
+  "options": [
+   "están",
+   "está",
+   "estamos",
+   "estáis"
+  ],
+  "answer": 0,
+  "why": "„Estar” opisuje położenie i stan."
+ },
+ {
+  "id": "es-a1-025",
+  "q": "Él ___ en un banco.",
+  "options": [
+   "trabaja",
+   "trabajo",
+   "trabajas",
+   "trabajan"
+  ],
+  "answer": 0,
+  "why": "Końcówka czasownika zależy od osoby."
+ },
+ {
+  "id": "es-a1-026",
+  "q": "Nosotros ___ pizza.",
+  "options": [
+   "comemos",
+   "coméis",
+   "comen",
+   "como"
+  ],
+  "answer": 0,
+  "why": "Końcówka czasownika zależy od osoby."
+ },
+ {
+  "id": "es-a1-027",
+  "q": "¿Vosotros ___ en Madrid?",
+  "options": [
+   "vivís",
+   "vivimos",
+   "viven",
+   "vives"
+  ],
+  "answer": 0,
+  "why": "Końcówka czasownika zależy od osoby."
+ },
+ {
+  "id": "es-a1-028",
+  "q": "Yo ___ un libro.",
+  "options": [
+   "leo",
+   "lees",
+   "lee",
+   "leen"
+  ],
+  "answer": 0,
+  "why": "Końcówka czasownika zależy od osoby."
+ },
+ {
+  "id": "es-a1-029",
+  "q": "Los niños ___ en el parque.",
+  "options": [
+   "juegan",
+   "juega",
+   "jugamos",
+   "jugáis"
+  ],
+  "answer": 0,
+  "why": "Końcówka czasownika zależy od osoby."
+ },
+ {
+  "id": "es-a1-030",
+  "q": "___ perro es pequeño.",
+  "options": [
+   "El",
+   "La",
+   "Las",
+   "Una"
+  ],
+  "answer": 0,
+  "why": "Rodzajnik zależy od rodzaju i liczby."
+ },
+ {
+  "id": "es-a1-031",
+  "q": "___ flores son bonitas.",
+  "options": [
+   "Las",
+   "Los",
+   "La",
+   "El"
+  ],
+  "answer": 0,
+  "why": "Rodzajnik zależy od rodzaju i liczby."
+ },
+ {
+  "id": "es-a1-032",
+  "q": "___ coches son nuevos.",
+  "options": [
+   "Los",
+   "Las",
+   "El",
+   "Lo"
+  ],
+  "answer": 0,
+  "why": "Rodzajnik zależy od rodzaju i liczby."
+ },
+ {
+  "id": "es-a1-033",
+  "q": "Tengo ___ amiga en Sevilla.",
+  "options": [
+   "una",
+   "un",
+   "unos",
+   "unas"
+  ],
+  "answer": 0,
+  "why": "Rodzajnik zależy od rodzaju i liczby."
+ },
+ {
+  "id": "es-a1-034",
+  "q": "La casa es ___.",
+  "options": [
+   "blanca",
+   "blanco",
+   "blancos",
+   "blancas"
+  ],
+  "answer": 0,
+  "why": "Przymiotnik zgadza się z rzeczownikiem."
+ },
+ {
+  "id": "es-a1-035",
+  "q": "Los zapatos son ___.",
+  "options": [
+   "negros",
+   "negro",
+   "negra",
+   "negras"
+  ],
+  "answer": 0,
+  "why": "Przymiotnik zgadza się z rzeczownikiem."
+ },
+ {
+  "id": "es-a1-036",
+  "q": "Las calles son ___.",
+  "options": [
+   "estrechas",
+   "estrecho",
+   "estrecha",
+   "estrechos"
+  ],
+  "answer": 0,
+  "why": "Przymiotnik zgadza się z rzeczownikiem."
+ },
+ {
+  "id": "es-a1-037",
+  "q": "Yo ___ un gato.",
+  "options": [
+   "tengo",
+   "tienes",
+   "tiene",
+   "tienen"
+  ],
+  "answer": 0,
+  "why": "„Tener” wyraża posiadanie, wiek i potrzeby."
+ },
+ {
+  "id": "es-a1-038",
+  "q": "Ella ___ diez años.",
+  "options": [
+   "tiene",
+   "tengo",
+   "tenéis",
+   "tenemos"
+  ],
+  "answer": 0,
+  "why": "„Tener” wyraża posiadanie, wiek i potrzeby."
+ },
+ {
+  "id": "es-a1-039",
+  "q": "¿___ hambre? (tú)",
+  "options": [
+   "Tienes",
+   "Tengo",
+   "Tiene",
+   "Tenéis"
+  ],
+  "answer": 0,
+  "why": "„Tener” wyraża posiadanie, wiek i potrzeby."
+ },
+ {
+  "id": "es-a1-040",
+  "q": "Nosotros ___ dos hijos.",
+  "options": [
+   "tenemos",
+   "tienen",
+   "tenéis",
+   "tengo"
+  ],
+  "answer": 0,
+  "why": "„Tener” wyraża posiadanie, wiek i potrzeby."
+ },
+ {
+  "id": "es-a1-041",
+  "q": "Co znaczy „negro”?",
+  "options": [
+   "czarny",
+   "czerwony",
+   "dobry",
+   "mały"
+  ],
+  "answer": 0,
+  "why": "„negro” to po polsku „czarny”."
+ },
+ {
+  "id": "es-a1-042",
+  "q": "Co znaczy „amarillo”?",
+  "options": [
+   "żółty",
+   "tydzień",
+   "niebieski",
+   "ser"
+  ],
+  "answer": 0,
+  "why": "„amarillo” to po polsku „żółty”."
+ },
+ {
+  "id": "es-a1-043",
+  "q": "Co znaczy „armario”?",
+  "options": [
+   "szafa",
+   "jabłko",
+   "kwiat",
+   "kot"
+  ],
+  "answer": 0,
+  "why": "„armario” to po polsku „szafa”."
+ },
+ {
+  "id": "es-a1-044",
+  "q": "Co znaczy „pequeño”?",
+  "options": [
+   "mały",
+   "brat",
+   "usta",
+   "stół"
+  ],
+  "answer": 0,
+  "why": "„pequeño” to po polsku „mały”."
+ },
+ {
+  "id": "es-a1-045",
+  "q": "Co znaczy „jardín”?",
+  "options": [
+   "ogród",
+   "drzewo",
+   "pies",
+   "jabłko"
+  ],
+  "answer": 0,
+  "why": "„jardín” to po polsku „ogród”."
+ },
+ {
+  "id": "es-a1-046",
+  "q": "Co znaczy „dos”?",
+  "options": [
+   "dwa",
+   "ogród",
+   "krzesło",
+   "pociąg"
+  ],
+  "answer": 0,
+  "why": "„dos” to po polsku „dwa”."
+ },
+ {
+  "id": "es-a1-047",
+  "q": "Co znaczy „hijo”?",
+  "options": [
+   "syn",
+   "drzwi",
+   "okno",
+   "ulica"
+  ],
+  "answer": 0,
+  "why": "„hijo” to po polsku „syn”."
+ },
+ {
+  "id": "es-a1-048",
+  "q": "Co znaczy „zapatos”?",
+  "options": [
+   "buty",
+   "noc",
+   "spodnie",
+   "woda"
+  ],
+  "answer": 0,
+  "why": "„zapatos” to po polsku „buty”."
+ },
+ {
+  "id": "es-a1-049",
+  "q": "Co znaczy „pescado”?",
+  "options": [
+   "ryba",
+   "kawa",
+   "dwa",
+   "usta"
+  ],
+  "answer": 0,
+  "why": "„pescado” to po polsku „ryba”."
+ },
+ {
+  "id": "es-a1-050",
+  "q": "Co znaczy „nariz”?",
+  "options": [
+   "nos",
+   "ulica",
+   "słońce",
+   "chleb"
+  ],
+  "answer": 0,
+  "why": "„nariz” to po polsku „nos”."
+ },
+ {
+  "id": "es-a1-051",
+  "q": "Co znaczy „noche”?",
+  "options": [
+   "noc",
+   "stary",
+   "szafa",
+   "samochód"
+  ],
+  "answer": 0,
+  "why": "„noche” to po polsku „noc”."
+ },
+ {
+  "id": "es-a1-052",
+  "q": "Co znaczy „cabeza”?",
+  "options": [
+   "głowa",
+   "matka",
+   "ogród",
+   "szkoła"
+  ],
+  "answer": 0,
+  "why": "„cabeza” to po polsku „głowa”."
+ },
+ {
+  "id": "es-a1-053",
+  "q": "Co znaczy „camisa”?",
+  "options": [
+   "koszula",
+   "brat",
+   "syn",
+   "krowa"
+  ],
+  "answer": 0,
+  "why": "„camisa” to po polsku „koszula”."
+ },
+ {
+  "id": "es-a1-054",
+  "q": "Co znaczy „huevo”?",
+  "options": [
+   "jajko",
+   "krowa",
+   "stary",
+   "dziecko"
+  ],
+  "answer": 0,
+  "why": "„huevo” to po polsku „jajko”."
+ },
+ {
+  "id": "es-a1-055",
+  "q": "Co znaczy „mesa”?",
+  "options": [
+   "stół",
+   "koń",
+   "kapelusz",
+   "duży"
+  ],
+  "answer": 0,
+  "why": "„mesa” to po polsku „stół”."
+ },
+ {
+  "id": "es-a1-056",
+  "q": "Co znaczy „cama”?",
+  "options": [
+   "łóżko",
+   "siostra",
+   "drzewo",
+   "herbata"
+  ],
+  "answer": 0,
+  "why": "„cama” to po polsku „łóżko”."
+ },
+ {
+  "id": "es-a1-057",
+  "q": "Co znaczy „boca”?",
+  "options": [
+   "usta",
+   "pies",
+   "kuchnia",
+   "mleko"
+  ],
+  "answer": 0,
+  "why": "„boca” to po polsku „usta”."
+ },
+ {
+  "id": "es-a1-058",
+  "q": "Co znaczy „leche”?",
+  "options": [
+   "mleko",
+   "woda",
+   "pies",
+   "duży"
+  ],
+  "answer": 0,
+  "why": "„leche” to po polsku „mleko”."
+ },
+ {
+  "id": "es-a1-059",
+  "q": "Co znaczy „ciudad”?",
+  "options": [
+   "miasto",
+   "dwa",
+   "syn",
+   "mały"
+  ],
+  "answer": 0,
+  "why": "„ciudad” to po polsku „miasto”."
+ },
+ {
+  "id": "es-a1-060",
+  "q": "Co znaczy „carne”?",
+  "options": [
+   "mięso",
+   "czarny",
+   "szafa",
+   "kapelusz"
+  ],
+  "answer": 0,
+  "why": "„carne” to po polsku „mięso”."
+ },
+ {
+  "id": "es-a1-061",
+  "q": "Co znaczy „rojo”?",
+  "options": [
+   "czerwony",
+   "miasto",
+   "koszula",
+   "żółty"
+  ],
+  "answer": 0,
+  "why": "„rojo” to po polsku „czerwony”."
+ },
+ {
+  "id": "es-a1-062",
+  "q": "Co znaczy „viejo”?",
+  "options": [
+   "stary",
+   "jeden",
+   "głowa",
+   "żółty"
+  ],
+  "answer": 0,
+  "why": "„viejo” to po polsku „stary”."
+ },
+ {
+  "id": "es-a1-063",
+  "q": "Co znaczy „gato”?",
+  "options": [
+   "kot",
+   "jajko",
+   "dziadek",
+   "łóżko"
+  ],
+  "answer": 0,
+  "why": "„gato” to po polsku „kot”."
+ },
+ {
+  "id": "es-a1-064",
+  "q": "Co znaczy „naranja”?",
+  "options": [
+   "pomarańcza",
+   "ryż",
+   "syn",
+   "ryba"
+  ],
+  "answer": 0,
+  "why": "„naranja” to po polsku „pomarańcza”."
+ },
+ {
+  "id": "es-a1-065",
+  "q": "Co znaczy „grande”?",
+  "options": [
+   "duży",
+   "oko",
+   "kawa",
+   "szkoła"
+  ],
+  "answer": 0,
+  "why": "„grande” to po polsku „duży”."
+ },
+ {
+  "id": "es-a1-066",
+  "q": "Co znaczy „té”?",
+  "options": [
+   "herbata",
+   "słońce",
+   "woda",
+   "stół"
+  ],
+  "answer": 0,
+  "why": "„té” to po polsku „herbata”."
+ },
+ {
+  "id": "es-a1-067",
+  "q": "Co znaczy „queso”?",
+  "options": [
+   "ser",
+   "kuchnia",
+   "koszula",
+   "matka"
+  ],
+  "answer": 0,
+  "why": "„queso” to po polsku „ser”."
+ },
+ {
+  "id": "es-a1-068",
+  "q": "Co znaczy „blanco”?",
+  "options": [
+   "biały",
+   "kot",
+   "krzesło",
+   "sól"
+  ],
+  "answer": 0,
+  "why": "„blanco” to po polsku „biały”."
+ },
+ {
+  "id": "es-a1-069",
+  "q": "Co znaczy „hermano”?",
+  "options": [
+   "brat",
+   "duży",
+   "ptak",
+   "telefon"
+  ],
+  "answer": 0,
+  "why": "„hermano” to po polsku „brat”."
+ },
+ {
+  "id": "es-a1-070",
+  "q": "Co znaczy „pierna”?",
+  "options": [
+   "noga",
+   "szafa",
+   "ptak",
+   "chleb"
+  ],
+  "answer": 0,
+  "why": "„pierna” to po polsku „noga”."
+ },
+ {
+  "id": "es-a1-071",
+  "q": "Co znaczy „sol”?",
+  "options": [
+   "słońce",
+   "spodnie",
+   "córka",
+   "ojciec"
+  ],
+  "answer": 0,
+  "why": "„sol” to po polsku „słońce”."
+ },
+ {
+  "id": "es-a1-072",
+  "q": "Co znaczy „ventana”?",
+  "options": [
+   "okno",
+   "drzewo",
+   "kapelusz",
+   "dom"
+  ],
+  "answer": 0,
+  "why": "„ventana” to po polsku „okno”."
+ },
+ {
+  "id": "es-a1-073",
+  "q": "Co znaczy „puerta”?",
+  "options": [
+   "drzwi",
+   "ulica",
+   "cukier",
+   "ryż"
+  ],
+  "answer": 0,
+  "why": "„puerta” to po polsku „drzwi”."
+ },
+ {
+  "id": "es-a1-074",
+  "q": "Co znaczy „coche”?",
+  "options": [
+   "samochód",
+   "dwa",
+   "mięso",
+   "kuchnia"
+  ],
+  "answer": 0,
+  "why": "„coche” to po polsku „samochód”."
+ },
+ {
+  "id": "es-a1-075",
+  "q": "Co znaczy „escuela”?",
+  "options": [
+   "szkoła",
+   "mleko",
+   "jajko",
+   "dziadek"
+  ],
+  "answer": 0,
+  "why": "„escuela” to po polsku „szkoła”."
+ },
+ {
+  "id": "es-a1-076",
+  "q": "Co znaczy „día”?",
+  "options": [
+   "dzień",
+   "herbata",
+   "brat",
+   "dom"
+  ],
+  "answer": 0,
+  "why": "„día” to po polsku „dzień”."
+ }
+]

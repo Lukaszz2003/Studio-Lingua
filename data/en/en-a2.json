@@ -1,0 +1,914 @@
+[
+ {
+  "id": "en-a2-001",
+  "q": "Yesterday we ___ a film.",
+  "options": [
+   "watched",
+   "watch",
+   "watching",
+   "watches"
+  ],
+  "answer": 0,
+  "why": "„Yesterday” wymaga Past Simple."
+ },
+ {
+  "id": "en-a2-002",
+  "q": "This bag is ___ than that one.",
+  "options": [
+   "cheaper",
+   "cheap",
+   "cheapest",
+   "more cheap"
+  ],
+  "answer": 0,
+  "why": "Krótkie przymiotniki: końcówka -er."
+ },
+ {
+  "id": "en-a2-003",
+  "q": "I ___ visit Rome next summer.",
+  "options": [
+   "am going to",
+   "going to",
+   "am go to",
+   "will to"
+  ],
+  "answer": 0,
+  "why": "Plany: „be going to”."
+ },
+ {
+  "id": "en-a2-004",
+  "q": "You ___ smoke here. It is forbidden.",
+  "options": [
+   "mustn’t",
+   "needn’t",
+   "don’t have",
+   "couldn’t"
+  ],
+  "answer": 0,
+  "why": "Zakaz: „mustn’t”."
+ },
+ {
+  "id": "en-a2-005",
+  "q": "She ___ TV when I called.",
+  "options": [
+   "was watching",
+   "watches",
+   "is watching",
+   "has watch"
+  ],
+  "answer": 0,
+  "why": "Czynność trwająca w przeszłości: Past Continuous."
+ },
+ {
+  "id": "en-a2-006",
+  "q": "I have ___ been to Paris.",
+  "options": [
+   "never",
+   "ever not",
+   "yet",
+   "already not"
+  ],
+  "answer": 0,
+  "why": "„Never” z Present Perfect: nigdy."
+ },
+ {
+  "id": "en-a2-007",
+  "q": "We didn’t ___ to the party.",
+  "options": [
+   "go",
+   "went",
+   "gone",
+   "going"
+  ],
+  "answer": 0,
+  "why": "Po „didn’t” forma podstawowa."
+ },
+ {
+  "id": "en-a2-008",
+  "q": "There isn’t ___ milk in the fridge.",
+  "options": [
+   "any",
+   "some",
+   "many",
+   "a"
+  ],
+  "answer": 0,
+  "why": "W przeczeniu: „any”."
+ },
+ {
+  "id": "en-a2-009",
+  "q": "This is the ___ day of my life.",
+  "options": [
+   "best",
+   "better",
+   "goodest",
+   "most good"
+  ],
+  "answer": 0,
+  "why": "Stopień najwyższy od „good”."
+ },
+ {
+  "id": "en-a2-010",
+  "q": "How ___ apples do you need?",
+  "options": [
+   "many",
+   "much",
+   "long",
+   "lot"
+  ],
+  "answer": 0,
+  "why": "Rzeczowniki policzalne: „many”."
+ },
+ {
+  "id": "en-a2-011",
+  "q": "Look at the clouds! It ___ rain.",
+  "options": [
+   "is going to",
+   "goes to",
+   "will to",
+   "is go to"
+  ],
+  "answer": 0,
+  "why": "Przewidywanie z widocznych oznak."
+ },
+ {
+  "id": "en-a2-012",
+  "q": "He is interested ___ history.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "answer": 0,
+  "why": "„Interested in”."
+ },
+ {
+  "id": "en-a2-013",
+  "q": "You ___ see a doctor.",
+  "options": [
+   "should",
+   "should to",
+   "ought",
+   "must to"
+  ],
+  "answer": 0,
+  "why": "Rada: „should” + czasownik."
+ },
+ {
+  "id": "en-a2-014",
+  "q": "I’d like ___ a table for two.",
+  "options": [
+   "to book",
+   "booking",
+   "book",
+   "booked"
+  ],
+  "answer": 0,
+  "why": "„Would like to” + czasownik."
+ },
+ {
+  "id": "en-a2-015",
+  "q": "She drives very ___.",
+  "options": [
+   "carefully",
+   "careful",
+   "care",
+   "carefuller"
+  ],
+  "answer": 0,
+  "why": "Przysłówek opisuje czasownik."
+ },
+ {
+  "id": "en-a2-016",
+  "q": "This book is ___. It’s on my desk.",
+  "options": [
+   "mine",
+   "my",
+   "me",
+   "I"
+  ],
+  "answer": 0,
+  "why": "Zaimek dzierżawczy bez rzeczownika."
+ },
+ {
+  "id": "en-a2-017",
+  "q": "Have you finished your homework ___?",
+  "options": [
+   "yet",
+   "ever",
+   "since",
+   "ago"
+  ],
+  "answer": 0,
+  "why": "„Yet” w pytaniu: już."
+ },
+ {
+  "id": "en-a2-018",
+  "q": "I met him two years ___.",
+  "options": [
+   "ago",
+   "before now",
+   "since",
+   "for"
+  ],
+  "answer": 0,
+  "why": "„Ago”: temu."
+ },
+ {
+  "id": "en-a2-019",
+  "q": "We have to ___ up early tomorrow.",
+  "options": [
+   "get",
+   "make",
+   "do",
+   "go"
+  ],
+  "answer": 0,
+  "why": "„Get up” to wstać."
+ },
+ {
+  "id": "en-a2-020",
+  "q": "My bag is too heavy. I can’t ___ it.",
+  "options": [
+   "carry",
+   "wear",
+   "bring up",
+   "dress"
+  ],
+  "answer": 0,
+  "why": "„Carry” to nieść."
+ },
+ {
+  "id": "en-a2-021",
+  "q": "The film was so ___ that I fell asleep.",
+  "options": [
+   "boring",
+   "bored",
+   "bore",
+   "boredom"
+  ],
+  "answer": 0,
+  "why": "„-ing” opisuje rzecz, która nudzi."
+ },
+ {
+  "id": "en-a2-022",
+  "q": "___ you ever eaten sushi?",
+  "options": [
+   "Have",
+   "Did",
+   "Are",
+   "Do"
+  ],
+  "answer": 0,
+  "why": "Present Perfect: „Have you ever”."
+ },
+ {
+  "id": "en-a2-023",
+  "q": "She is the woman ___ lives next door.",
+  "options": [
+   "who",
+   "which",
+   "whose",
+   "where"
+  ],
+  "answer": 0,
+  "why": "„Who” odnosi się do osób."
+ },
+ {
+  "id": "en-a2-024",
+  "q": "If you heat ice, it ___.",
+  "options": [
+   "melts",
+   "melted",
+   "would melt",
+   "melting"
+  ],
+  "answer": 0,
+  "why": "Zerowy tryb warunkowy."
+ },
+ {
+  "id": "en-a2-025",
+  "q": "Co znaczy „shop assistant”?",
+  "options": [
+   "sprzedawca",
+   "wiatr",
+   "cebula",
+   "lekarz"
+  ],
+  "answer": 0,
+  "why": "„shop assistant” to po polsku „sprzedawca”."
+ },
+ {
+  "id": "en-a2-026",
+  "q": "Jak powiedzieć po angielsku „prezent”?",
+  "options": [
+   "present",
+   "autumn",
+   "potato",
+   "weather"
+  ],
+  "answer": 0,
+  "why": "„prezent” to „present”."
+ },
+ {
+  "id": "en-a2-027",
+  "q": "Co znaczy „soldier”?",
+  "options": [
+   "żołnierz",
+   "muzeum",
+   "klucz",
+   "tani"
+  ],
+  "answer": 0,
+  "why": "„soldier” to po polsku „żołnierz”."
+ },
+ {
+  "id": "en-a2-028",
+  "q": "Jak powiedzieć po angielsku „czysty”?",
+  "options": [
+   "clean",
+   "island",
+   "work",
+   "weather"
+  ],
+  "answer": 0,
+  "why": "„czysty” to „clean”."
+ },
+ {
+  "id": "en-a2-029",
+  "q": "Co znaczy „umbrella”?",
+  "options": [
+   "parasol",
+   "zakupy",
+   "żołnierz",
+   "sweter"
+  ],
+  "answer": 0,
+  "why": "„umbrella” to po polsku „parasol”."
+ },
+ {
+  "id": "en-a2-030",
+  "q": "Jak powiedzieć po angielsku „pokój”?",
+  "options": [
+   "room",
+   "map",
+   "wedding",
+   "bridge"
+  ],
+  "answer": 0,
+  "why": "„pokój” to „room”."
+ },
+ {
+  "id": "en-a2-031",
+  "q": "Co znaczy „hotel”?",
+  "options": [
+   "hotel",
+   "strażak",
+   "portfel",
+   "most"
+  ],
+  "answer": 0,
+  "why": "„hotel” to po polsku „hotel”."
+ },
+ {
+  "id": "en-a2-032",
+  "q": "Jak powiedzieć po angielsku „odpowiedź”?",
+  "options": [
+   "answer",
+   "letter",
+   "cinema",
+   "pharmacy"
+  ],
+  "answer": 0,
+  "why": "„odpowiedź” to „answer”."
+ },
+ {
+  "id": "en-a2-033",
+  "q": "Co znaczy „dress”?",
+  "options": [
+   "sukienka",
+   "góra",
+   "poczta",
+   "kino"
+  ],
+  "answer": 0,
+  "why": "„dress” to po polsku „sukienka”."
+ },
+ {
+  "id": "en-a2-034",
+  "q": "Jak powiedzieć po angielsku „gość”?",
+  "options": [
+   "guest",
+   "castle",
+   "journey",
+   "wind"
+  ],
+  "answer": 0,
+  "why": "„gość” to „guest”."
+ },
+ {
+  "id": "en-a2-035",
+  "q": "Co znaczy „work”?",
+  "options": [
+   "praca",
+   "szybki",
+   "jesień",
+   "śniadanie"
+  ],
+  "answer": 0,
+  "why": "„work” to po polsku „praca”."
+ },
+ {
+  "id": "en-a2-036",
+  "q": "Jak powiedzieć po angielsku „szybki”?",
+  "options": [
+   "fast",
+   "church",
+   "hotel",
+   "post office"
+  ],
+  "answer": 0,
+  "why": "„szybki” to „fast”."
+ },
+ {
+  "id": "en-a2-037",
+  "q": "Co znaczy „spring”?",
+  "options": [
+   "wiosna",
+   "ciężki",
+   "pytanie",
+   "praca"
+  ],
+  "answer": 0,
+  "why": "„spring” to po polsku „wiosna”."
+ },
+ {
+  "id": "en-a2-038",
+  "q": "Jak powiedzieć po angielsku „szczęśliwy”?",
+  "options": [
+   "happy",
+   "airport",
+   "tired",
+   "river"
+  ],
+  "answer": 0,
+  "why": "„szczęśliwy” to „happy”."
+ },
+ {
+  "id": "en-a2-039",
+  "q": "Co znaczy „doctor”?",
+  "options": [
+   "lekarz",
+   "sprzedawca",
+   "wiatr",
+   "pogoda"
+  ],
+  "answer": 0,
+  "why": "„doctor” to po polsku „lekarz”."
+ },
+ {
+  "id": "en-a2-040",
+  "q": "Jak powiedzieć po angielsku „lotnisko”?",
+  "options": [
+   "airport",
+   "clean",
+   "onion",
+   "spring"
+  ],
+  "answer": 0,
+  "why": "„lotnisko” to „airport”."
+ },
+ {
+  "id": "en-a2-041",
+  "q": "Co znaczy „post office”?",
+  "options": [
+   "poczta",
+   "apteka",
+   "deszcz",
+   "lekarz"
+  ],
+  "answer": 0,
+  "why": "„post office” to po polsku „poczta”."
+ },
+ {
+  "id": "en-a2-042",
+  "q": "Jak powiedzieć po angielsku „płaszcz”?",
+  "options": [
+   "coat",
+   "church",
+   "answer",
+   "island"
+  ],
+  "answer": 0,
+  "why": "„płaszcz” to „coat”."
+ },
+ {
+  "id": "en-a2-043",
+  "q": "Co znaczy „river”?",
+  "options": [
+   "rzeka",
+   "pogoda",
+   "wolny",
+   "piekarnia"
+  ],
+  "answer": 0,
+  "why": "„river” to po polsku „rzeka”."
+ },
+ {
+  "id": "en-a2-044",
+  "q": "Jak powiedzieć po angielsku „owoc”?",
+  "options": [
+   "fruit",
+   "bakery",
+   "soldier",
+   "letter"
+  ],
+  "answer": 0,
+  "why": "„owoc” to „fruit”."
+ },
+ {
+  "id": "en-a2-045",
+  "q": "Co znaczy „ice cream”?",
+  "options": [
+   "lody",
+   "szybki",
+   "sweter",
+   "pytanie"
+  ],
+  "answer": 0,
+  "why": "„ice cream” to po polsku „lody”."
+ },
+ {
+  "id": "en-a2-046",
+  "q": "Jak powiedzieć po angielsku „jesień”?",
+  "options": [
+   "autumn",
+   "cheap",
+   "post office",
+   "hotel"
+  ],
+  "answer": 0,
+  "why": "„jesień” to „autumn”."
+ },
+ {
+  "id": "en-a2-047",
+  "q": "Co znaczy „heavy”?",
+  "options": [
+   "ciężki",
+   "zmęczony",
+   "jesień",
+   "jezioro"
+  ],
+  "answer": 0,
+  "why": "„heavy” to po polsku „ciężki”."
+ },
+ {
+  "id": "en-a2-048",
+  "q": "Jak powiedzieć po angielsku „kolacja”?",
+  "options": [
+   "dinner",
+   "clean",
+   "sky",
+   "bridge"
+  ],
+  "answer": 0,
+  "why": "„kolacja” to „dinner”."
+ },
+ {
+  "id": "en-a2-049",
+  "q": "Co znaczy „firefighter”?",
+  "options": [
+   "strażak",
+   "wakacje",
+   "prezent",
+   "most"
+  ],
+  "answer": 0,
+  "why": "„firefighter” to po polsku „strażak”."
+ },
+ {
+  "id": "en-a2-050",
+  "q": "Jak powiedzieć po angielsku „podróż”?",
+  "options": [
+   "journey",
+   "post office",
+   "sweater",
+   "heavy"
+  ],
+  "answer": 0,
+  "why": "„podróż” to „journey”."
+ },
+ {
+  "id": "en-a2-051",
+  "q": "Co znaczy „cinema”?",
+  "options": [
+   "kino",
+   "kolacja",
+   "basen",
+   "dworzec"
+  ],
+  "answer": 0,
+  "why": "„cinema” to po polsku „kino”."
+ },
+ {
+  "id": "en-a2-052",
+  "q": "Jak powiedzieć po angielsku „śnieg”?",
+  "options": [
+   "snow",
+   "beach",
+   "kitchen",
+   "wallet"
+  ],
+  "answer": 0,
+  "why": "„śnieg” to „snow”."
+ },
+ {
+  "id": "en-a2-053",
+  "q": "Co znaczy „kitchen”?",
+  "options": [
+   "kuchnia",
+   "śnieg",
+   "wyspa",
+   "biblioteka"
+  ],
+  "answer": 0,
+  "why": "„kitchen” to po polsku „kuchnia”."
+ },
+ {
+  "id": "en-a2-054",
+  "q": "Jak powiedzieć po angielsku „bilet”?",
+  "options": [
+   "ticket",
+   "snow",
+   "swimming pool",
+   "slow"
+  ],
+  "answer": 0,
+  "why": "„bilet” to „ticket”."
+ },
+ {
+  "id": "en-a2-055",
+  "q": "Co znaczy „breakfast”?",
+  "options": [
+   "śniadanie",
+   "skarpetka",
+   "wiosna",
+   "zegarek"
+  ],
+  "answer": 0,
+  "why": "„breakfast” to po polsku „śniadanie”."
+ },
+ {
+  "id": "en-a2-056",
+  "q": "Jak powiedzieć po angielsku „piosenka”?",
+  "options": [
+   "song",
+   "map",
+   "neighbour",
+   "letter"
+  ],
+  "answer": 0,
+  "why": "„piosenka” to „song”."
+ },
+ {
+  "id": "en-a2-057",
+  "q": "Co znaczy „key”?",
+  "options": [
+   "klucz",
+   "las",
+   "sweter",
+   "wesele"
+  ],
+  "answer": 0,
+  "why": "„key” to po polsku „klucz”."
+ },
+ {
+  "id": "en-a2-058",
+  "q": "Jak powiedzieć po angielsku „zegarek”?",
+  "options": [
+   "watch",
+   "clean",
+   "rain",
+   "cloud"
+  ],
+  "answer": 0,
+  "why": "„zegarek” to „watch”."
+ },
+ {
+  "id": "en-a2-059",
+  "q": "Co znaczy „weather”?",
+  "options": [
+   "pogoda",
+   "rzeka",
+   "zamek",
+   "bilet"
+  ],
+  "answer": 0,
+  "why": "„weather” to po polsku „pogoda”."
+ },
+ {
+  "id": "en-a2-060",
+  "q": "Jak powiedzieć po angielsku „jezioro”?",
+  "options": [
+   "lake",
+   "neighbour",
+   "cloud",
+   "cinema"
+  ],
+  "answer": 0,
+  "why": "„jezioro” to „lake”."
+ },
+ {
+  "id": "en-a2-061",
+  "q": "Co znaczy „holiday”?",
+  "options": [
+   "wakacje",
+   "strażak",
+   "niebo",
+   "zakupy"
+  ],
+  "answer": 0,
+  "why": "„holiday” to po polsku „wakacje”."
+ },
+ {
+  "id": "en-a2-062",
+  "q": "Jak powiedzieć po angielsku „sweter”?",
+  "options": [
+   "sweater",
+   "airport",
+   "map",
+   "summer"
+  ],
+  "answer": 0,
+  "why": "„sweter” to „sweater”."
+ },
+ {
+  "id": "en-a2-063",
+  "q": "Co znaczy „winter”?",
+  "options": [
+   "zima",
+   "piekarnia",
+   "gazeta",
+   "pytanie"
+  ],
+  "answer": 0,
+  "why": "„winter” to po polsku „zima”."
+ },
+ {
+  "id": "en-a2-064",
+  "q": "Jak powiedzieć po angielsku „piekarnia”?",
+  "options": [
+   "bakery",
+   "letter",
+   "doctor",
+   "cake"
+  ],
+  "answer": 0,
+  "why": "„piekarnia” to „bakery”."
+ },
+ {
+  "id": "en-a2-065",
+  "q": "Co znaczy „museum”?",
+  "options": [
+   "muzeum",
+   "tani",
+   "strażak",
+   "ziemniak"
+  ],
+  "answer": 0,
+  "why": "„museum” to po polsku „muzeum”."
+ },
+ {
+  "id": "en-a2-066",
+  "q": "Jak powiedzieć po angielsku „góra”?",
+  "options": [
+   "mountain",
+   "watch",
+   "answer",
+   "happy"
+  ],
+  "answer": 0,
+  "why": "„góra” to „mountain”."
+ },
+ {
+  "id": "en-a2-067",
+  "q": "Co znaczy „wallet”?",
+  "options": [
+   "portfel",
+   "szybki",
+   "kuchnia",
+   "śniadanie"
+  ],
+  "answer": 0,
+  "why": "„wallet” to po polsku „portfel”."
+ },
+ {
+  "id": "en-a2-068",
+  "q": "Jak powiedzieć po angielsku „wyspa”?",
+  "options": [
+   "island",
+   "coat",
+   "cake",
+   "vegetable"
+  ],
+  "answer": 0,
+  "why": "„wyspa” to „island”."
+ },
+ {
+  "id": "en-a2-069",
+  "q": "Co znaczy „swimming pool”?",
+  "options": [
+   "basen",
+   "kuchnia",
+   "śniadanie",
+   "wolny"
+  ],
+  "answer": 0,
+  "why": "„swimming pool” to po polsku „basen”."
+ },
+ {
+  "id": "en-a2-070",
+  "q": "Jak powiedzieć po angielsku „okulary”?",
+  "options": [
+   "glasses",
+   "rain",
+   "coat",
+   "neighbour"
+  ],
+  "answer": 0,
+  "why": "„okulary” to „glasses”."
+ },
+ {
+  "id": "en-a2-071",
+  "q": "Co znaczy „butter”?",
+  "options": [
+   "masło",
+   "jesień",
+   "warzywo",
+   "tani"
+  ],
+  "answer": 0,
+  "why": "„butter” to po polsku „masło”."
+ },
+ {
+  "id": "en-a2-072",
+  "q": "Jak powiedzieć po angielsku „tani”?",
+  "options": [
+   "cheap",
+   "rain",
+   "firefighter",
+   "birthday"
+  ],
+  "answer": 0,
+  "why": "„tani” to „cheap”."
+ },
+ {
+  "id": "en-a2-073",
+  "q": "Co znaczy „church”?",
+  "options": [
+   "kościół",
+   "piekarnia",
+   "lotnisko",
+   "list"
+  ],
+  "answer": 0,
+  "why": "„church” to po polsku „kościół”."
+ },
+ {
+  "id": "en-a2-074",
+  "q": "Jak powiedzieć po angielsku „niebo”?",
+  "options": [
+   "sky",
+   "butter",
+   "cake",
+   "dinner"
+  ],
+  "answer": 0,
+  "why": "„niebo” to „sky”."
+ },
+ {
+  "id": "en-a2-075",
+  "q": "Co znaczy „driver”?",
+  "options": [
+   "kierowca",
+   "płaszcz",
+   "deszcz",
+   "kino"
+  ],
+  "answer": 0,
+  "why": "„driver” to po polsku „kierowca”."
+ },
+ {
+  "id": "en-a2-076",
+  "q": "Jak powiedzieć po angielsku „lato”?",
+  "options": [
+   "summer",
+   "ticket",
+   "glasses",
+   "question"
+  ],
+  "answer": 0,
+  "why": "„lato” to „summer”."
+ }
+]

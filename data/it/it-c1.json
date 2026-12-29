@@ -1,0 +1,914 @@
+[
+ {
+  "id": "it-c1-001",
+  "q": "Se me l’avessi detto, ti ___ aiutato.",
+  "options": [
+   "avrei",
+   "avessi",
+   "avrò",
+   "ho"
+  ],
+  "answer": 0,
+  "why": "Condizionale passato."
+ },
+ {
+  "id": "it-c1-002",
+  "q": "___ piova, usciremo.",
+  "options": [
+   "Sebbene",
+   "Perché",
+   "Siccome",
+   "Dato che"
+  ],
+  "answer": 0,
+  "why": "„Sebbene” + congiuntivo."
+ },
+ {
+  "id": "it-c1-003",
+  "q": "Non vedo l’ora che tu ___.",
+  "options": [
+   "arrivi",
+   "arrivi stato",
+   "arrivare",
+   "arriverai"
+  ],
+  "answer": 0,
+  "why": "Po „non vedo l’ora che” congiuntivo."
+ },
+ {
+  "id": "it-c1-004",
+  "q": "“Prendere in giro” significa:",
+  "options": [
+   "żartować z kogoś",
+   "oprowadzać",
+   "zawracać",
+   "brać udział"
+  ],
+  "answer": 0,
+  "why": "Idiom o drwieniu."
+ },
+ {
+  "id": "it-c1-005",
+  "q": "Non pensavo che ___ così tardi.",
+  "options": [
+   "fosse",
+   "è",
+   "sarà",
+   "sia stato domani"
+  ],
+  "answer": 0,
+  "why": "Congiuntivo imperfetto."
+ },
+ {
+  "id": "it-c1-006",
+  "q": "___ tu lo voglia o no, partiamo.",
+  "options": [
+   "Che",
+   "Se",
+   "Come",
+   "Anche"
+  ],
+  "answer": 0,
+  "why": "„Che … o no”."
+ },
+ {
+  "id": "it-c1-007",
+  "q": "Magari ___ venire con voi!",
+  "options": [
+   "potessi",
+   "posso",
+   "potrò",
+   "potrei avere"
+  ],
+  "answer": 0,
+  "why": "„Magari” + congiuntivo."
+ },
+ {
+  "id": "it-c1-008",
+  "q": "È il migliore film che io ___.",
+  "options": [
+   "abbia mai visto",
+   "ho mai vedere",
+   "vedrei mai",
+   "vedessi domani"
+  ],
+  "answer": 0,
+  "why": "Congiuntivo po stopniu najwyższym."
+ },
+ {
+  "id": "it-c1-009",
+  "q": "Purché tu ___ in tempo, va bene.",
+  "options": [
+   "arrivi",
+   "arriva",
+   "arriverai",
+   "arrivare"
+  ],
+  "answer": 0,
+  "why": "„Purché” + congiuntivo."
+ },
+ {
+  "id": "it-c1-010",
+  "q": "___ stato per lui, avrei rinunciato.",
+  "options": [
+   "Non fosse",
+   "Non è",
+   "Se non era mai",
+   "Non sia"
+  ],
+  "answer": 0,
+  "why": "„Non fosse stato per”."
+ },
+ {
+  "id": "it-c1-011",
+  "q": "Il contratto entra in ___ lunedì.",
+  "options": [
+   "vigore",
+   "forza di",
+   "azione",
+   "atto di"
+  ],
+  "answer": 0,
+  "why": "„Entrare in vigore”."
+ },
+ {
+  "id": "it-c1-012",
+  "q": "Ha agito ___ malgrado.",
+  "options": [
+   "suo",
+   "di suo",
+   "il suo",
+   "a suo"
+  ],
+  "answer": 0,
+  "why": "„Suo malgrado”: wbrew sobie."
+ },
+ {
+  "id": "it-c1-013",
+  "q": "Ce ne ___ di strada prima di arrivare!",
+  "options": [
+   "vuole",
+   "vogliono molto",
+   "deve",
+   "serve di"
+  ],
+  "answer": 0,
+  "why": "„Ce ne vuole”."
+ },
+ {
+  "id": "it-c1-014",
+  "q": "“In bocca al lupo!” Risposta tipica:",
+  "options": [
+   "Crepi!",
+   "Prego!",
+   "Salute!",
+   "Figurati!"
+  ],
+  "answer": 0,
+  "why": "Zwyczajowa odpowiedź."
+ },
+ {
+  "id": "it-c1-015",
+  "q": "Si è comportato ___ nulla fosse.",
+  "options": [
+   "come se",
+   "quasi che non",
+   "così",
+   "tale"
+  ],
+  "answer": 0,
+  "why": "„Come se nulla fosse”."
+ },
+ {
+  "id": "it-c1-016",
+  "q": "“Essere al verde” significa:",
+  "options": [
+   "nie mieć pieniędzy",
+   "być ekologiem",
+   "mieć nadzieję",
+   "być zazdrosnym"
+  ],
+  "answer": 0,
+  "why": "Idiom o braku gotówki."
+ },
+ {
+  "id": "it-c1-017",
+  "q": "Per quanto ___, non capisce.",
+  "options": [
+   "si sforzi",
+   "si sforza",
+   "si sforzerà",
+   "sforzarsi"
+  ],
+  "answer": 0,
+  "why": "„Per quanto” + congiuntivo."
+ },
+ {
+  "id": "it-c1-018",
+  "q": "La riunione è stata ___ a venerdì.",
+  "options": [
+   "rinviata",
+   "rinviato",
+   "rinviare",
+   "rinviando"
+  ],
+  "answer": 0,
+  "why": "Zgoda rodzaju."
+ },
+ {
+  "id": "it-c1-019",
+  "q": "Non ne posso ___!",
+  "options": [
+   "più",
+   "meno",
+   "tanto",
+   "ancora di"
+  ],
+  "answer": 0,
+  "why": "„Non poterne più”: mieć dość."
+ },
+ {
+  "id": "it-c1-020",
+  "q": "Mi domando chi ___ stato.",
+  "options": [
+   "sia",
+   "è mai stare",
+   "sarà di",
+   "fosse domani"
+  ],
+  "answer": 0,
+  "why": "Pytanie zależne."
+ },
+ {
+  "id": "it-c1-021",
+  "q": "“Tuttavia” significa:",
+  "options": [
+   "jednak",
+   "zawsze",
+   "wszędzie",
+   "wreszcie"
+  ],
+  "answer": 0,
+  "why": "Spójnik przeciwstawny."
+ },
+ {
+  "id": "it-c1-022",
+  "q": "Uscì senza che nessuno se ne ___.",
+  "options": [
+   "accorgesse",
+   "accorse",
+   "accorge",
+   "accorgerà"
+  ],
+  "answer": 0,
+  "why": "„Senza che” + congiuntivo."
+ },
+ {
+  "id": "it-c1-023",
+  "q": "Il problema va ___ subito.",
+  "options": [
+   "affrontato",
+   "affrontare",
+   "affrontando",
+   "affronta"
+  ],
+  "answer": 0,
+  "why": "„Va” + imiesłów: trzeba."
+ },
+ {
+  "id": "it-c1-024",
+  "q": "Se fossi partito ieri, ora ___ lì.",
+  "options": [
+   "sarei",
+   "sarò",
+   "fossi",
+   "ero"
+  ],
+  "answer": 0,
+  "why": "Mieszany okres warunkowy."
+ },
+ {
+  "id": "it-c1-025",
+  "q": "Co znaczy „ambito”?",
+  "options": [
+   "zakres",
+   "zataić",
+   "zbędny",
+   "spór"
+  ],
+  "answer": 0,
+  "why": "„ambito” to po polsku „zakres”."
+ },
+ {
+  "id": "it-c1-026",
+  "q": "Jak powiedzieć po włosku „stanowczy”?",
+  "options": [
+   "deciso",
+   "sacrificare",
+   "confutare",
+   "riluttante"
+  ],
+  "answer": 0,
+  "why": "„stanowczy” to „deciso”."
+ },
+ {
+  "id": "it-c1-027",
+  "q": "Co znaczy „tenace”?",
+  "options": [
+   "wytrwały",
+   "spostrzeżenie",
+   "spór",
+   "pozorny"
+  ],
+  "answer": 0,
+  "why": "„tenace” to po polsku „wytrwały”."
+ },
+ {
+  "id": "it-c1-028",
+  "q": "Jak powiedzieć po włosku „zobowiązanie”?",
+  "options": [
+   "impegno",
+   "riluttante",
+   "favorire",
+   "sostenibile"
+  ],
+  "answer": 0,
+  "why": "„zobowiązanie” to „impegno”."
+ },
+ {
+  "id": "it-c1-029",
+  "q": "Co znaczy „riconciliare”?",
+  "options": [
+   "pojednać",
+   "przeszkoda",
+   "usprawnić",
+   "dociekliwy"
+  ],
+  "answer": 0,
+  "why": "„riconciliare” to po polsku „pojednać”."
+ },
+ {
+  "id": "it-c1-030",
+  "q": "Jak powiedzieć po włosku „powściągliwy”?",
+  "options": [
+   "riservato",
+   "rilevante",
+   "ostacolare",
+   "esigere"
+  ],
+  "answer": 0,
+  "why": "„powściągliwy” to „riservato”."
+ },
+ {
+  "id": "it-c1-031",
+  "q": "Co znaczy „approccio”?",
+  "options": [
+   "podejście",
+   "wdrożyć",
+   "wytrwały",
+   "bezinteresowny"
+  ],
+  "answer": 0,
+  "why": "„approccio” to po polsku „podejście”."
+ },
+ {
+  "id": "it-c1-032",
+  "q": "Jak powiedzieć po włosku „utrudniać”?",
+  "options": [
+   "ostacolare",
+   "negligenza",
+   "carenza",
+   "riluttante"
+  ],
+  "answer": 0,
+  "why": "„utrudniać” to „ostacolare”."
+ },
+ {
+  "id": "it-c1-033",
+  "q": "Co znaczy „accurato”?",
+  "options": [
+   "rzetelny",
+   "nalegać",
+   "rozbieżność",
+   "bodziec"
+  ],
+  "answer": 0,
+  "why": "„accurato” to po polsku „rzetelny”."
+ },
+ {
+  "id": "it-c1-034",
+  "q": "Jak powiedzieć po włosku „rozważać”?",
+  "options": [
+   "ponderare",
+   "dannoso",
+   "riservato",
+   "approfondito"
+  ],
+  "answer": 0,
+  "why": "„rozważać” to „ponderare”."
+ },
+ {
+  "id": "it-c1-035",
+  "q": "Co znaczy „minimizzare”?",
+  "options": [
+   "bagatelizować",
+   "przeoczyć",
+   "wydajny",
+   "pozorny"
+  ],
+  "answer": 0,
+  "why": "„minimizzare” to po polsku „bagatelizować”."
+ },
+ {
+  "id": "it-c1-036",
+  "q": "Jak powiedzieć po włosku „następstwo”?",
+  "options": [
+   "conseguenza",
+   "dedurre",
+   "apparente",
+   "superfluo"
+  ],
+  "answer": 0,
+  "why": "„następstwo” to „conseguenza”."
+ },
+ {
+  "id": "it-c1-037",
+  "q": "Co znaczy „diffuso”?",
+  "options": [
+   "powszechny",
+   "rzetelny",
+   "spór",
+   "korzystny"
+  ],
+  "answer": 0,
+  "why": "„diffuso” to po polsku „powszechny”."
+ },
+ {
+  "id": "it-c1-038",
+  "q": "Jak powiedzieć po włosku „zaniedbanie”?",
+  "options": [
+   "negligenza",
+   "dimettersi",
+   "esigere",
+   "sostenibile"
+  ],
+  "answer": 0,
+  "why": "„zaniedbanie” to „negligenza”."
+ },
+ {
+  "id": "it-c1-039",
+  "q": "Co znaczy „implementare”?",
+  "options": [
+   "wdrożyć",
+   "korzystny",
+   "podejście",
+   "przesada"
+  ],
+  "answer": 0,
+  "why": "„implementare” to po polsku „wdrożyć”."
+ },
+ {
+  "id": "it-c1-040",
+  "q": "Jak powiedzieć po włosku „ujawnić”?",
+  "options": [
+   "divulgare",
+   "approccio",
+   "pregiudizio",
+   "cauto"
+  ],
+  "answer": 0,
+  "why": "„ujawnić” to „divulgare”."
+ },
+ {
+  "id": "it-c1-041",
+  "q": "Co znaczy „resilienza”?",
+  "options": [
+   "odporność",
+   "narzucić",
+   "istotny",
+   "podejście"
+  ],
+  "answer": 0,
+  "why": "„resilienza” to po polsku „odporność”."
+ },
+ {
+  "id": "it-c1-042",
+  "q": "Jak powiedzieć po włosku „brać pod uwagę”?",
+  "options": [
+   "considerare",
+   "esagerazione",
+   "presunto",
+   "convincente"
+  ],
+  "answer": 0,
+  "why": "„brać pod uwagę” to „considerare”."
+ },
+ {
+  "id": "it-c1-043",
+  "q": "Co znaczy „presupposto”?",
+  "options": [
+   "założenie",
+   "rozbieżność",
+   "zobowiązanie",
+   "wnikliwy"
+  ],
+  "answer": 0,
+  "why": "„presupposto” to po polsku „założenie”."
+ },
+ {
+  "id": "it-c1-044",
+  "q": "Jak powiedzieć po włosku „przezwyciężyć”?",
+  "options": [
+   "superare",
+   "inesorabile",
+   "esagerazione",
+   "esagerare"
+  ],
+  "answer": 0,
+  "why": "„przezwyciężyć” to „superare”."
+ },
+ {
+  "id": "it-c1-045",
+  "q": "Co znaczy „riluttante”?",
+  "options": [
+   "niechętny",
+   "niedobór",
+   "dokładny",
+   "wytrwały"
+  ],
+  "answer": 0,
+  "why": "„riluttante” to po polsku „niechętny”."
+ },
+ {
+  "id": "it-c1-046",
+  "q": "Jak powiedzieć po włosku „mimo to”?",
+  "options": [
+   "tuttavia",
+   "tralasciare",
+   "pregiudizio",
+   "tenace"
+  ],
+  "answer": 0,
+  "why": "„mimo to” to „tuttavia”."
+ },
+ {
+  "id": "it-c1-047",
+  "q": "Co znaczy „imporre”?",
+  "options": [
+   "narzucić",
+   "domagać się",
+   "szkodliwy",
+   "sprzyjać"
+  ],
+  "answer": 0,
+  "why": "„imporre” to po polsku „narzucić”."
+ },
+ {
+  "id": "it-c1-048",
+  "q": "Jak powiedzieć po włosku „wyolbrzymiać”?",
+  "options": [
+   "esagerare",
+   "osservazione",
+   "accurato",
+   "conseguenza"
+  ],
+  "answer": 0,
+  "why": "„wyolbrzymiać” to „esagerare”."
+ },
+ {
+  "id": "it-c1-049",
+  "q": "Co znaczy „confutare”?",
+  "options": [
+   "obalić",
+   "szkodliwy",
+   "spór",
+   "wahać się"
+  ],
+  "answer": 0,
+  "why": "„confutare” to po polsku „obalić”."
+ },
+ {
+  "id": "it-c1-050",
+  "q": "Jak powiedzieć po włosku „wywnioskować”?",
+  "options": [
+   "dedurre",
+   "diffuso",
+   "insistere",
+   "dannoso"
+  ],
+  "answer": 0,
+  "why": "„wywnioskować” to „dedurre”."
+ },
+ {
+  "id": "it-c1-051",
+  "q": "Co znaczy „superfluo”?",
+  "options": [
+   "zbędny",
+   "bagatelizować",
+   "sprostować",
+   "zakres"
+  ],
+  "answer": 0,
+  "why": "„superfluo” to po polsku „zbędny”."
+ },
+ {
+  "id": "it-c1-052",
+  "q": "Jak powiedzieć po włosku „niepewność”?",
+  "options": [
+   "incertezza",
+   "prevedere",
+   "disinteressato",
+   "conseguenza"
+  ],
+  "answer": 0,
+  "why": "„niepewność” to „incertezza”."
+ },
+ {
+  "id": "it-c1-053",
+  "q": "Co znaczy „insistere”?",
+  "options": [
+   "nalegać",
+   "zrównoważony",
+   "spór",
+   "powściągliwy"
+  ],
+  "answer": 0,
+  "why": "„insistere” to po polsku „nalegać”."
+ },
+ {
+  "id": "it-c1-054",
+  "q": "Jak powiedzieć po włosku „uzasadnić”?",
+  "options": [
+   "giustificare",
+   "dannoso",
+   "esagerazione",
+   "presunto"
+  ],
+  "answer": 0,
+  "why": "„uzasadnić” to „giustificare”."
+ },
+ {
+  "id": "it-c1-055",
+  "q": "Co znaczy „convincente”?",
+  "options": [
+   "przekonujący",
+   "sprzyjać",
+   "niechętny",
+   "rozbieżność"
+  ],
+  "answer": 0,
+  "why": "„convincente” to po polsku „przekonujący”."
+ },
+ {
+  "id": "it-c1-056",
+  "q": "Jak powiedzieć po włosku „przełom”?",
+  "options": [
+   "svolta",
+   "riservato",
+   "controversia",
+   "ambito"
+  ],
+  "answer": 0,
+  "why": "„przełom” to „svolta”."
+ },
+ {
+  "id": "it-c1-057",
+  "q": "Co znaczy „incentivo”?",
+  "options": [
+   "bodziec",
+   "domniemany",
+   "domniemywać",
+   "wyolbrzymiać"
+  ],
+  "answer": 0,
+  "why": "„incentivo” to po polsku „bodziec”."
+ },
+ {
+  "id": "it-c1-058",
+  "q": "Jak powiedzieć po włosku „domagać się”?",
+  "options": [
+   "esigere",
+   "tralasciare",
+   "riconciliare",
+   "fragile"
+  ],
+  "answer": 0,
+  "why": "„domagać się” to „esigere”."
+ },
+ {
+  "id": "it-c1-059",
+  "q": "Co znaczy „esagerazione”?",
+  "options": [
+   "przesada",
+   "kruchy",
+   "uzasadnić",
+   "bagatelizować"
+  ],
+  "answer": 0,
+  "why": "„esagerazione” to po polsku „przesada”."
+ },
+ {
+  "id": "it-c1-060",
+  "q": "Jak powiedzieć po włosku „wydajny”?",
+  "options": [
+   "efficiente",
+   "confutare",
+   "sconsiderato",
+   "deciso"
+  ],
+  "answer": 0,
+  "why": "„wydajny” to „efficiente”."
+ },
+ {
+  "id": "it-c1-061",
+  "q": "Co znaczy „cauto”?",
+  "options": [
+   "ostrożny",
+   "przeoczyć",
+   "bodziec",
+   "powściągliwy"
+  ],
+  "answer": 0,
+  "why": "„cauto” to po polsku „ostrożny”."
+ },
+ {
+  "id": "it-c1-062",
+  "q": "Jak powiedzieć po włosku „korzystny”?",
+  "options": [
+   "vantaggioso",
+   "dimettersi",
+   "imporre",
+   "ponderare"
+  ],
+  "answer": 0,
+  "why": "„korzystny” to „vantaggioso”."
+ },
+ {
+  "id": "it-c1-063",
+  "q": "Co znaczy „carenza”?",
+  "options": [
+   "niedobór",
+   "stronniczość",
+   "poświęcić",
+   "przełom"
+  ],
+  "answer": 0,
+  "why": "„carenza” to po polsku „niedobór”."
+ },
+ {
+  "id": "it-c1-064",
+  "q": "Jak powiedzieć po włosku „bezinteresowny”?",
+  "options": [
+   "disinteressato",
+   "favorire",
+   "dedurre",
+   "accurato"
+  ],
+  "answer": 0,
+  "why": "„bezinteresowny” to „disinteressato”."
+ },
+ {
+  "id": "it-c1-065",
+  "q": "Co znaczy „convinzione”?",
+  "options": [
+   "przekonanie",
+   "wahać się",
+   "stronniczość",
+   "zrezygnować"
+  ],
+  "answer": 0,
+  "why": "„convinzione” to po polsku „przekonanie”."
+ },
+ {
+  "id": "it-c1-066",
+  "q": "Jak powiedzieć po włosku „niejednoznaczny”?",
+  "options": [
+   "ambiguo",
+   "resilienza",
+   "vantaggioso",
+   "presupposto"
+  ],
+  "answer": 0,
+  "why": "„niejednoznaczny” to „ambiguo”."
+ },
+ {
+  "id": "it-c1-067",
+  "q": "Co znaczy „discrepanza”?",
+  "options": [
+   "rozbieżność",
+   "utrudniać",
+   "obalić",
+   "bezprecedensowy"
+  ],
+  "answer": 0,
+  "why": "„discrepanza” to po polsku „rozbieżność”."
+ },
+ {
+  "id": "it-c1-068",
+  "q": "Jak powiedzieć po włosku „pozorny”?",
+  "options": [
+   "apparente",
+   "negligenza",
+   "superfluo",
+   "dubbio"
+  ],
+  "answer": 0,
+  "why": "„pozorny” to „apparente”."
+ },
+ {
+  "id": "it-c1-069",
+  "q": "Co znaczy „sconsiderato”?",
+  "options": [
+   "lekkomyślny",
+   "sprostować",
+   "ujawnić",
+   "dociekliwy"
+  ],
+  "answer": 0,
+  "why": "„sconsiderato” to po polsku „lekkomyślny”."
+ },
+ {
+  "id": "it-c1-070",
+  "q": "Jak powiedzieć po włosku „złagodzić”?",
+  "options": [
+   "alleviare",
+   "pregiudizio",
+   "tuttavia",
+   "snellire"
+  ],
+  "answer": 0,
+  "why": "„złagodzić” to „alleviare”."
+ },
+ {
+  "id": "it-c1-071",
+  "q": "Co znaczy „vincolo”?",
+  "options": [
+   "ograniczenie",
+   "przekonujący",
+   "bodziec",
+   "wątpliwość"
+  ],
+  "answer": 0,
+  "why": "„vincolo” to po polsku „ograniczenie”."
+ },
+ {
+  "id": "it-c1-072",
+  "q": "Jak powiedzieć po włosku „kruchy”?",
+  "options": [
+   "fragile",
+   "discrepanza",
+   "convincente",
+   "diffuso"
+  ],
+  "answer": 0,
+  "why": "„kruchy” to „fragile”."
+ },
+ {
+  "id": "it-c1-073",
+  "q": "Co znaczy „equivoco”?",
+  "options": [
+   "dwuznaczny",
+   "poświęcić",
+   "zaniedbanie",
+   "nadużycie"
+  ],
+  "answer": 0,
+  "why": "„equivoco” to po polsku „dwuznaczny”."
+ },
+ {
+  "id": "it-c1-074",
+  "q": "Jak powiedzieć po włosku „wahać się”?",
+  "options": [
+   "esitare",
+   "controversia",
+   "esagerazione",
+   "convinzione"
+  ],
+  "answer": 0,
+  "why": "„wahać się” to „esitare”."
+ },
+ {
+  "id": "it-c1-075",
+  "q": "Co znaczy „pregiudizio”?",
+  "options": [
+   "stronniczość",
+   "nieunikniony",
+   "nadużycie",
+   "przezwyciężyć"
+  ],
+  "answer": 0,
+  "why": "„pregiudizio” to po polsku „stronniczość”."
+ },
+ {
+  "id": "it-c1-076",
+  "q": "Jak powiedzieć po włosku „przeoczyć”?",
+  "options": [
+   "tralasciare",
+   "inesorabile",
+   "dedurre",
+   "osservazione"
+  ],
+  "answer": 0,
+  "why": "„przeoczyć” to „tralasciare”."
+ }
+]

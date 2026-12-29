@@ -1,0 +1,914 @@
+[
+ {
+  "id": "it-a2-001",
+  "q": "Ieri ___ al mercato.",
+  "options": [
+   "sono andato",
+   "ho andato",
+   "vado",
+   "andrò"
+  ],
+  "answer": 0,
+  "why": "„Andare” łączy się z „essere”."
+ },
+ {
+  "id": "it-a2-002",
+  "q": "Ho comprato le mele e ___ ho mangiate.",
+  "options": [
+   "le",
+   "li",
+   "la",
+   "lo"
+  ],
+  "answer": 0,
+  "why": "Zaimek: rodzaj żeński, l. mnoga."
+ },
+ {
+  "id": "it-a2-003",
+  "q": "Da bambino ___ sempre a calcio.",
+  "options": [
+   "giocavo",
+   "ho giocato",
+   "giocherò",
+   "gioco"
+  ],
+  "answer": 0,
+  "why": "Zwyczaj: imperfetto."
+ },
+ {
+  "id": "it-a2-004",
+  "q": "Questa pizza è ___ buona di quella.",
+  "options": [
+   "più",
+   "molto",
+   "tanto",
+   "troppo"
+  ],
+  "answer": 0,
+  "why": "Stopień wyższy: „più … di”."
+ },
+ {
+  "id": "it-a2-005",
+  "q": "Mentre ___, è squillato il telefono.",
+  "options": [
+   "dormivo",
+   "ho dormito",
+   "dormirò",
+   "dormo"
+  ],
+  "answer": 0,
+  "why": "Tło w przeszłości: imperfetto."
+ },
+ {
+  "id": "it-a2-006",
+  "q": "Maria ___ uscita alle otto.",
+  "options": [
+   "è",
+   "ha",
+   "sono",
+   "hanno"
+  ],
+  "answer": 0,
+  "why": "„Uscire” łączy się z „essere”."
+ },
+ {
+  "id": "it-a2-007",
+  "q": "Domani noi ___ i nonni.",
+  "options": [
+   "visiteremo",
+   "visitavamo",
+   "visitammo",
+   "visitassimo"
+  ],
+  "answer": 0,
+  "why": "Czas przyszły, „noi”."
+ },
+ {
+  "id": "it-a2-008",
+  "q": "Mi ___ i tuoi capelli.",
+  "options": [
+   "piacciono",
+   "piace",
+   "piaccio",
+   "piacete"
+  ],
+  "answer": 0,
+  "why": "Liczba mnoga: „piacciono”."
+ },
+ {
+  "id": "it-a2-009",
+  "q": "Hai visto Paolo? Sì, ___ ho visto ieri.",
+  "options": [
+   "l’",
+   "gli",
+   "le",
+   "ne"
+  ],
+  "answer": 0,
+  "why": "„Lo” przed „ho” skraca się do „l’”."
+ },
+ {
+  "id": "it-a2-010",
+  "q": "Quanti libri hai? ___ ho tre.",
+  "options": [
+   "Ne",
+   "Ci",
+   "Li",
+   "Lo"
+  ],
+  "answer": 0,
+  "why": "„Ne” z liczbą."
+ },
+ {
+  "id": "it-a2-011",
+  "q": "Ogni mattina mi ___ alle sette.",
+  "options": [
+   "alzo",
+   "alza",
+   "alzi",
+   "alzano"
+  ],
+  "answer": 0,
+  "why": "Czasownik zwrotny, „io”."
+ },
+ {
+  "id": "it-a2-012",
+  "q": "Vado ___ dentista.",
+  "options": [
+   "dal",
+   "al",
+   "nel",
+   "sul"
+  ],
+  "answer": 0,
+  "why": "Do osoby: „da”."
+ },
+ {
+  "id": "it-a2-013",
+  "q": "Il treno parte ___ cinque minuti.",
+  "options": [
+   "tra",
+   "da",
+   "per",
+   "su"
+  ],
+  "answer": 0,
+  "why": "„Tra”: za jakiś czas."
+ },
+ {
+  "id": "it-a2-014",
+  "q": "Studio italiano ___ due anni.",
+  "options": [
+   "da",
+   "fa",
+   "in",
+   "tra"
+  ],
+  "answer": 0,
+  "why": "Trwa od dawna: „da”."
+ },
+ {
+  "id": "it-a2-015",
+  "q": "L’ho incontrato tre giorni ___.",
+  "options": [
+   "fa",
+   "da",
+   "prima di",
+   "dopo di"
+  ],
+  "answer": 0,
+  "why": "„Fa”: temu."
+ },
+ {
+  "id": "it-a2-016",
+  "q": "Non ho visto ___.",
+  "options": [
+   "nessuno",
+   "qualcuno",
+   "ognuno",
+   "ciascuno"
+  ],
+  "answer": 0,
+  "why": "Podwójne przeczenie: „non … nessuno”."
+ },
+ {
+  "id": "it-a2-017",
+  "q": "Questa è la ___ macchina.",
+  "options": [
+   "mia",
+   "mio",
+   "miei",
+   "mie"
+  ],
+  "answer": 0,
+  "why": "Rodzaj żeński, liczba pojedyncza."
+ },
+ {
+  "id": "it-a2-018",
+  "q": "Per favore, ___ la finestra! (tu)",
+  "options": [
+   "chiudi",
+   "chiude",
+   "chiudere",
+   "chiuso"
+  ],
+  "answer": 0,
+  "why": "Tryb rozkazujący dla „tu”."
+ },
+ {
+  "id": "it-a2-019",
+  "q": "Stiamo ___ la cena.",
+  "options": [
+   "preparando",
+   "preparato",
+   "preparare",
+   "prepariamo"
+  ],
+  "answer": 0,
+  "why": "„Stare” + gerundio."
+ },
+ {
+  "id": "it-a2-020",
+  "q": "Roma è ___ città più grande d’Italia.",
+  "options": [
+   "la",
+   "il",
+   "lo",
+   "le"
+  ],
+  "answer": 0,
+  "why": "„Città” jest rodzaju żeńskiego."
+ },
+ {
+  "id": "it-a2-021",
+  "q": "Ieri sera ___ un bel film.",
+  "options": [
+   "abbiamo visto",
+   "siamo visti",
+   "vediamo",
+   "vedremo"
+  ],
+  "answer": 0,
+  "why": "Passato prossimo z „avere”."
+ },
+ {
+  "id": "it-a2-022",
+  "q": "Parla ___, per favore.",
+  "options": [
+   "lentamente",
+   "lento di",
+   "lentezza",
+   "lenti"
+  ],
+  "answer": 0,
+  "why": "Przysłówek: „lentamente”."
+ },
+ {
+  "id": "it-a2-023",
+  "q": "Non mangio ___ carne ___ pesce.",
+  "options": [
+   "né … né",
+   "o … o",
+   "e … e",
+   "sia … sia"
+  ],
+  "answer": 0,
+  "why": "„Né … né”: ani, ani."
+ },
+ {
+  "id": "it-a2-024",
+  "q": "Scusi, mi può dire ___ è la stazione?",
+  "options": [
+   "dov’",
+   "quando",
+   "quanto",
+   "chi"
+  ],
+  "answer": 0,
+  "why": "„Dov’è”: gdzie jest."
+ },
+ {
+  "id": "it-a2-025",
+  "q": "Co znaczy „domanda”?",
+  "options": [
+   "pytanie",
+   "lotnisko",
+   "zmęczony",
+   "muzeum"
+  ],
+  "answer": 0,
+  "why": "„domanda” to po polsku „pytanie”."
+ },
+ {
+  "id": "it-a2-026",
+  "q": "Jak powiedzieć po włosku „kościół”?",
+  "options": [
+   "chiesa",
+   "ombrello",
+   "pesante",
+   "montagna"
+  ],
+  "answer": 0,
+  "why": "„kościół” to „chiesa”."
+ },
+ {
+  "id": "it-a2-027",
+  "q": "Co znaczy „orologio”?",
+  "options": [
+   "zegarek",
+   "płaszcz",
+   "miód",
+   "kino"
+  ],
+  "answer": 0,
+  "why": "„orologio” to po polsku „zegarek”."
+ },
+ {
+  "id": "it-a2-028",
+  "q": "Jak powiedzieć po włosku „ciężki”?",
+  "options": [
+   "pesante",
+   "ospite",
+   "cinema",
+   "inverno"
+  ],
+  "answer": 0,
+  "why": "„ciężki” to „pesante”."
+ },
+ {
+  "id": "it-a2-029",
+  "q": "Co znaczy „ospite”?",
+  "options": [
+   "gość",
+   "skarpetka",
+   "sukienka",
+   "kino"
+  ],
+  "answer": 0,
+  "why": "„ospite” to po polsku „gość”."
+ },
+ {
+  "id": "it-a2-030",
+  "q": "Jak powiedzieć po włosku „bilet”?",
+  "options": [
+   "biglietto",
+   "commesso",
+   "economico",
+   "domanda"
+  ],
+  "answer": 0,
+  "why": "„bilet” to „biglietto”."
+ },
+ {
+  "id": "it-a2-031",
+  "q": "Co znaczy „veloce”?",
+  "options": [
+   "szybki",
+   "klucz",
+   "gazeta",
+   "cebula"
+  ],
+  "answer": 0,
+  "why": "„veloce” to po polsku „szybki”."
+ },
+ {
+  "id": "it-a2-032",
+  "q": "Jak powiedzieć po włosku „lekarz”?",
+  "options": [
+   "medico",
+   "canzone",
+   "giornale",
+   "commesso"
+  ],
+  "answer": 0,
+  "why": "„lekarz” to „medico”."
+ },
+ {
+  "id": "it-a2-033",
+  "q": "Co znaczy „felice”?",
+  "options": [
+   "szczęśliwy",
+   "kierowca",
+   "bilet",
+   "cebula"
+  ],
+  "answer": 0,
+  "why": "„felice” to po polsku „szczęśliwy”."
+ },
+ {
+  "id": "it-a2-034",
+  "q": "Jak powiedzieć po włosku „niebo”?",
+  "options": [
+   "cielo",
+   "spesa",
+   "autunno",
+   "commesso"
+  ],
+  "answer": 0,
+  "why": "„niebo” to „cielo”."
+ },
+ {
+  "id": "it-a2-035",
+  "q": "Co znaczy „maglione”?",
+  "options": [
+   "sweter",
+   "apteka",
+   "ciężki",
+   "ziemniak"
+  ],
+  "answer": 0,
+  "why": "„maglione” to po polsku „sweter”."
+ },
+ {
+  "id": "it-a2-036",
+  "q": "Jak powiedzieć po włosku „basen”?",
+  "options": [
+   "piscina",
+   "verdura",
+   "lento",
+   "pioggia"
+  ],
+  "answer": 0,
+  "why": "„basen” to „piscina”."
+ },
+ {
+  "id": "it-a2-037",
+  "q": "Co znaczy „cipolla”?",
+  "options": [
+   "cebula",
+   "niebo",
+   "list",
+   "żołnierz"
+  ],
+  "answer": 0,
+  "why": "„cipolla” to po polsku „cebula”."
+ },
+ {
+  "id": "it-a2-038",
+  "q": "Jak powiedzieć po włosku „wolny”?",
+  "options": [
+   "lento",
+   "cielo",
+   "ombrello",
+   "biblioteca"
+  ],
+  "answer": 0,
+  "why": "„wolny” to „lento”."
+ },
+ {
+  "id": "it-a2-039",
+  "q": "Co znaczy „lavoro”?",
+  "options": [
+   "praca",
+   "zakupy",
+   "sweter",
+   "klucz"
+  ],
+  "answer": 0,
+  "why": "„lavoro” to po polsku „praca”."
+ },
+ {
+  "id": "it-a2-040",
+  "q": "Jak powiedzieć po włosku „lody”?",
+  "options": [
+   "gelato",
+   "canzone",
+   "isola",
+   "regalo"
+  ],
+  "answer": 0,
+  "why": "„lody” to „gelato”."
+ },
+ {
+  "id": "it-a2-041",
+  "q": "Co znaczy „regalo”?",
+  "options": [
+   "prezent",
+   "warzywo",
+   "biblioteka",
+   "wyspa"
+  ],
+  "answer": 0,
+  "why": "„regalo” to po polsku „prezent”."
+ },
+ {
+  "id": "it-a2-042",
+  "q": "Jak powiedzieć po włosku „las”?",
+  "options": [
+   "bosco",
+   "pioggia",
+   "farmacia",
+   "regalo"
+  ],
+  "answer": 0,
+  "why": "„las” to „bosco”."
+ },
+ {
+  "id": "it-a2-043",
+  "q": "Co znaczy „commesso”?",
+  "options": [
+   "sprzedawca",
+   "basen",
+   "pytanie",
+   "mapa"
+  ],
+  "answer": 0,
+  "why": "„commesso” to po polsku „sprzedawca”."
+ },
+ {
+  "id": "it-a2-044",
+  "q": "Jak powiedzieć po włosku „sąsiad”?",
+  "options": [
+   "vicino",
+   "bosco",
+   "autista",
+   "domanda"
+  ],
+  "answer": 0,
+  "why": "„sąsiad” to „vicino”."
+ },
+ {
+  "id": "it-a2-045",
+  "q": "Co znaczy „lago”?",
+  "options": [
+   "jezioro",
+   "list",
+   "kolacja",
+   "plaża"
+  ],
+  "answer": 0,
+  "why": "„lago” to po polsku „jezioro”."
+ },
+ {
+  "id": "it-a2-046",
+  "q": "Jak powiedzieć po włosku „okulary”?",
+  "options": [
+   "occhiali",
+   "giornale",
+   "economico",
+   "lettera"
+  ],
+  "answer": 0,
+  "why": "„okulary” to „occhiali”."
+ },
+ {
+  "id": "it-a2-047",
+  "q": "Co znaczy „pioggia”?",
+  "options": [
+   "deszcz",
+   "urodziny",
+   "odpowiedź",
+   "sukienka"
+  ],
+  "answer": 0,
+  "why": "„pioggia” to po polsku „deszcz”."
+ },
+ {
+  "id": "it-a2-048",
+  "q": "Jak powiedzieć po włosku „list”?",
+  "options": [
+   "lettera",
+   "viaggio",
+   "autunno",
+   "neve"
+  ],
+  "answer": 0,
+  "why": "„list” to „lettera”."
+ },
+ {
+  "id": "it-a2-049",
+  "q": "Co znaczy „inverno”?",
+  "options": [
+   "zima",
+   "warzywo",
+   "bilet",
+   "cebula"
+  ],
+  "answer": 0,
+  "why": "„inverno” to po polsku „zima”."
+ },
+ {
+  "id": "it-a2-050",
+  "q": "Jak powiedzieć po włosku „chmura”?",
+  "options": [
+   "nuvola",
+   "albergo",
+   "pioggia",
+   "pompiere"
+  ],
+  "answer": 0,
+  "why": "„chmura” to „nuvola”."
+ },
+ {
+  "id": "it-a2-051",
+  "q": "Co znaczy „giornale”?",
+  "options": [
+   "gazeta",
+   "strażak",
+   "piosenka",
+   "biblioteka"
+  ],
+  "answer": 0,
+  "why": "„giornale” to po polsku „gazeta”."
+ },
+ {
+  "id": "it-a2-052",
+  "q": "Jak powiedzieć po włosku „lato”?",
+  "options": [
+   "estate",
+   "stanco",
+   "gelato",
+   "veloce"
+  ],
+  "answer": 0,
+  "why": "„lato” to „estate”."
+ },
+ {
+  "id": "it-a2-053",
+  "q": "Co znaczy „aeroporto”?",
+  "options": [
+   "lotnisko",
+   "wyspa",
+   "zakupy",
+   "owoc"
+  ],
+  "answer": 0,
+  "why": "„aeroporto” to po polsku „lotnisko”."
+ },
+ {
+  "id": "it-a2-054",
+  "q": "Jak powiedzieć po włosku „muzeum”?",
+  "options": [
+   "museo",
+   "biglietto",
+   "vestito",
+   "frutta"
+  ],
+  "answer": 0,
+  "why": "„muzeum” to „museo”."
+ },
+ {
+  "id": "it-a2-055",
+  "q": "Co znaczy „economico”?",
+  "options": [
+   "tani",
+   "owoc",
+   "cebula",
+   "parasol"
+  ],
+  "answer": 0,
+  "why": "„economico” to po polsku „tani”."
+ },
+ {
+  "id": "it-a2-056",
+  "q": "Jak powiedzieć po włosku „wesele”?",
+  "options": [
+   "matrimonio",
+   "stanco",
+   "cappotto",
+   "castello"
+  ],
+  "answer": 0,
+  "why": "„wesele” to „matrimonio”."
+ },
+ {
+  "id": "it-a2-057",
+  "q": "Co znaczy „mappa”?",
+  "options": [
+   "mapa",
+   "zamek",
+   "jesień",
+   "sąsiad"
+  ],
+  "answer": 0,
+  "why": "„mappa” to po polsku „mapa”."
+ },
+ {
+  "id": "it-a2-058",
+  "q": "Jak powiedzieć po włosku „jesień”?",
+  "options": [
+   "autunno",
+   "chiesa",
+   "patata",
+   "gelato"
+  ],
+  "answer": 0,
+  "why": "„jesień” to „autunno”."
+ },
+ {
+  "id": "it-a2-059",
+  "q": "Co znaczy „cena”?",
+  "options": [
+   "kolacja",
+   "sweter",
+   "śniadanie",
+   "pokój"
+  ],
+  "answer": 0,
+  "why": "„cena” to po polsku „kolacja”."
+ },
+ {
+  "id": "it-a2-060",
+  "q": "Jak powiedzieć po włosku „sukienka”?",
+  "options": [
+   "vestito",
+   "ospite",
+   "chiesa",
+   "compleanno"
+  ],
+  "answer": 0,
+  "why": "„sukienka” to „vestito”."
+ },
+ {
+  "id": "it-a2-061",
+  "q": "Co znaczy „viaggio”?",
+  "options": [
+   "podróż",
+   "niebo",
+   "kościół",
+   "sąsiad"
+  ],
+  "answer": 0,
+  "why": "„viaggio” to po polsku „podróż”."
+ },
+ {
+  "id": "it-a2-062",
+  "q": "Jak powiedzieć po włosku „zmęczony”?",
+  "options": [
+   "stanco",
+   "montagna",
+   "frutta",
+   "patata"
+  ],
+  "answer": 0,
+  "why": "„zmęczony” to „stanco”."
+ },
+ {
+  "id": "it-a2-063",
+  "q": "Co znaczy „camera”?",
+  "options": [
+   "pokój",
+   "zima",
+   "kierowca",
+   "szczęśliwy"
+  ],
+  "answer": 0,
+  "why": "„camera” to po polsku „pokój”."
+ },
+ {
+  "id": "it-a2-064",
+  "q": "Jak powiedzieć po włosku „kucharz”?",
+  "options": [
+   "cuoco",
+   "cipolla",
+   "pompiere",
+   "piscina"
+  ],
+  "answer": 0,
+  "why": "„kucharz” to „cuoco”."
+ },
+ {
+  "id": "it-a2-065",
+  "q": "Co znaczy „autista”?",
+  "options": [
+   "kierowca",
+   "lekarz",
+   "mapa",
+   "jezioro"
+  ],
+  "answer": 0,
+  "why": "„autista” to po polsku „kierowca”."
+ },
+ {
+  "id": "it-a2-066",
+  "q": "Jak powiedzieć po włosku „owoc”?",
+  "options": [
+   "frutta",
+   "verdura",
+   "lettera",
+   "chiesa"
+  ],
+  "answer": 0,
+  "why": "„owoc” to „frutta”."
+ },
+ {
+  "id": "it-a2-067",
+  "q": "Co znaczy „panetteria”?",
+  "options": [
+   "piekarnia",
+   "chmura",
+   "pokój",
+   "wyspa"
+  ],
+  "answer": 0,
+  "why": "„panetteria” to po polsku „piekarnia”."
+ },
+ {
+  "id": "it-a2-068",
+  "q": "Jak powiedzieć po włosku „parasol”?",
+  "options": [
+   "ombrello",
+   "portafoglio",
+   "primavera",
+   "nuvola"
+  ],
+  "answer": 0,
+  "why": "„parasol” to „ombrello”."
+ },
+ {
+  "id": "it-a2-069",
+  "q": "Co znaczy „biblioteca”?",
+  "options": [
+   "biblioteka",
+   "piekarnia",
+   "piosenka",
+   "klucz"
+  ],
+  "answer": 0,
+  "why": "„biblioteca” to po polsku „biblioteka”."
+ },
+ {
+  "id": "it-a2-070",
+  "q": "Jak powiedzieć po włosku „piosenka”?",
+  "options": [
+   "canzone",
+   "lento",
+   "orologio",
+   "bosco"
+  ],
+  "answer": 0,
+  "why": "„piosenka” to „canzone”."
+ },
+ {
+  "id": "it-a2-071",
+  "q": "Co znaczy „colazione”?",
+  "options": [
+   "śniadanie",
+   "warzywo",
+   "most",
+   "las"
+  ],
+  "answer": 0,
+  "why": "„colazione” to po polsku „śniadanie”."
+ },
+ {
+  "id": "it-a2-072",
+  "q": "Jak powiedzieć po włosku „odpowiedź”?",
+  "options": [
+   "risposta",
+   "estate",
+   "economico",
+   "lavoro"
+  ],
+  "answer": 0,
+  "why": "„odpowiedź” to „risposta”."
+ },
+ {
+  "id": "it-a2-073",
+  "q": "Co znaczy „stazione”?",
+  "options": [
+   "dworzec",
+   "płaszcz",
+   "lekarz",
+   "strażak"
+  ],
+  "answer": 0,
+  "why": "„stazione” to po polsku „dworzec”."
+ },
+ {
+  "id": "it-a2-074",
+  "q": "Jak powiedzieć po włosku „urodziny”?",
+  "options": [
+   "compleanno",
+   "giornale",
+   "cena",
+   "stazione"
+  ],
+  "answer": 0,
+  "why": "„urodziny” to „compleanno”."
+ },
+ {
+  "id": "it-a2-075",
+  "q": "Co znaczy „pompiere”?",
+  "options": [
+   "strażak",
+   "podróż",
+   "ciężki",
+   "wolny"
+  ],
+  "answer": 0,
+  "why": "„pompiere” to po polsku „strażak”."
+ },
+ {
+  "id": "it-a2-076",
+  "q": "Jak powiedzieć po włosku „kino”?",
+  "options": [
+   "cinema",
+   "inverno",
+   "compleanno",
+   "neve"
+  ],
+  "answer": 0,
+  "why": "„kino” to „cinema”."
+ }
+]

@@ -1,0 +1,914 @@
+[
+ {
+  "id": "es-c1-001",
+  "q": "Si me lo hubieras dicho, ___ ido.",
+  "options": [
+   "habría",
+   "hubiera sido",
+   "habré",
+   "he"
+  ],
+  "answer": 0,
+  "why": "Condicional compuesto."
+ },
+ {
+  "id": "es-c1-002",
+  "q": "Por mucho que ___, no lo conseguirá.",
+  "options": [
+   "insista",
+   "insiste",
+   "insistirá",
+   "insistía"
+  ],
+  "answer": 0,
+  "why": "„Por mucho que” + subjuntivo."
+ },
+ {
+  "id": "es-c1-003",
+  "q": "“Tomar el pelo” significa:",
+  "options": [
+   "nabierać kogoś",
+   "strzyc kogoś",
+   "czesać się",
+   "złościć się"
+  ],
+  "answer": 0,
+  "why": "Idiom o żartowaniu z kogoś."
+ },
+ {
+  "id": "es-c1-004",
+  "q": "Se marchó sin que nadie lo ___.",
+  "options": [
+   "notara",
+   "notó",
+   "nota",
+   "notaría"
+  ],
+  "answer": 0,
+  "why": "Po „sin que” subjuntivo."
+ },
+ {
+  "id": "es-c1-005",
+  "q": "No sabía que ___ tan tarde.",
+  "options": [
+   "fuera",
+   "sea",
+   "será",
+   "es"
+  ],
+  "answer": 0,
+  "why": "Imperfecto de subjuntivo."
+ },
+ {
+  "id": "es-c1-006",
+  "q": "Ojalá ___ podido ir.",
+  "options": [
+   "hubiera",
+   "habría",
+   "he",
+   "había"
+  ],
+  "answer": 0,
+  "why": "„Ojalá” o przeszłości."
+ },
+ {
+  "id": "es-c1-007",
+  "q": "Con tal de que ___ a tiempo, vale.",
+  "options": [
+   "llegues",
+   "llegas",
+   "llegarás",
+   "llegar"
+  ],
+  "answer": 0,
+  "why": "„Con tal de que” + subjuntivo."
+ },
+ {
+  "id": "es-c1-008",
+  "q": "Es la mejor película que ___ visto.",
+  "options": [
+   "he",
+   "haya de",
+   "habría",
+   "hube de"
+  ],
+  "answer": 0,
+  "why": "Stwierdzony fakt: indicativo."
+ },
+ {
+  "id": "es-c1-009",
+  "q": "La ley entra en ___ el lunes.",
+  "options": [
+   "vigor",
+   "fuerza",
+   "acción",
+   "marcha de"
+  ],
+  "answer": 0,
+  "why": "„Entrar en vigor”."
+ },
+ {
+  "id": "es-c1-010",
+  "q": "“Echar de menos” significa:",
+  "options": [
+   "tęsknić",
+   "wyrzucać",
+   "oszczędzać",
+   "lekceważyć"
+  ],
+  "answer": 0,
+  "why": "Częsty idiom."
+ },
+ {
+  "id": "es-c1-011",
+  "q": "No es que no ___, es que no puedo.",
+  "options": [
+   "quiera",
+   "quiero",
+   "querré",
+   "querría"
+  ],
+  "answer": 0,
+  "why": "„No es que” + subjuntivo."
+ },
+ {
+  "id": "es-c1-012",
+  "q": "Se comportó como si nada ___ pasado.",
+  "options": [
+   "hubiera",
+   "había",
+   "habrá",
+   "ha"
+  ],
+  "answer": 0,
+  "why": "„Como si” + pluscuamperfecto."
+ },
+ {
+  "id": "es-c1-013",
+  "q": "“Estar sin blanca” significa:",
+  "options": [
+   "nie mieć pieniędzy",
+   "być opalonym",
+   "być bez prania",
+   "być niewinnym"
+  ],
+  "answer": 0,
+  "why": "Idiom o braku gotówki."
+ },
+ {
+  "id": "es-c1-014",
+  "q": "Por más que ___, no lo entiende.",
+  "options": [
+   "se esfuerce",
+   "se esforzará",
+   "esforzarse",
+   "se esforzó si"
+  ],
+  "answer": 0,
+  "why": "„Por más que” + subjuntivo."
+ },
+ {
+  "id": "es-c1-015",
+  "q": "“Sin embargo” significa:",
+  "options": [
+   "jednak",
+   "bez zakazu",
+   "natychmiast",
+   "w końcu"
+  ],
+  "answer": 0,
+  "why": "Spójnik przeciwstawny."
+ },
+ {
+  "id": "es-c1-016",
+  "q": "La reunión ha sido ___ al viernes.",
+  "options": [
+   "aplazada",
+   "aplazado",
+   "aplazar",
+   "aplazando"
+  ],
+  "answer": 0,
+  "why": "Zgoda rodzaju."
+ },
+ {
+  "id": "es-c1-017",
+  "q": "Me pregunto quién ___ sido.",
+  "options": [
+   "habrá",
+   "habría de ser",
+   "haya a",
+   "hubo de ser que"
+  ],
+  "answer": 0,
+  "why": "Futuro jako przypuszczenie."
+ },
+ {
+  "id": "es-c1-018",
+  "q": "Se fue sin ___ adiós.",
+  "options": [
+   "decir",
+   "diciendo",
+   "dicho",
+   "diga"
+  ],
+  "answer": 0,
+  "why": "„Sin” + bezokolicznik."
+ },
+ {
+  "id": "es-c1-019",
+  "q": "“Dar en el clavo” significa:",
+  "options": [
+   "trafić w sedno",
+   "zranić się",
+   "naprawiać",
+   "uderzyć kogoś"
+  ],
+  "answer": 0,
+  "why": "Idiom o trafności."
+ },
+ {
+  "id": "es-c1-020",
+  "q": "De ___ sabido, te habría llamado.",
+  "options": [
+   "haberlo",
+   "habiéndolo",
+   "haber de",
+   "hubiera"
+  ],
+  "answer": 0,
+  "why": "„De” + bezokolicznik."
+ },
+ {
+  "id": "es-c1-021",
+  "q": "No bien ___, sonó el teléfono.",
+  "options": [
+   "había entrado",
+   "entrara",
+   "entre",
+   "entraría"
+  ],
+  "answer": 0,
+  "why": "„No bien”: ledwie."
+ },
+ {
+  "id": "es-c1-022",
+  "q": "El problema, ___ solución ignoro, es grave.",
+  "options": [
+   "cuya",
+   "cuyo",
+   "que su",
+   "la cual su"
+  ],
+  "answer": 0,
+  "why": "„Cuya” zgadza się z „solución”."
+ },
+ {
+  "id": "es-c1-023",
+  "q": "“A duras penas” significa:",
+  "options": [
+   "z trudem",
+   "za karę",
+   "ze smutkiem",
+   "surowo"
+  ],
+  "answer": 0,
+  "why": "Wyrażenie przysłówkowe."
+ },
+ {
+  "id": "es-c1-024",
+  "q": "Si hubiera salido ayer, ahora ___ allí.",
+  "options": [
+   "estaría",
+   "estaré",
+   "estuve",
+   "estaba ayer"
+  ],
+  "answer": 0,
+  "why": "Mieszany okres warunkowy."
+ },
+ {
+  "id": "es-c1-025",
+  "q": "Co znaczy „marco”?",
+  "options": [
+   "ramy",
+   "przesada",
+   "odporność",
+   "rozbieżność"
+  ],
+  "answer": 0,
+  "why": "„marco” to po polsku „ramy”."
+ },
+ {
+  "id": "es-c1-026",
+  "q": "Jak powiedzieć po hiszpańsku „zrezygnować”?",
+  "options": [
+   "dimitir",
+   "exageración",
+   "imponer",
+   "sostenible"
+  ],
+  "answer": 0,
+  "why": "„zrezygnować” to „dimitir”."
+ },
+ {
+  "id": "es-c1-027",
+  "q": "Co znaczy „frágil”?",
+  "options": [
+   "kruchy",
+   "nalegać",
+   "szkodliwy",
+   "wydajny"
+  ],
+  "answer": 0,
+  "why": "„frágil” to po polsku „kruchy”."
+ },
+ {
+  "id": "es-c1-028",
+  "q": "Jak powiedzieć po hiszpańsku „rozbieżność”?",
+  "options": [
+   "discrepancia",
+   "avance",
+   "resiliencia",
+   "justificar"
+  ],
+  "answer": 0,
+  "why": "„rozbieżność” to „discrepancia”."
+ },
+ {
+  "id": "es-c1-029",
+  "q": "Co znaczy „sacrificar”?",
+  "options": [
+   "poświęcić",
+   "odporność",
+   "wyolbrzymiać",
+   "powszechny"
+  ],
+  "answer": 0,
+  "why": "„sacrificar” to po polsku „poświęcić”."
+ },
+ {
+  "id": "es-c1-030",
+  "q": "Jak powiedzieć po hiszpańsku „wyolbrzymiać”?",
+  "options": [
+   "exagerar",
+   "rectificar",
+   "duda",
+   "negligencia"
+  ],
+  "answer": 0,
+  "why": "„wyolbrzymiać” to „exagerar”."
+ },
+ {
+  "id": "es-c1-031",
+  "q": "Co znaczy „superfluo”?",
+  "options": [
+   "zbędny",
+   "odporność",
+   "ujawnić",
+   "brać pod uwagę"
+  ],
+  "answer": 0,
+  "why": "„superfluo” to po polsku „zbędny”."
+ },
+ {
+  "id": "es-c1-032",
+  "q": "Jak powiedzieć po hiszpańsku „uzasadnić”?",
+  "options": [
+   "justificar",
+   "ambiguo",
+   "sostenible",
+   "refutar"
+  ],
+  "answer": 0,
+  "why": "„uzasadnić” to „justificar”."
+ },
+ {
+  "id": "es-c1-033",
+  "q": "Co znaczy „sostenible”?",
+  "options": [
+   "zrównoważony",
+   "domniemywać",
+   "ostrożny",
+   "wyolbrzymiać"
+  ],
+  "answer": 0,
+  "why": "„sostenible” to po polsku „zrównoważony”."
+ },
+ {
+  "id": "es-c1-034",
+  "q": "Jak powiedzieć po hiszpańsku „przesada”?",
+  "options": [
+   "exageración",
+   "prever",
+   "sopesar",
+   "negligencia"
+  ],
+  "answer": 0,
+  "why": "„przesada” to „exageración”."
+ },
+ {
+  "id": "es-c1-035",
+  "q": "Co znaczy „escasez”?",
+  "options": [
+   "niedobór",
+   "wytrwały",
+   "przeszkoda",
+   "bezinteresowny"
+  ],
+  "answer": 0,
+  "why": "„escasez” to po polsku „niedobór”."
+ },
+ {
+  "id": "es-c1-036",
+  "q": "Jak powiedzieć po hiszpańsku „utrudniać”?",
+  "options": [
+   "obstaculizar",
+   "avance",
+   "aliviar",
+   "reconciliar"
+  ],
+  "answer": 0,
+  "why": "„utrudniać” to „obstaculizar”."
+ },
+ {
+  "id": "es-c1-037",
+  "q": "Co znaczy „generalizado”?",
+  "options": [
+   "powszechny",
+   "mimo to",
+   "zaniedbanie",
+   "odporność"
+  ],
+  "answer": 0,
+  "why": "„generalizado” to po polsku „powszechny”."
+ },
+ {
+  "id": "es-c1-038",
+  "q": "Jak powiedzieć po hiszpańsku „korzystny”?",
+  "options": [
+   "beneficioso",
+   "sopesar",
+   "rectificar",
+   "tenaz"
+  ],
+  "answer": 0,
+  "why": "„korzystny” to „beneficioso”."
+ },
+ {
+  "id": "es-c1-039",
+  "q": "Co znaczy „prever”?",
+  "options": [
+   "przewidzieć",
+   "dokładny",
+   "powściągliwy",
+   "brać pod uwagę"
+  ],
+  "answer": 0,
+  "why": "„prever” to po polsku „przewidzieć”."
+ },
+ {
+  "id": "es-c1-040",
+  "q": "Jak powiedzieć po hiszpańsku „narzucić”?",
+  "options": [
+   "imponer",
+   "firme",
+   "justificar",
+   "generalizado"
+  ],
+  "answer": 0,
+  "why": "„narzucić” to „imponer”."
+ },
+ {
+  "id": "es-c1-041",
+  "q": "Co znaczy „superar”?",
+  "options": [
+   "przezwyciężyć",
+   "spostrzeżenie",
+   "przeszkoda",
+   "wdrożyć"
+  ],
+  "answer": 0,
+  "why": "„superar” to po polsku „przezwyciężyć”."
+ },
+ {
+  "id": "es-c1-042",
+  "q": "Jak powiedzieć po hiszpańsku „wywnioskować”?",
+  "options": [
+   "deducir",
+   "vacilar",
+   "superfluo",
+   "frágil"
+  ],
+  "answer": 0,
+  "why": "„wywnioskować” to „deducir”."
+ },
+ {
+  "id": "es-c1-043",
+  "q": "Co znaczy „reacio”?",
+  "options": [
+   "niechętny",
+   "bezprecedensowy",
+   "istotny",
+   "niedobór"
+  ],
+  "answer": 0,
+  "why": "„reacio” to po polsku „niechętny”."
+ },
+ {
+  "id": "es-c1-044",
+  "q": "Jak powiedzieć po hiszpańsku „zobowiązanie”?",
+  "options": [
+   "compromiso",
+   "marco",
+   "sacrificar",
+   "sopesar"
+  ],
+  "answer": 0,
+  "why": "„zobowiązanie” to „compromiso”."
+ },
+ {
+  "id": "es-c1-045",
+  "q": "Co znaczy „reconciliar”?",
+  "options": [
+   "pojednać",
+   "wytrwały",
+   "dociekliwy",
+   "wątpliwość"
+  ],
+  "answer": 0,
+  "why": "„reconciliar” to po polsku „pojednać”."
+ },
+ {
+  "id": "es-c1-046",
+  "q": "Jak powiedzieć po hiszpańsku „dwuznaczny”?",
+  "options": [
+   "equívoco",
+   "negligencia",
+   "convicción",
+   "aliviar"
+  ],
+  "answer": 0,
+  "why": "„dwuznaczny” to „equívoco”."
+ },
+ {
+  "id": "es-c1-047",
+  "q": "Co znaczy „relevante”?",
+  "options": [
+   "istotny",
+   "zrównoważony",
+   "wywnioskować",
+   "spostrzeżenie"
+  ],
+  "answer": 0,
+  "why": "„relevante” to po polsku „istotny”."
+ },
+ {
+  "id": "es-c1-048",
+  "q": "Jak powiedzieć po hiszpańsku „rozważać”?",
+  "options": [
+   "sopesar",
+   "aparente",
+   "exagerar",
+   "observación"
+  ],
+  "answer": 0,
+  "why": "„rozważać” to „sopesar”."
+ },
+ {
+  "id": "es-c1-049",
+  "q": "Co znaczy „vacilar”?",
+  "options": [
+   "wahać się",
+   "domniemywać",
+   "wyolbrzymiać",
+   "zbędny"
+  ],
+  "answer": 0,
+  "why": "„vacilar” to po polsku „wahać się”."
+ },
+ {
+  "id": "es-c1-050",
+  "q": "Jak powiedzieć po hiszpańsku „powściągliwy”?",
+  "options": [
+   "reservado",
+   "enfoque",
+   "minucioso",
+   "desinteresado"
+  ],
+  "answer": 0,
+  "why": "„powściągliwy” to „reservado”."
+ },
+ {
+  "id": "es-c1-051",
+  "q": "Co znaczy „rectificar”?",
+  "options": [
+   "sprostować",
+   "spójny",
+   "złagodzić",
+   "wywnioskować"
+  ],
+  "answer": 0,
+  "why": "„rectificar” to po polsku „sprostować”."
+ },
+ {
+  "id": "es-c1-052",
+  "q": "Jak powiedzieć po hiszpańsku „ograniczenie”?",
+  "options": [
+   "limitación",
+   "rectificar",
+   "revelar",
+   "justificar"
+  ],
+  "answer": 0,
+  "why": "„ograniczenie” to „limitación”."
+ },
+ {
+  "id": "es-c1-053",
+  "q": "Co znaczy „sesgo”?",
+  "options": [
+   "stronniczość",
+   "powściągliwy",
+   "przeoczyć",
+   "wytrwały"
+  ],
+  "answer": 0,
+  "why": "„sesgo” to po polsku „stronniczość”."
+ },
+ {
+  "id": "es-c1-054",
+  "q": "Jak powiedzieć po hiszpańsku „mimo to”?",
+  "options": [
+   "sin embargo",
+   "considerar",
+   "incentivo",
+   "coherente"
+  ],
+  "answer": 0,
+  "why": "„mimo to” to „sin embargo”."
+ },
+ {
+  "id": "es-c1-055",
+  "q": "Co znaczy „pasar por alto”?",
+  "options": [
+   "przeoczyć",
+   "ramy",
+   "zrezygnować",
+   "wywnioskować"
+  ],
+  "answer": 0,
+  "why": "„pasar por alto” to po polsku „przeoczyć”."
+ },
+ {
+  "id": "es-c1-056",
+  "q": "Jak powiedzieć po hiszpańsku „nadużycie”?",
+  "options": [
+   "abuso",
+   "minimizar",
+   "enfoque",
+   "relevante"
+  ],
+  "answer": 0,
+  "why": "„nadużycie” to „abuso”."
+ },
+ {
+  "id": "es-c1-057",
+  "q": "Co znaczy „obstáculo”?",
+  "options": [
+   "przeszkoda",
+   "zakres",
+   "zrezygnować",
+   "podważać"
+  ],
+  "answer": 0,
+  "why": "„obstáculo” to po polsku „przeszkoda”."
+ },
+ {
+  "id": "es-c1-058",
+  "q": "Jak powiedzieć po hiszpańsku „przekonanie”?",
+  "options": [
+   "convicción",
+   "imponer",
+   "vacilar",
+   "ineludible"
+  ],
+  "answer": 0,
+  "why": "„przekonanie” to „convicción”."
+ },
+ {
+  "id": "es-c1-059",
+  "q": "Co znaczy „minucioso”?",
+  "options": [
+   "dokładny",
+   "pojednać",
+   "dociekliwy",
+   "niedobór"
+  ],
+  "answer": 0,
+  "why": "„minucioso” to po polsku „dokładny”."
+ },
+ {
+  "id": "es-c1-060",
+  "q": "Jak powiedzieć po hiszpańsku „wytrwały”?",
+  "options": [
+   "tenaz",
+   "imprudente",
+   "ineludible",
+   "exagerar"
+  ],
+  "answer": 0,
+  "why": "„wytrwały” to „tenaz”."
+ },
+ {
+  "id": "es-c1-061",
+  "q": "Co znaczy „presumir”?",
+  "options": [
+   "domniemywać",
+   "nadużycie",
+   "złagodzić",
+   "wnikliwy"
+  ],
+  "answer": 0,
+  "why": "„presumir” to po polsku „domniemywać”."
+ },
+ {
+  "id": "es-c1-062",
+  "q": "Jak powiedzieć po hiszpańsku „dociekliwy”?",
+  "options": [
+   "inquisitivo",
+   "ámbito",
+   "firme",
+   "coherente"
+  ],
+  "answer": 0,
+  "why": "„dociekliwy” to „inquisitivo”."
+ },
+ {
+  "id": "es-c1-063",
+  "q": "Co znaczy „incentivo”?",
+  "options": [
+   "bodziec",
+   "niepewność",
+   "bagatelizować",
+   "odporność"
+  ],
+  "answer": 0,
+  "why": "„incentivo” to po polsku „bodziec”."
+ },
+ {
+  "id": "es-c1-064",
+  "q": "Jak powiedzieć po hiszpańsku „pozorny”?",
+  "options": [
+   "aparente",
+   "prever",
+   "insistir",
+   "sesgo"
+  ],
+  "answer": 0,
+  "why": "„pozorny” to „aparente”."
+ },
+ {
+  "id": "es-c1-065",
+  "q": "Co znaczy „insistir”?",
+  "options": [
+   "nalegać",
+   "podejście",
+   "stanowczy",
+   "spór"
+  ],
+  "answer": 0,
+  "why": "„insistir” to po polsku „nalegać”."
+ },
+ {
+  "id": "es-c1-066",
+  "q": "Jak powiedzieć po hiszpańsku „obalić”?",
+  "options": [
+   "refutar",
+   "vacilar",
+   "sin precedentes",
+   "aparente"
+  ],
+  "answer": 0,
+  "why": "„obalić” to „refutar”."
+ },
+ {
+  "id": "es-c1-067",
+  "q": "Co znaczy „exigir”?",
+  "options": [
+   "domagać się",
+   "nalegać",
+   "wdrożyć",
+   "nadużycie"
+  ],
+  "answer": 0,
+  "why": "„exigir” to po polsku „domagać się”."
+ },
+ {
+  "id": "es-c1-068",
+  "q": "Jak powiedzieć po hiszpańsku „sprzyjać”?",
+  "options": [
+   "fomentar",
+   "negligencia",
+   "ocultar",
+   "tenaz"
+  ],
+  "answer": 0,
+  "why": "„sprzyjać” to „fomentar”."
+ },
+ {
+  "id": "es-c1-069",
+  "q": "Co znaczy „minimizar”?",
+  "options": [
+   "bagatelizować",
+   "narzucić",
+   "założenie",
+   "niedobór"
+  ],
+  "answer": 0,
+  "why": "„minimizar” to po polsku „bagatelizować”."
+ },
+ {
+  "id": "es-c1-070",
+  "q": "Jak powiedzieć po hiszpańsku „podejście”?",
+  "options": [
+   "enfoque",
+   "sin embargo",
+   "insistir",
+   "beneficioso"
+  ],
+  "answer": 0,
+  "why": "„podejście” to „enfoque”."
+ },
+ {
+  "id": "es-c1-071",
+  "q": "Co znaczy „supuesto”?",
+  "options": [
+   "założenie",
+   "poświęcić",
+   "dokładny",
+   "rzetelny"
+  ],
+  "answer": 0,
+  "why": "„supuesto” to po polsku „założenie”."
+ },
+ {
+  "id": "es-c1-072",
+  "q": "Jak powiedzieć po hiszpańsku „wydajny”?",
+  "options": [
+   "eficiente",
+   "reconciliar",
+   "ineludible",
+   "fomentar"
+  ],
+  "answer": 0,
+  "why": "„wydajny” to „eficiente”."
+ },
+ {
+  "id": "es-c1-073",
+  "q": "Co znaczy „sin precedentes”?",
+  "options": [
+   "bezprecedensowy",
+   "przewidzieć",
+   "szkodliwy",
+   "ograniczenie"
+  ],
+  "answer": 0,
+  "why": "„sin precedentes” to po polsku „bezprecedensowy”."
+ },
+ {
+  "id": "es-c1-074",
+  "q": "Jak powiedzieć po hiszpańsku „podważać”?",
+  "options": [
+   "socavar",
+   "prever",
+   "agilizar",
+   "coherente"
+  ],
+  "answer": 0,
+  "why": "„podważać” to „socavar”."
+ },
+ {
+  "id": "es-c1-075",
+  "q": "Co znaczy „implementar”?",
+  "options": [
+   "wdrożyć",
+   "bezinteresowny",
+   "zobowiązanie",
+   "domagać się"
+  ],
+  "answer": 0,
+  "why": "„implementar” to po polsku „wdrożyć”."
+ },
+ {
+  "id": "es-c1-076",
+  "q": "Jak powiedzieć po hiszpańsku „złagodzić”?",
+  "options": [
+   "aliviar",
+   "sesgo",
+   "justificar",
+   "refutar"
+  ],
+  "answer": 0,
+  "why": "„złagodzić” to „aliviar”."
+ }
+]

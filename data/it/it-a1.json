@@ -1,0 +1,914 @@
+[
+ {
+  "id": "it-a1-001",
+  "q": "Io ___ italiano.",
+  "options": [
+   "parlo",
+   "parli",
+   "parla",
+   "parlano"
+  ],
+  "answer": 0,
+  "why": "Dla „io” końcówka -o."
+ },
+ {
+  "id": "it-a1-002",
+  "q": "Tu ___ a Roma?",
+  "options": [
+   "abiti",
+   "abito",
+   "abita",
+   "abitate"
+  ],
+  "answer": 0,
+  "why": "Dla „tu” końcówka -i."
+ },
+ {
+  "id": "it-a1-003",
+  "q": "Lei ___ una studentessa.",
+  "options": [
+   "è",
+   "sono",
+   "sei",
+   "siamo"
+  ],
+  "answer": 0,
+  "why": "„Essere”, 3. osoba: „è”."
+ },
+ {
+  "id": "it-a1-004",
+  "q": "Noi ___ fame.",
+  "options": [
+   "abbiamo",
+   "siamo",
+   "hanno",
+   "avete"
+  ],
+  "answer": 0,
+  "why": "O głodzie mówimy „avere fame”."
+ },
+ {
+  "id": "it-a1-005",
+  "q": "___ libro è nuovo.",
+  "options": [
+   "Il",
+   "Lo",
+   "La",
+   "Gli"
+  ],
+  "answer": 0,
+  "why": "Rodzaj męski przed spółgłoską: „il”."
+ },
+ {
+  "id": "it-a1-006",
+  "q": "___ zaino è pesante.",
+  "options": [
+   "Lo",
+   "Il",
+   "La",
+   "Le"
+  ],
+  "answer": 0,
+  "why": "Przed „z” stoi „lo”."
+ },
+ {
+  "id": "it-a1-007",
+  "q": "Le ___ sono rosse.",
+  "options": [
+   "rose",
+   "rosa",
+   "rosi",
+   "roso"
+  ],
+  "answer": 0,
+  "why": "Rodzaj żeński, liczba mnoga: -e."
+ },
+ {
+  "id": "it-a1-008",
+  "q": "Come ti ___?",
+  "options": [
+   "chiami",
+   "chiamo",
+   "chiama",
+   "chiamate"
+  ],
+  "answer": 0,
+  "why": "„Come ti chiami?” to „Jak masz na imię?”."
+ },
+ {
+  "id": "it-a1-009",
+  "q": "Quanti anni ___?",
+  "options": [
+   "hai",
+   "sei",
+   "è",
+   "stai"
+  ],
+  "answer": 0,
+  "why": "Wiek wyrażamy przez „avere”."
+ },
+ {
+  "id": "it-a1-010",
+  "q": "Vado ___ Italia.",
+  "options": [
+   "in",
+   "a",
+   "da",
+   "su"
+  ],
+  "answer": 0,
+  "why": "Przed nazwą kraju: „in”."
+ },
+ {
+  "id": "it-a1-011",
+  "q": "Che cosa significa “grazie”?",
+  "options": [
+   "dziękuję",
+   "proszę",
+   "przepraszam",
+   "cześć"
+  ],
+  "answer": 0,
+  "why": "„Grazie” to dziękuję."
+ },
+ {
+  "id": "it-a1-012",
+  "q": "Che cosa significa “mela”?",
+  "options": [
+   "jabłko",
+   "miód",
+   "gruszka",
+   "mleko"
+  ],
+  "answer": 0,
+  "why": "„Mela” to jabłko."
+ },
+ {
+  "id": "it-a1-013",
+  "q": "Loro ___ al cinema.",
+  "options": [
+   "vanno",
+   "va",
+   "andiamo",
+   "vado"
+  ],
+  "answer": 0,
+  "why": "„Andare”, „loro”: „vanno”."
+ },
+ {
+  "id": "it-a1-014",
+  "q": "Voi ___ pronti?",
+  "options": [
+   "siete",
+   "sono",
+   "sei",
+   "siamo"
+  ],
+  "answer": 0,
+  "why": "Dla „voi”: „siete”."
+ },
+ {
+  "id": "it-a1-015",
+  "q": "Io ___ colazione alle otto.",
+  "options": [
+   "faccio",
+   "fai",
+   "fa",
+   "fanno"
+  ],
+  "answer": 0,
+  "why": "„Fare colazione” to jeść śniadanie."
+ },
+ {
+  "id": "it-a1-016",
+  "q": "Il contrario di “caldo” è ___.",
+  "options": [
+   "freddo",
+   "alto",
+   "nuovo",
+   "lungo"
+  ],
+  "answer": 0,
+  "why": "„Freddo” to zimny."
+ },
+ {
+  "id": "it-a1-017",
+  "q": "Noi ___ amici.",
+  "options": [
+   "siamo",
+   "siete",
+   "sono",
+   "sei"
+  ],
+  "answer": 0,
+  "why": "Forma czasownika „essere” zależy od osoby."
+ },
+ {
+  "id": "it-a1-018",
+  "q": "Io ___ uno studente.",
+  "options": [
+   "sono",
+   "sei",
+   "è",
+   "siamo"
+  ],
+  "answer": 0,
+  "why": "Forma czasownika „essere” zależy od osoby."
+ },
+ {
+  "id": "it-a1-019",
+  "q": "Tu ___ molto gentile.",
+  "options": [
+   "sei",
+   "sono",
+   "è",
+   "siete"
+  ],
+  "answer": 0,
+  "why": "Forma czasownika „essere” zależy od osoby."
+ },
+ {
+  "id": "it-a1-020",
+  "q": "Loro ___ a casa.",
+  "options": [
+   "sono",
+   "siamo",
+   "siete",
+   "è"
+  ],
+  "answer": 0,
+  "why": "Forma czasownika „essere” zależy od osoby."
+ },
+ {
+  "id": "it-a1-021",
+  "q": "Io ___ un cane.",
+  "options": [
+   "ho",
+   "hai",
+   "ha",
+   "hanno"
+  ],
+  "answer": 0,
+  "why": "„Avere” odmienia się nieregularnie."
+ },
+ {
+  "id": "it-a1-022",
+  "q": "Tu ___ una sorella?",
+  "options": [
+   "hai",
+   "ho",
+   "ha",
+   "avete"
+  ],
+  "answer": 0,
+  "why": "„Avere” odmienia się nieregularnie."
+ },
+ {
+  "id": "it-a1-023",
+  "q": "Noi ___ sete.",
+  "options": [
+   "abbiamo",
+   "avete",
+   "hanno",
+   "siamo"
+  ],
+  "answer": 0,
+  "why": "„Avere” odmienia się nieregularnie."
+ },
+ {
+  "id": "it-a1-024",
+  "q": "Loro ___ due figli.",
+  "options": [
+   "hanno",
+   "ha",
+   "abbiamo",
+   "avete"
+  ],
+  "answer": 0,
+  "why": "„Avere” odmienia się nieregularnie."
+ },
+ {
+  "id": "it-a1-025",
+  "q": "Lui ___ in banca.",
+  "options": [
+   "lavora",
+   "lavoro",
+   "lavori",
+   "lavorano"
+  ],
+  "answer": 0,
+  "why": "Końcówka czasownika zależy od osoby."
+ },
+ {
+  "id": "it-a1-026",
+  "q": "Noi ___ la pizza.",
+  "options": [
+   "mangiamo",
+   "mangiate",
+   "mangiano",
+   "mangio"
+  ],
+  "answer": 0,
+  "why": "Końcówka czasownika zależy od osoby."
+ },
+ {
+  "id": "it-a1-027",
+  "q": "Voi ___ a Milano?",
+  "options": [
+   "abitate",
+   "abitiamo",
+   "abitano",
+   "abiti"
+  ],
+  "answer": 0,
+  "why": "Końcówka czasownika zależy od osoby."
+ },
+ {
+  "id": "it-a1-028",
+  "q": "Io ___ un libro.",
+  "options": [
+   "leggo",
+   "leggi",
+   "legge",
+   "leggono"
+  ],
+  "answer": 0,
+  "why": "Końcówka czasownika zależy od osoby."
+ },
+ {
+  "id": "it-a1-029",
+  "q": "I bambini ___ nel parco.",
+  "options": [
+   "giocano",
+   "gioca",
+   "giochiamo",
+   "giocate"
+  ],
+  "answer": 0,
+  "why": "Końcówka czasownika zależy od osoby."
+ },
+ {
+  "id": "it-a1-030",
+  "q": "___ casa è grande.",
+  "options": [
+   "La",
+   "Il",
+   "Lo",
+   "I"
+  ],
+  "answer": 0,
+  "why": "Rodzajnik zależy od rodzaju i liczby."
+ },
+ {
+  "id": "it-a1-031",
+  "q": "___ cane è piccolo.",
+  "options": [
+   "Il",
+   "La",
+   "Le",
+   "Gli"
+  ],
+  "answer": 0,
+  "why": "Rodzajnik zależy od rodzaju i liczby."
+ },
+ {
+  "id": "it-a1-032",
+  "q": "___ studenti sono qui.",
+  "options": [
+   "Gli",
+   "I",
+   "Le",
+   "Lo"
+  ],
+  "answer": 0,
+  "why": "Rodzajnik zależy od rodzaju i liczby."
+ },
+ {
+  "id": "it-a1-033",
+  "q": "___ ragazze cantano.",
+  "options": [
+   "Le",
+   "La",
+   "Gli",
+   "I"
+  ],
+  "answer": 0,
+  "why": "Rodzajnik zależy od rodzaju i liczby."
+ },
+ {
+  "id": "it-a1-034",
+  "q": "Ho ___ amica a Roma.",
+  "options": [
+   "un’",
+   "un",
+   "uno",
+   "una"
+  ],
+  "answer": 0,
+  "why": "Rodzajnik zależy od rodzaju i liczby."
+ },
+ {
+  "id": "it-a1-035",
+  "q": "La macchina è ___.",
+  "options": [
+   "rossa",
+   "rosso",
+   "rossi",
+   "rosse"
+  ],
+  "answer": 0,
+  "why": "Przymiotnik zgadza się z rzeczownikiem."
+ },
+ {
+  "id": "it-a1-036",
+  "q": "I libri sono ___.",
+  "options": [
+   "nuovi",
+   "nuovo",
+   "nuova",
+   "nuove"
+  ],
+  "answer": 0,
+  "why": "Przymiotnik zgadza się z rzeczownikiem."
+ },
+ {
+  "id": "it-a1-037",
+  "q": "Le strade sono ___.",
+  "options": [
+   "strette",
+   "stretto",
+   "stretta",
+   "stretti"
+  ],
+  "answer": 0,
+  "why": "Przymiotnik zgadza się z rzeczownikiem."
+ },
+ {
+  "id": "it-a1-038",
+  "q": "Abito ___ Roma.",
+  "options": [
+   "a",
+   "in",
+   "da",
+   "su"
+  ],
+  "answer": 0,
+  "why": "Przyimek opisuje czas lub miejsce."
+ },
+ {
+  "id": "it-a1-039",
+  "q": "La penna è ___ tavolo.",
+  "options": [
+   "sul",
+   "a",
+   "da",
+   "di"
+  ],
+  "answer": 0,
+  "why": "Przyimek opisuje czas lub miejsce."
+ },
+ {
+  "id": "it-a1-040",
+  "q": "Ci vediamo ___ sette.",
+  "options": [
+   "alle",
+   "in",
+   "nel",
+   "sulle"
+  ],
+  "answer": 0,
+  "why": "Przyimek opisuje czas lub miejsce."
+ },
+ {
+  "id": "it-a1-041",
+  "q": "Co znaczy „tavolo”?",
+  "options": [
+   "stół",
+   "kawa",
+   "babcia",
+   "zielony"
+  ],
+  "answer": 0,
+  "why": "„tavolo” to po polsku „stół”."
+ },
+ {
+  "id": "it-a1-042",
+  "q": "Co znaczy „bambino”?",
+  "options": [
+   "dziecko",
+   "rower",
+   "dom",
+   "zielony"
+  ],
+  "answer": 0,
+  "why": "„bambino” to po polsku „dziecko”."
+ },
+ {
+  "id": "it-a1-043",
+  "q": "Co znaczy „sale”?",
+  "options": [
+   "sól",
+   "kawa",
+   "krzesło",
+   "noc"
+  ],
+  "answer": 0,
+  "why": "„sale” to po polsku „sól”."
+ },
+ {
+  "id": "it-a1-044",
+  "q": "Co znaczy „rosso”?",
+  "options": [
+   "czerwony",
+   "głowa",
+   "dziecko",
+   "zielony"
+  ],
+  "answer": 0,
+  "why": "„rosso” to po polsku „czerwony”."
+ },
+ {
+  "id": "it-a1-045",
+  "q": "Co znaczy „cucina”?",
+  "options": [
+   "kuchnia",
+   "siostra",
+   "koszula",
+   "ryż"
+  ],
+  "answer": 0,
+  "why": "„cucina” to po polsku „kuchnia”."
+ },
+ {
+  "id": "it-a1-046",
+  "q": "Co znaczy „caffè”?",
+  "options": [
+   "kawa",
+   "jabłko",
+   "oko",
+   "biały"
+  ],
+  "answer": 0,
+  "why": "„caffè” to po polsku „kawa”."
+ },
+ {
+  "id": "it-a1-047",
+  "q": "Co znaczy „succo”?",
+  "options": [
+   "sok",
+   "ucho",
+   "krzesło",
+   "matka"
+  ],
+  "answer": 0,
+  "why": "„succo” to po polsku „sok”."
+ },
+ {
+  "id": "it-a1-048",
+  "q": "Co znaczy „bianco”?",
+  "options": [
+   "biały",
+   "ojciec",
+   "słońce",
+   "książka"
+  ],
+  "answer": 0,
+  "why": "„bianco” to po polsku „biały”."
+ },
+ {
+  "id": "it-a1-049",
+  "q": "Co znaczy „notte”?",
+  "options": [
+   "noc",
+   "matka",
+   "pieniądze",
+   "biały"
+  ],
+  "answer": 0,
+  "why": "„notte” to po polsku „noc”."
+ },
+ {
+  "id": "it-a1-050",
+  "q": "Co znaczy „macchina”?",
+  "options": [
+   "samochód",
+   "czerwony",
+   "rower",
+   "telefon"
+  ],
+  "answer": 0,
+  "why": "„macchina” to po polsku „samochód”."
+ },
+ {
+  "id": "it-a1-051",
+  "q": "Co znaczy „verde”?",
+  "options": [
+   "zielony",
+   "biały",
+   "kawa",
+   "czerwony"
+  ],
+  "answer": 0,
+  "why": "„verde” to po polsku „zielony”."
+ },
+ {
+  "id": "it-a1-052",
+  "q": "Co znaczy „pantaloni”?",
+  "options": [
+   "spodnie",
+   "dwa",
+   "słońce",
+   "pies"
+  ],
+  "answer": 0,
+  "why": "„pantaloni” to po polsku „spodnie”."
+ },
+ {
+  "id": "it-a1-053",
+  "q": "Co znaczy „nero”?",
+  "options": [
+   "czarny",
+   "woda",
+   "miasto",
+   "stary"
+  ],
+  "answer": 0,
+  "why": "„nero” to po polsku „czarny”."
+ },
+ {
+  "id": "it-a1-054",
+  "q": "Co znaczy „nuovo”?",
+  "options": [
+   "nowy",
+   "ryba",
+   "noga",
+   "córka"
+  ],
+  "answer": 0,
+  "why": "„nuovo” to po polsku „nowy”."
+ },
+ {
+  "id": "it-a1-055",
+  "q": "Co znaczy „mucca”?",
+  "options": [
+   "krowa",
+   "babcia",
+   "książka",
+   "kuchnia"
+  ],
+  "answer": 0,
+  "why": "„mucca” to po polsku „krowa”."
+ },
+ {
+  "id": "it-a1-056",
+  "q": "Co znaczy „sedia”?",
+  "options": [
+   "krzesło",
+   "dziadek",
+   "koń",
+   "duży"
+  ],
+  "answer": 0,
+  "why": "„sedia” to po polsku „krzesło”."
+ },
+ {
+  "id": "it-a1-057",
+  "q": "Co znaczy „mano”?",
+  "options": [
+   "ręka",
+   "szafa",
+   "pieniądze",
+   "mięso"
+  ],
+  "answer": 0,
+  "why": "„mano” to po polsku „ręka”."
+ },
+ {
+  "id": "it-a1-058",
+  "q": "Co znaczy „scuola”?",
+  "options": [
+   "szkoła",
+   "ulica",
+   "jeden",
+   "usta"
+  ],
+  "answer": 0,
+  "why": "„scuola” to po polsku „szkoła”."
+ },
+ {
+  "id": "it-a1-059",
+  "q": "Co znaczy „zucchero”?",
+  "options": [
+   "cukier",
+   "słońce",
+   "kot",
+   "herbata"
+  ],
+  "answer": 0,
+  "why": "„zucchero” to po polsku „cukier”."
+ },
+ {
+  "id": "it-a1-060",
+  "q": "Co znaczy „padre”?",
+  "options": [
+   "ojciec",
+   "spodnie",
+   "rok",
+   "nowy"
+  ],
+  "answer": 0,
+  "why": "„padre” to po polsku „ojciec”."
+ },
+ {
+  "id": "it-a1-061",
+  "q": "Co znaczy „piccolo”?",
+  "options": [
+   "mały",
+   "nos",
+   "żółty",
+   "słońce"
+  ],
+  "answer": 0,
+  "why": "„piccolo” to po polsku „mały”."
+ },
+ {
+  "id": "it-a1-062",
+  "q": "Co znaczy „sole”?",
+  "options": [
+   "słońce",
+   "dobry",
+   "matka",
+   "stary"
+  ],
+  "answer": 0,
+  "why": "„sole” to po polsku „słońce”."
+ },
+ {
+  "id": "it-a1-063",
+  "q": "Co znaczy „letto”?",
+  "options": [
+   "łóżko",
+   "mały",
+   "pies",
+   "buty"
+  ],
+  "answer": 0,
+  "why": "„letto” to po polsku „łóżko”."
+ },
+ {
+  "id": "it-a1-064",
+  "q": "Co znaczy „naso”?",
+  "options": [
+   "nos",
+   "brat",
+   "pociąg",
+   "dom"
+  ],
+  "answer": 0,
+  "why": "„naso” to po polsku „nos”."
+ },
+ {
+  "id": "it-a1-065",
+  "q": "Co znaczy „settimana”?",
+  "options": [
+   "tydzień",
+   "czerwony",
+   "siostra",
+   "ręka"
+  ],
+  "answer": 0,
+  "why": "„settimana” to po polsku „tydzień”."
+ },
+ {
+  "id": "it-a1-066",
+  "q": "Co znaczy „giallo”?",
+  "options": [
+   "żółty",
+   "biały",
+   "noc",
+   "trzy"
+  ],
+  "answer": 0,
+  "why": "„giallo” to po polsku „żółty”."
+ },
+ {
+  "id": "it-a1-067",
+  "q": "Co znaczy „giardino”?",
+  "options": [
+   "ogród",
+   "kot",
+   "mięso",
+   "nowy"
+  ],
+  "answer": 0,
+  "why": "„giardino” to po polsku „ogród”."
+ },
+ {
+  "id": "it-a1-068",
+  "q": "Co znaczy „acqua”?",
+  "options": [
+   "woda",
+   "stary",
+   "trzy",
+   "zielony"
+  ],
+  "answer": 0,
+  "why": "„acqua” to po polsku „woda”."
+ },
+ {
+  "id": "it-a1-069",
+  "q": "Co znaczy „città”?",
+  "options": [
+   "miasto",
+   "samochód",
+   "trzy",
+   "kot"
+  ],
+  "answer": 0,
+  "why": "„città” to po polsku „miasto”."
+ },
+ {
+  "id": "it-a1-070",
+  "q": "Co znaczy „camicia”?",
+  "options": [
+   "koszula",
+   "szafa",
+   "córka",
+   "drzewo"
+  ],
+  "answer": 0,
+  "why": "„camicia” to po polsku „koszula”."
+ },
+ {
+  "id": "it-a1-071",
+  "q": "Co znaczy „fratello”?",
+  "options": [
+   "brat",
+   "chleb",
+   "przyjaciel",
+   "duży"
+  ],
+  "answer": 0,
+  "why": "„fratello” to po polsku „brat”."
+ },
+ {
+  "id": "it-a1-072",
+  "q": "Co znaczy „bicicletta”?",
+  "options": [
+   "rower",
+   "buty",
+   "dwa",
+   "książka"
+  ],
+  "answer": 0,
+  "why": "„bicicletta” to po polsku „rower”."
+ },
+ {
+  "id": "it-a1-073",
+  "q": "Co znaczy „gamba”?",
+  "options": [
+   "noga",
+   "okno",
+   "buty",
+   "ser"
+  ],
+  "answer": 0,
+  "why": "„gamba” to po polsku „noga”."
+ },
+ {
+  "id": "it-a1-074",
+  "q": "Co znaczy „strada”?",
+  "options": [
+   "ulica",
+   "rower",
+   "duży",
+   "pociąg"
+  ],
+  "answer": 0,
+  "why": "„strada” to po polsku „ulica”."
+ },
+ {
+  "id": "it-a1-075",
+  "q": "Co znaczy „orecchio”?",
+  "options": [
+   "ucho",
+   "mały",
+   "syn",
+   "drzewo"
+  ],
+  "answer": 0,
+  "why": "„orecchio” to po polsku „ucho”."
+ },
+ {
+  "id": "it-a1-076",
+  "q": "Co znaczy „testa”?",
+  "options": [
+   "głowa",
+   "kapelusz",
+   "mały",
+   "dobry"
+  ],
+  "answer": 0,
+  "why": "„testa” to po polsku „głowa”."
+ }
+]

@@ -1,0 +1,914 @@
+[
+ {
+  "id": "en-b1-001",
+  "q": "I have lived here ___ 2020.",
+  "options": [
+   "since",
+   "for",
+   "from",
+   "during"
+  ],
+  "answer": 0,
+  "why": "„Since” z punktem w czasie."
+ },
+ {
+  "id": "en-b1-002",
+  "q": "If it rains, we ___ at home.",
+  "options": [
+   "will stay",
+   "stayed",
+   "would stay",
+   "staying"
+  ],
+  "answer": 0,
+  "why": "Pierwszy tryb warunkowy."
+ },
+ {
+  "id": "en-b1-003",
+  "q": "The bridge ___ in 1890.",
+  "options": [
+   "was built",
+   "built",
+   "has build",
+   "was building"
+  ],
+  "answer": 0,
+  "why": "Strona bierna w przeszłości."
+ },
+ {
+  "id": "en-b1-004",
+  "q": "She enjoys ___ novels.",
+  "options": [
+   "reading",
+   "to read",
+   "read",
+   "reads"
+  ],
+  "answer": 0,
+  "why": "Po „enjoy” forma -ing."
+ },
+ {
+  "id": "en-b1-005",
+  "q": "I ___ here since Monday.",
+  "options": [
+   "have been",
+   "am",
+   "was being",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Od przeszłości do teraz."
+ },
+ {
+  "id": "en-b1-006",
+  "q": "When I arrived, the train ___.",
+  "options": [
+   "had left",
+   "has left",
+   "leaves",
+   "was leave"
+  ],
+  "answer": 0,
+  "why": "Wcześniej niż inna przeszłość."
+ },
+ {
+  "id": "en-b1-007",
+  "q": "If I ___ rich, I would travel.",
+  "options": [
+   "were",
+   "am",
+   "will be",
+   "would be"
+  ],
+  "answer": 0,
+  "why": "Drugi tryb warunkowy."
+ },
+ {
+  "id": "en-b1-008",
+  "q": "You don’t have to pay. It’s ___.",
+  "options": [
+   "free",
+   "freely",
+   "empty",
+   "cheap price"
+  ],
+  "answer": 0,
+  "why": "„Free”: za darmo."
+ },
+ {
+  "id": "en-b1-009",
+  "q": "He gave up ___.",
+  "options": [
+   "smoking",
+   "to smoke",
+   "smoke",
+   "smoked"
+  ],
+  "answer": 0,
+  "why": "Po „give up” forma -ing."
+ },
+ {
+  "id": "en-b1-010",
+  "q": "The man ___ car was stolen is here.",
+  "options": [
+   "whose",
+   "who",
+   "which",
+   "whom"
+  ],
+  "answer": 0,
+  "why": "„Whose”: którego."
+ },
+ {
+  "id": "en-b1-011",
+  "q": "I’m not used to ___ so early.",
+  "options": [
+   "getting up",
+   "get up",
+   "got up",
+   "gets up"
+  ],
+  "answer": 0,
+  "why": "„Be used to” + -ing."
+ },
+ {
+  "id": "en-b1-012",
+  "q": "She told me ___ late.",
+  "options": [
+   "not to be",
+   "to not been",
+   "don’t be",
+   "not be"
+  ],
+  "answer": 0,
+  "why": "Polecenie w mowie zależnej."
+ },
+ {
+  "id": "en-b1-013",
+  "q": "We haven’t got ___ time.",
+  "options": [
+   "much",
+   "many",
+   "a few",
+   "several"
+  ],
+  "answer": 0,
+  "why": "Niepoliczalne w przeczeniu."
+ },
+ {
+  "id": "en-b1-014",
+  "q": "The news ___ very good today.",
+  "options": [
+   "is",
+   "are",
+   "have been",
+   "were"
+  ],
+  "answer": 0,
+  "why": "„News” jest niepoliczalne."
+ },
+ {
+  "id": "en-b1-015",
+  "q": "I look forward to ___ you.",
+  "options": [
+   "seeing",
+   "see",
+   "saw",
+   "have seen"
+  ],
+  "answer": 0,
+  "why": "„Look forward to” + -ing."
+ },
+ {
+  "id": "en-b1-016",
+  "q": "You’d better ___ now.",
+  "options": [
+   "leave",
+   "to leave",
+   "leaving",
+   "left"
+  ],
+  "answer": 0,
+  "why": "„Had better” + czasownik."
+ },
+ {
+  "id": "en-b1-017",
+  "q": "She is ___ of spiders.",
+  "options": [
+   "afraid",
+   "scary",
+   "fearing",
+   "frightening"
+  ],
+  "answer": 0,
+  "why": "„Afraid of”: bać się."
+ },
+ {
+  "id": "en-b1-018",
+  "q": "Can you ___ after my dog?",
+  "options": [
+   "look",
+   "see",
+   "watch out",
+   "take"
+  ],
+  "answer": 0,
+  "why": "„Look after”: opiekować się."
+ },
+ {
+  "id": "en-b1-019",
+  "q": "He works as hard ___ his father.",
+  "options": [
+   "as",
+   "than",
+   "like as",
+   "that"
+  ],
+  "answer": 0,
+  "why": "„As … as”."
+ },
+ {
+  "id": "en-b1-020",
+  "q": "I wish I ___ more time.",
+  "options": [
+   "had",
+   "have",
+   "will have",
+   "having"
+  ],
+  "answer": 0,
+  "why": "Życzenie o teraźniejszości."
+ },
+ {
+  "id": "en-b1-021",
+  "q": "The meeting was ___ off.",
+  "options": [
+   "put",
+   "taken up",
+   "made",
+   "done"
+  ],
+  "answer": 0,
+  "why": "„Put off”: przełożyć."
+ },
+ {
+  "id": "en-b1-022",
+  "q": "This time tomorrow I ___ to Rome.",
+  "options": [
+   "will be flying",
+   "fly",
+   "am flew",
+   "will flown"
+  ],
+  "answer": 0,
+  "why": "Future Continuous."
+ },
+ {
+  "id": "en-b1-023",
+  "q": "___ it was cold, we went out.",
+  "options": [
+   "Although",
+   "Despite",
+   "Because of",
+   "However"
+  ],
+  "answer": 0,
+  "why": "„Although” + zdanie."
+ },
+ {
+  "id": "en-b1-024",
+  "q": "I need to have my car ___.",
+  "options": [
+   "repaired",
+   "repair",
+   "to repair",
+   "repairing"
+  ],
+  "answer": 0,
+  "why": "„Have something done”."
+ },
+ {
+  "id": "en-b1-025",
+  "q": "Co znaczy „skill”?",
+  "options": [
+   "umiejętność",
+   "badanie",
+   "młodość",
+   "wiedza"
+  ],
+  "answer": 0,
+  "why": "„skill” to po polsku „umiejętność”."
+ },
+ {
+  "id": "en-b1-026",
+  "q": "Jak powiedzieć po angielsku „skutek”?",
+  "options": [
+   "effect",
+   "dream",
+   "experience",
+   "boss"
+  ],
+  "answer": 0,
+  "why": "„skutek” to „effect”."
+ },
+ {
+  "id": "en-b1-027",
+  "q": "Co znaczy „rent”?",
+  "options": [
+   "wynająć",
+   "zdrowie",
+   "pracownik",
+   "hasło"
+  ],
+  "answer": 0,
+  "why": "„rent” to po polsku „wynająć”."
+ },
+ {
+  "id": "en-b1-028",
+  "q": "Jak powiedzieć po angielsku „hasło”?",
+  "options": [
+   "password",
+   "decision",
+   "exam",
+   "device"
+  ],
+  "answer": 0,
+  "why": "„hasło” to „password”."
+ },
+ {
+  "id": "en-b1-029",
+  "q": "Co znaczy „worry”?",
+  "options": [
+   "martwić się",
+   "porada",
+   "obiecać",
+   "strach"
+  ],
+  "answer": 0,
+  "why": "„worry” to po polsku „martwić się”."
+ },
+ {
+  "id": "en-b1-030",
+  "q": "Jak powiedzieć po angielsku „marzenie”?",
+  "options": [
+   "dream",
+   "illness",
+   "guide",
+   "success"
+  ],
+  "answer": 0,
+  "why": "„marzenie” to „dream”."
+ },
+ {
+  "id": "en-b1-031",
+  "q": "Co znaczy „distance”?",
+  "options": [
+   "odległość",
+   "szef",
+   "święto",
+   "podróżnik"
+  ],
+  "answer": 0,
+  "why": "„distance” to po polsku „odległość”."
+ },
+ {
+  "id": "en-b1-032",
+  "q": "Jak powiedzieć po angielsku „sklep”?",
+  "options": [
+   "shop",
+   "meeting",
+   "comfortable",
+   "youth"
+  ],
+  "answer": 0,
+  "why": "„sklep” to „shop”."
+ },
+ {
+  "id": "en-b1-033",
+  "q": "Co znaczy „dangerous”?",
+  "options": [
+   "niebezpieczny",
+   "rozwiązanie",
+   "pokój na świecie",
+   "skutek"
+  ],
+  "answer": 0,
+  "why": "„dangerous” to po polsku „niebezpieczny”."
+ },
+ {
+  "id": "en-b1-034",
+  "q": "Jak powiedzieć po angielsku „sąsiedztwo”?",
+  "options": [
+   "neighbourhood",
+   "dream",
+   "guide",
+   "fever"
+  ],
+  "answer": 0,
+  "why": "„sąsiedztwo” to „neighbourhood”."
+ },
+ {
+  "id": "en-b1-035",
+  "q": "Co znaczy „sadness”?",
+  "options": [
+   "smutek",
+   "sąsiedztwo",
+   "przesiadka",
+   "umiejętność"
+  ],
+  "answer": 0,
+  "why": "„sadness” to po polsku „smutek”."
+ },
+ {
+  "id": "en-b1-036",
+  "q": "Jak powiedzieć po angielsku „wiedza”?",
+  "options": [
+   "knowledge",
+   "fever",
+   "peace",
+   "experience"
+  ],
+  "answer": 0,
+  "why": "„wiedza” to „knowledge”."
+ },
+ {
+  "id": "en-b1-037",
+  "q": "Co znaczy „feeling”?",
+  "options": [
+   "uczucie",
+   "przesiadka",
+   "przygoda",
+   "pensja"
+  ],
+  "answer": 0,
+  "why": "„feeling” to po polsku „uczucie”."
+ },
+ {
+  "id": "en-b1-038",
+  "q": "Jak powiedzieć po angielsku „młodość”?",
+  "options": [
+   "youth",
+   "opinion",
+   "energy",
+   "election"
+  ],
+  "answer": 0,
+  "why": "„młodość” to „youth”."
+ },
+ {
+  "id": "en-b1-039",
+  "q": "Co znaczy „marriage”?",
+  "options": [
+   "małżeństwo",
+   "prawo",
+   "rezerwacja",
+   "złość"
+  ],
+  "answer": 0,
+  "why": "„marriage” to po polsku „małżeństwo”."
+ },
+ {
+  "id": "en-b1-040",
+  "q": "Jak powiedzieć po angielsku „choroba”?",
+  "options": [
+   "illness",
+   "adventure",
+   "shop",
+   "joy"
+  ],
+  "answer": 0,
+  "why": "„choroba” to „illness”."
+ },
+ {
+  "id": "en-b1-041",
+  "q": "Co znaczy „war”?",
+  "options": [
+   "wojna",
+   "uczucie",
+   "pożyczać od kogoś",
+   "dzieciństwo"
+  ],
+  "answer": 0,
+  "why": "„war” to po polsku „wojna”."
+ },
+ {
+  "id": "en-b1-042",
+  "q": "Jak powiedzieć po angielsku „pensja”?",
+  "options": [
+   "salary",
+   "illness",
+   "guide",
+   "environment"
+  ],
+  "answer": 0,
+  "why": "„pensja” to „salary”."
+ },
+ {
+  "id": "en-b1-043",
+  "q": "Co znaczy „health”?",
+  "options": [
+   "zdrowie",
+   "uczucie",
+   "śmieci",
+   "strona internetowa"
+  ],
+  "answer": 0,
+  "why": "„health” to po polsku „zdrowie”."
+ },
+ {
+  "id": "en-b1-044",
+  "q": "Jak powiedzieć po angielsku „czynsz”?",
+  "options": [
+   "rent",
+   "law",
+   "opinion",
+   "pain"
+  ],
+  "answer": 0,
+  "why": "„czynsz” to „rent”."
+ },
+ {
+  "id": "en-b1-045",
+  "q": "Co znaczy „order”?",
+  "options": [
+   "zamówić",
+   "badanie",
+   "krajobraz",
+   "wiadomość"
+  ],
+  "answer": 0,
+  "why": "„order” to po polsku „zamówić”."
+ },
+ {
+  "id": "en-b1-046",
+  "q": "Jak powiedzieć po angielsku „pokój na świecie”?",
+  "options": [
+   "peace",
+   "comfortable",
+   "coast",
+   "festival"
+  ],
+  "answer": 0,
+  "why": "„pokój na świecie” to „peace”."
+ },
+ {
+  "id": "en-b1-047",
+  "q": "Co znaczy „cancel”?",
+  "options": [
+   "odwołać",
+   "uczucie",
+   "sklep",
+   "egzamin"
+  ],
+  "answer": 0,
+  "why": "„cancel” to po polsku „odwołać”."
+ },
+ {
+  "id": "en-b1-048",
+  "q": "Jak powiedzieć po angielsku „podróżnik”?",
+  "options": [
+   "traveller",
+   "peace",
+   "knowledge",
+   "salary"
+  ],
+  "answer": 0,
+  "why": "„podróżnik” to „traveller”."
+ },
+ {
+  "id": "en-b1-049",
+  "q": "Co znaczy „career”?",
+  "options": [
+   "kariera",
+   "porada",
+   "decyzja",
+   "prawo"
+  ],
+  "answer": 0,
+  "why": "„career” to po polsku „kariera”."
+ },
+ {
+  "id": "en-b1-050",
+  "q": "Jak powiedzieć po angielsku „ból”?",
+  "options": [
+   "pain",
+   "distance",
+   "experience",
+   "marriage"
+  ],
+  "answer": 0,
+  "why": "„ból” to „pain”."
+ },
+ {
+  "id": "en-b1-051",
+  "q": "Co znaczy „custom”?",
+  "options": [
+   "zwyczaj",
+   "opinia",
+   "śmieci",
+   "zaufanie"
+  ],
+  "answer": 0,
+  "why": "„custom” to po polsku „zwyczaj”."
+ },
+ {
+  "id": "en-b1-052",
+  "q": "Jak powiedzieć po angielsku „policjant”?",
+  "options": [
+   "police officer",
+   "boss",
+   "prescription",
+   "success"
+  ],
+  "answer": 0,
+  "why": "„policjant” to „police officer”."
+ },
+ {
+  "id": "en-b1-053",
+  "q": "Co znaczy „energy”?",
+  "options": [
+   "energia",
+   "wybrzeże",
+   "oszczędności",
+   "zaufanie"
+  ],
+  "answer": 0,
+  "why": "„energy” to po polsku „energia”."
+ },
+ {
+  "id": "en-b1-054",
+  "q": "Jak powiedzieć po angielsku „opinia”?",
+  "options": [
+   "opinion",
+   "experience",
+   "change",
+   "peace"
+  ],
+  "answer": 0,
+  "why": "„opinia” to „opinion”."
+ },
+ {
+  "id": "en-b1-055",
+  "q": "Co znaczy „contract”?",
+  "options": [
+   "umowa",
+   "błąd",
+   "pamiętać",
+   "gorączka"
+  ],
+  "answer": 0,
+  "why": "„contract” to po polsku „umowa”."
+ },
+ {
+  "id": "en-b1-056",
+  "q": "Jak powiedzieć po angielsku „święto”?",
+  "options": [
+   "festival",
+   "traveller",
+   "election",
+   "childhood"
+  ],
+  "answer": 0,
+  "why": "„święto” to „festival”."
+ },
+ {
+  "id": "en-b1-057",
+  "q": "Co znaczy „exam”?",
+  "options": [
+   "egzamin",
+   "policjant",
+   "odwołać",
+   "sklep"
+  ],
+  "answer": 0,
+  "why": "„exam” to po polsku „egzamin”."
+ },
+ {
+  "id": "en-b1-058",
+  "q": "Jak powiedzieć po angielsku „wybory”?",
+  "options": [
+   "election",
+   "adventure",
+   "marriage",
+   "war"
+  ],
+  "answer": 0,
+  "why": "„wybory” to „election”."
+ },
+ {
+  "id": "en-b1-059",
+  "q": "Co znaczy „reason”?",
+  "options": [
+   "powód",
+   "urządzenie",
+   "rozmowa kwalifikacyjna",
+   "opóźnienie"
+  ],
+  "answer": 0,
+  "why": "„reason” to po polsku „powód”."
+ },
+ {
+  "id": "en-b1-060",
+  "q": "Jak powiedzieć po angielsku „pożyczać od kogoś”?",
+  "options": [
+   "borrow",
+   "election",
+   "government",
+   "device"
+  ],
+  "answer": 0,
+  "why": "„pożyczać od kogoś” to „borrow”."
+ },
+ {
+  "id": "en-b1-061",
+  "q": "Co znaczy „environment”?",
+  "options": [
+   "środowisko",
+   "czynsz",
+   "ocena",
+   "uczucie"
+  ],
+  "answer": 0,
+  "why": "„environment” to po polsku „środowisko”."
+ },
+ {
+  "id": "en-b1-062",
+  "q": "Jak powiedzieć po angielsku „zakwaterowanie”?",
+  "options": [
+   "accommodation",
+   "coast",
+   "exam",
+   "remember"
+  ],
+  "answer": 0,
+  "why": "„zakwaterowanie” to „accommodation”."
+ },
+ {
+  "id": "en-b1-063",
+  "q": "Co znaczy „friendship”?",
+  "options": [
+   "przyjaźń",
+   "energia",
+   "wojna",
+   "pensja"
+  ],
+  "answer": 0,
+  "why": "„friendship” to po polsku „przyjaźń”."
+ },
+ {
+  "id": "en-b1-064",
+  "q": "Jak powiedzieć po angielsku „strona internetowa”?",
+  "options": [
+   "website",
+   "password",
+   "insurance",
+   "guide"
+  ],
+  "answer": 0,
+  "why": "„strona internetowa” to „website”."
+ },
+ {
+  "id": "en-b1-065",
+  "q": "Co znaczy „message”?",
+  "options": [
+   "wiadomość",
+   "smutek",
+   "pokój na świecie",
+   "wygodny"
+  ],
+  "answer": 0,
+  "why": "„message” to po polsku „wiadomość”."
+ },
+ {
+  "id": "en-b1-066",
+  "q": "Jak powiedzieć po angielsku „ubezpieczenie”?",
+  "options": [
+   "insurance",
+   "law",
+   "environment",
+   "worry"
+  ],
+  "answer": 0,
+  "why": "„ubezpieczenie” to „insurance”."
+ },
+ {
+  "id": "en-b1-067",
+  "q": "Co znaczy „device”?",
+  "options": [
+   "urządzenie",
+   "skutek",
+   "sukces",
+   "wojna"
+  ],
+  "answer": 0,
+  "why": "„device” to po polsku „urządzenie”."
+ },
+ {
+  "id": "en-b1-068",
+  "q": "Jak powiedzieć po angielsku „opóźnienie”?",
+  "options": [
+   "delay",
+   "health",
+   "election",
+   "joy"
+  ],
+  "answer": 0,
+  "why": "„opóźnienie” to „delay”."
+ },
+ {
+  "id": "en-b1-069",
+  "q": "Co znaczy „adventure”?",
+  "options": [
+   "przygoda",
+   "energia",
+   "strona internetowa",
+   "wygodny"
+  ],
+  "answer": 0,
+  "why": "„adventure” to po polsku „przygoda”."
+ },
+ {
+  "id": "en-b1-070",
+  "q": "Jak powiedzieć po angielsku „rząd”?",
+  "options": [
+   "government",
+   "prescription",
+   "shop",
+   "delay"
+  ],
+  "answer": 0,
+  "why": "„rząd” to „government”."
+ },
+ {
+  "id": "en-b1-071",
+  "q": "Co znaczy „comfortable”?",
+  "options": [
+   "wygodny",
+   "oszczędności",
+   "pokój na świecie",
+   "choroba"
+  ],
+  "answer": 0,
+  "why": "„comfortable” to po polsku „wygodny”."
+ },
+ {
+  "id": "en-b1-072",
+  "q": "Jak powiedzieć po angielsku „rezerwacja”?",
+  "options": [
+   "booking",
+   "sadness",
+   "joy",
+   "boss"
+  ],
+  "answer": 0,
+  "why": "„rezerwacja” to „booking”."
+ },
+ {
+  "id": "en-b1-073",
+  "q": "Co znaczy „trust”?",
+  "options": [
+   "zaufanie",
+   "święto",
+   "gorączka",
+   "policjant"
+  ],
+  "answer": 0,
+  "why": "„trust” to po polsku „zaufanie”."
+ },
+ {
+  "id": "en-b1-074",
+  "q": "Jak powiedzieć po angielsku „szef”?",
+  "options": [
+   "boss",
+   "borrow",
+   "opinion",
+   "marriage"
+  ],
+  "answer": 0,
+  "why": "„szef” to „boss”."
+ },
+ {
+  "id": "en-b1-075",
+  "q": "Co znaczy „savings”?",
+  "options": [
+   "oszczędności",
+   "gorączka",
+   "wojna",
+   "badanie"
+  ],
+  "answer": 0,
+  "why": "„savings” to po polsku „oszczędności”."
+ },
+ {
+  "id": "en-b1-076",
+  "q": "Jak powiedzieć po angielsku „spotkanie”?",
+  "options": [
+   "meeting",
+   "dangerous",
+   "guide",
+   "trust"
+  ],
+  "answer": 0,
+  "why": "„spotkanie” to „meeting”."
+ }
+]

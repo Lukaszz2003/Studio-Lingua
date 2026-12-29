@@ -1,0 +1,914 @@
+[
+ {
+  "id": "en-b2-001",
+  "q": "If I had known, I ___ you.",
+  "options": [
+   "would have called",
+   "would call",
+   "called",
+   "will have called"
+  ],
+  "answer": 0,
+  "why": "Trzeci tryb warunkowy."
+ },
+ {
+  "id": "en-b2-002",
+  "q": "He denied ___ the money.",
+  "options": [
+   "taking",
+   "to take",
+   "take",
+   "took"
+  ],
+  "answer": 0,
+  "why": "Po „deny” forma -ing."
+ },
+ {
+  "id": "en-b2-003",
+  "q": "By next year, I ___ my studies.",
+  "options": [
+   "will have finished",
+   "will finish",
+   "finish",
+   "have finished"
+  ],
+  "answer": 0,
+  "why": "Future Perfect."
+ },
+ {
+  "id": "en-b2-004",
+  "q": "She asked me where I ___.",
+  "options": [
+   "lived",
+   "do live",
+   "did I live",
+   "live did"
+  ],
+  "answer": 0,
+  "why": "Mowa zależna: szyk oznajmujący."
+ },
+ {
+  "id": "en-b2-005",
+  "q": "The house ___ when we visited.",
+  "options": [
+   "was being painted",
+   "was painting",
+   "is painted",
+   "has painted"
+  ],
+  "answer": 0,
+  "why": "Strona bierna ciągła."
+ },
+ {
+  "id": "en-b2-006",
+  "q": "I’d rather ___ at home tonight.",
+  "options": [
+   "stay",
+   "to stay",
+   "staying",
+   "stayed"
+  ],
+  "answer": 0,
+  "why": "„Would rather” + czasownik."
+ },
+ {
+  "id": "en-b2-007",
+  "q": "You ___ have told me! I didn’t know.",
+  "options": [
+   "should",
+   "must",
+   "can",
+   "would to"
+  ],
+  "answer": 0,
+  "why": "Wyrzut o przeszłości."
+ },
+ {
+  "id": "en-b2-008",
+  "q": "She must ___ the bus. She isn’t here.",
+  "options": [
+   "have missed",
+   "miss",
+   "to miss",
+   "had missed"
+  ],
+  "answer": 0,
+  "why": "Wniosek o przeszłości."
+ },
+ {
+  "id": "en-b2-009",
+  "q": "He is said ___ very rich.",
+  "options": [
+   "to be",
+   "being",
+   "that he is",
+   "be"
+  ],
+  "answer": 0,
+  "why": "Konstrukcja bierna z „said”."
+ },
+ {
+  "id": "en-b2-010",
+  "q": "We ran ___ of coffee.",
+  "options": [
+   "out",
+   "off",
+   "away",
+   "down to"
+  ],
+  "answer": 0,
+  "why": "„Run out of”: zabraknąć."
+ },
+ {
+  "id": "en-b2-011",
+  "q": "___ having no money, he was happy.",
+  "options": [
+   "Despite",
+   "Although",
+   "Even",
+   "However"
+  ],
+  "answer": 0,
+  "why": "„Despite” + -ing."
+ },
+ {
+  "id": "en-b2-012",
+  "q": "I’ll call you as soon as I ___.",
+  "options": [
+   "arrive",
+   "will arrive",
+   "would arrive",
+   "am arrive"
+  ],
+  "answer": 0,
+  "why": "Czas teraźniejszy po „as soon as”."
+ },
+ {
+  "id": "en-b2-013",
+  "q": "It’s time we ___ home.",
+  "options": [
+   "went",
+   "go",
+   "will go",
+   "going"
+  ],
+  "answer": 0,
+  "why": "„It’s time” + czas przeszły."
+ },
+ {
+  "id": "en-b2-014",
+  "q": "He apologised ___ being late.",
+  "options": [
+   "for",
+   "of",
+   "about to",
+   "on"
+  ],
+  "answer": 0,
+  "why": "„Apologise for”."
+ },
+ {
+  "id": "en-b2-015",
+  "q": "She insisted on ___ the bill.",
+  "options": [
+   "paying",
+   "pay",
+   "to pay",
+   "paid"
+  ],
+  "answer": 0,
+  "why": "„Insist on” + -ing."
+ },
+ {
+  "id": "en-b2-016",
+  "q": "Hardly anyone came, ___?",
+  "options": [
+   "did they",
+   "didn’t they",
+   "came they",
+   "did he not"
+  ],
+  "answer": 0,
+  "why": "„Hardly” jest przeczeniem."
+ },
+ {
+  "id": "en-b2-017",
+  "q": "The more I read, the ___ I understand.",
+  "options": [
+   "more",
+   "most",
+   "much",
+   "better than"
+  ],
+  "answer": 0,
+  "why": "„The more … the more”."
+ },
+ {
+  "id": "en-b2-018",
+  "q": "I regret ___ you that we cannot help.",
+  "options": [
+   "to inform",
+   "informing",
+   "inform",
+   "informed"
+  ],
+  "answer": 0,
+  "why": "Oficjalne przekazanie złej wiadomości."
+ },
+ {
+  "id": "en-b2-019",
+  "q": "He managed ___ the door.",
+  "options": [
+   "to open",
+   "opening",
+   "open",
+   "opened"
+  ],
+  "answer": 0,
+  "why": "„Manage to”."
+ },
+ {
+  "id": "en-b2-020",
+  "q": "Unless you ___, you’ll be late.",
+  "options": [
+   "hurry",
+   "don’t hurry",
+   "will hurry",
+   "hurried not"
+  ],
+  "answer": 0,
+  "why": "„Unless”: jeśli nie."
+ },
+ {
+  "id": "en-b2-021",
+  "q": "She has a ___ for languages.",
+  "options": [
+   "talent",
+   "talented",
+   "skilful",
+   "able"
+  ],
+  "answer": 0,
+  "why": "„Have a talent for”."
+ },
+ {
+  "id": "en-b2-022",
+  "q": "We were made ___ for hours.",
+  "options": [
+   "to wait",
+   "wait",
+   "waiting for",
+   "waited"
+  ],
+  "answer": 0,
+  "why": "„Be made to do”."
+ },
+ {
+  "id": "en-b2-023",
+  "q": "I can’t put ___ with this noise.",
+  "options": [
+   "up",
+   "on",
+   "off",
+   "in"
+  ],
+  "answer": 0,
+  "why": "„Put up with”: znosić."
+ },
+ {
+  "id": "en-b2-024",
+  "q": "By the time we got there, it ___.",
+  "options": [
+   "had finished",
+   "has finished",
+   "finishes",
+   "would finishing"
+  ],
+  "answer": 0,
+  "why": "Past Perfect."
+ },
+ {
+  "id": "en-b2-025",
+  "q": "Co znaczy „challenge”?",
+  "options": [
+   "wyzwanie",
+   "nieśmiały",
+   "podatek",
+   "zachowanie"
+  ],
+  "answer": 0,
+  "why": "„challenge” to po polsku „wyzwanie”."
+ },
+ {
+  "id": "en-b2-026",
+  "q": "Jak powiedzieć po angielsku „negocjacje”?",
+  "options": [
+   "negotiations",
+   "lazy",
+   "threat",
+   "challenge"
+  ],
+  "answer": 0,
+  "why": "„negocjacje” to „negotiations”."
+ },
+ {
+  "id": "en-b2-027",
+  "q": "Co znaczy „improve”?",
+  "options": [
+   "poprawić",
+   "rozwój",
+   "tymczasowy",
+   "dumny"
+  ],
+  "answer": 0,
+  "why": "„improve” to po polsku „poprawić”."
+ },
+ {
+  "id": "en-b2-028",
+  "q": "Jak powiedzieć po angielsku „świadomość”?",
+  "options": [
+   "awareness",
+   "prevent",
+   "lazy",
+   "economy"
+  ],
+  "answer": 0,
+  "why": "„świadomość” to „awareness”."
+ },
+ {
+  "id": "en-b2-029",
+  "q": "Co znaczy „development”?",
+  "options": [
+   "rozwój",
+   "podatek",
+   "strata",
+   "unikać"
+  ],
+  "answer": 0,
+  "why": "„development” to po polsku „rozwój”."
+ },
+ {
+  "id": "en-b2-030",
+  "q": "Jak powiedzieć po angielsku „strata”?",
+  "options": [
+   "loss",
+   "investment",
+   "company",
+   "industry"
+  ],
+  "answer": 0,
+  "why": "„strata” to „loss”."
+ },
+ {
+  "id": "en-b2-031",
+  "q": "Co znaczy „economy”?",
+  "options": [
+   "gospodarka",
+   "wolność",
+   "wada",
+   "ostrzegać"
+  ],
+  "answer": 0,
+  "why": "„economy” to po polsku „gospodarka”."
+ },
+ {
+  "id": "en-b2-032",
+  "q": "Jak powiedzieć po angielsku „spadek”?",
+  "options": [
+   "decrease",
+   "pollution",
+   "refuse",
+   "polite"
+  ],
+  "answer": 0,
+  "why": "„spadek” to „decrease”."
+ },
+ {
+  "id": "en-b2-033",
+  "q": "Co znaczy „requirement”?",
+  "options": [
+   "wymaganie",
+   "zachowanie",
+   "zagrożenie",
+   "sąd"
+  ],
+  "answer": 0,
+  "why": "„requirement” to po polsku „wymaganie”."
+ },
+ {
+  "id": "en-b2-034",
+  "q": "Jak powiedzieć po angielsku „równość”?",
+  "options": [
+   "equality",
+   "effort",
+   "polite",
+   "risk"
+  ],
+  "answer": 0,
+  "why": "„równość” to „equality”."
+ },
+ {
+  "id": "en-b2-035",
+  "q": "Co znaczy „witness”?",
+  "options": [
+   "świadek",
+   "dumny",
+   "dowód",
+   "odpowiedzialność"
+  ],
+  "answer": 0,
+  "why": "„witness” to po polsku „świadek”."
+ },
+ {
+  "id": "en-b2-036",
+  "q": "Jak powiedzieć po angielsku „doświadczenie naukowe”?",
+  "options": [
+   "experiment",
+   "loan",
+   "admit",
+   "cause"
+  ],
+  "answer": 0,
+  "why": "„doświadczenie naukowe” to „experiment”."
+ },
+ {
+  "id": "en-b2-037",
+  "q": "Co znaczy „offer”?",
+  "options": [
+   "oferta",
+   "wymaganie",
+   "bezrobocie",
+   "podatek"
+  ],
+  "answer": 0,
+  "why": "„offer” to po polsku „oferta”."
+ },
+ {
+  "id": "en-b2-038",
+  "q": "Jak powiedzieć po angielsku „pracowity”?",
+  "options": [
+   "hard-working",
+   "profit",
+   "progress",
+   "courage"
+  ],
+  "answer": 0,
+  "why": "„pracowity” to „hard-working”."
+ },
+ {
+  "id": "en-b2-039",
+  "q": "Co znaczy „threat”?",
+  "options": [
+   "zagrożenie",
+   "teoria",
+   "przyczyna",
+   "postęp"
+  ],
+  "answer": 0,
+  "why": "„threat” to po polsku „zagrożenie”."
+ },
+ {
+  "id": "en-b2-040",
+  "q": "Jak powiedzieć po angielsku „nieśmiały”?",
+  "options": [
+   "shy",
+   "loss",
+   "neglect",
+   "agriculture"
+  ],
+  "answer": 0,
+  "why": "„nieśmiały” to „shy”."
+ },
+ {
+  "id": "en-b2-041",
+  "q": "Co znaczy „proof”?",
+  "options": [
+   "dowód",
+   "wada",
+   "dumny",
+   "wymaganie"
+  ],
+  "answer": 0,
+  "why": "„proof” to po polsku „dowód”."
+ },
+ {
+  "id": "en-b2-042",
+  "q": "Jak powiedzieć po angielsku „wolność”?",
+  "options": [
+   "freedom",
+   "court",
+   "behaviour",
+   "progress"
+  ],
+  "answer": 0,
+  "why": "„wolność” to „freedom”."
+ },
+ {
+  "id": "en-b2-043",
+  "q": "Co znaczy „pollution”?",
+  "options": [
+   "zanieczyszczenie",
+   "zapobiegać",
+   "przyznać",
+   "podatek"
+  ],
+  "answer": 0,
+  "why": "„pollution” to po polsku „zanieczyszczenie”."
+ },
+ {
+  "id": "en-b2-044",
+  "q": "Jak powiedzieć po angielsku „szansa”?",
+  "options": [
+   "chance",
+   "shy",
+   "warn",
+   "invention"
+  ],
+  "answer": 0,
+  "why": "„szansa” to „chance”."
+ },
+ {
+  "id": "en-b2-045",
+  "q": "Co znaczy „demand”?",
+  "options": [
+   "popyt",
+   "porozumienie",
+   "równość",
+   "osiągnąć"
+  ],
+  "answer": 0,
+  "why": "„demand” to po polsku „popyt”."
+ },
+ {
+  "id": "en-b2-046",
+  "q": "Jak powiedzieć po angielsku „przestępstwo”?",
+  "options": [
+   "crime",
+   "industry",
+   "progress",
+   "refuse"
+  ],
+  "answer": 0,
+  "why": "„przestępstwo” to „crime”."
+ },
+ {
+  "id": "en-b2-047",
+  "q": "Co znaczy „claim”?",
+  "options": [
+   "twierdzić",
+   "sąd",
+   "wdzięczny",
+   "teoria"
+  ],
+  "answer": 0,
+  "why": "„claim” to po polsku „twierdzić”."
+ },
+ {
+  "id": "en-b2-048",
+  "q": "Jak powiedzieć po angielsku „zazdrosny”?",
+  "options": [
+   "jealous",
+   "risk",
+   "profit",
+   "effort"
+  ],
+  "answer": 0,
+  "why": "„zazdrosny” to „jealous”."
+ },
+ {
+  "id": "en-b2-049",
+  "q": "Co znaczy „disadvantage”?",
+  "options": [
+   "wada",
+   "inwestycja",
+   "strata",
+   "wydatki"
+  ],
+  "answer": 0,
+  "why": "„disadvantage” to po polsku „wada”."
+ },
+ {
+  "id": "en-b2-050",
+  "q": "Jak powiedzieć po angielsku „odkrycie”?",
+  "options": [
+   "discovery",
+   "invention",
+   "justice",
+   "generous"
+  ],
+  "answer": 0,
+  "why": "„odkrycie” to „discovery”."
+ },
+ {
+  "id": "en-b2-051",
+  "q": "Co znaczy „admit”?",
+  "options": [
+   "przyznać",
+   "wada",
+   "wymaganie",
+   "doświadczenie naukowe"
+  ],
+  "answer": 0,
+  "why": "„admit” to po polsku „przyznać”."
+ },
+ {
+  "id": "en-b2-052",
+  "q": "Jak powiedzieć po angielsku „inwestycja”?",
+  "options": [
+   "investment",
+   "society",
+   "competition",
+   "citizen"
+  ],
+  "answer": 0,
+  "why": "„inwestycja” to „investment”."
+ },
+ {
+  "id": "en-b2-053",
+  "q": "Co znaczy „essential”?",
+  "options": [
+   "niezbędny",
+   "sprawiedliwość",
+   "wynalazek",
+   "inwestycja"
+  ],
+  "answer": 0,
+  "why": "„essential” to po polsku „niezbędny”."
+ },
+ {
+  "id": "en-b2-054",
+  "q": "Jak powiedzieć po angielsku „zapobiegać”?",
+  "options": [
+   "prevent",
+   "effort",
+   "permanent",
+   "profit"
+  ],
+  "answer": 0,
+  "why": "„zapobiegać” to „prevent”."
+ },
+ {
+  "id": "en-b2-055",
+  "q": "Co znaczy „punishment”?",
+  "options": [
+   "kara",
+   "osiągalny",
+   "wydatki",
+   "cel"
+  ],
+  "answer": 0,
+  "why": "„punishment” to po polsku „kara”."
+ },
+ {
+  "id": "en-b2-056",
+  "q": "Jak powiedzieć po angielsku „pożyczka”?",
+  "options": [
+   "loan",
+   "proud",
+   "stubborn",
+   "growth"
+  ],
+  "answer": 0,
+  "why": "„pożyczka” to „loan”."
+ },
+ {
+  "id": "en-b2-057",
+  "q": "Co znaczy „progress”?",
+  "options": [
+   "postęp",
+   "unikać",
+   "cel",
+   "zachęcać"
+  ],
+  "answer": 0,
+  "why": "„progress” to po polsku „postęp”."
+ },
+ {
+  "id": "en-b2-058",
+  "q": "Jak powiedzieć po angielsku „cierpliwość”?",
+  "options": [
+   "patience",
+   "awareness",
+   "achieve",
+   "threat"
+  ],
+  "answer": 0,
+  "why": "„cierpliwość” to „patience”."
+ },
+ {
+  "id": "en-b2-059",
+  "q": "Co znaczy „behaviour”?",
+  "options": [
+   "zachowanie",
+   "oferta",
+   "negocjacje",
+   "cierpliwość"
+  ],
+  "answer": 0,
+  "why": "„behaviour” to po polsku „zachowanie”."
+ },
+ {
+  "id": "en-b2-060",
+  "q": "Jak powiedzieć po angielsku „porozumienie”?",
+  "options": [
+   "agreement",
+   "progress",
+   "shy",
+   "society"
+  ],
+  "answer": 0,
+  "why": "„porozumienie” to „agreement”."
+ },
+ {
+  "id": "en-b2-061",
+  "q": "Co znaczy „stubborn”?",
+  "options": [
+   "uparty",
+   "podatek",
+   "przyczyna",
+   "wymaganie"
+  ],
+  "answer": 0,
+  "why": "„stubborn” to po polsku „uparty”."
+ },
+ {
+  "id": "en-b2-062",
+  "q": "Jak powiedzieć po angielsku „przyczyna”?",
+  "options": [
+   "cause",
+   "disadvantage",
+   "negotiations",
+   "demand"
+  ],
+  "answer": 0,
+  "why": "„przyczyna” to „cause”."
+ },
+ {
+  "id": "en-b2-063",
+  "q": "Co znaczy „invention”?",
+  "options": [
+   "wynalazek",
+   "obywatel",
+   "odkrycie",
+   "tymczasowy"
+  ],
+  "answer": 0,
+  "why": "„invention” to po polsku „wynalazek”."
+ },
+ {
+  "id": "en-b2-064",
+  "q": "Jak powiedzieć po angielsku „sąd”?",
+  "options": [
+   "court",
+   "essential",
+   "proud",
+   "chance"
+  ],
+  "answer": 0,
+  "why": "„sąd” to „court”."
+ },
+ {
+  "id": "en-b2-065",
+  "q": "Co znaczy „lazy”?",
+  "options": [
+   "leniwy",
+   "zazdrosny",
+   "zapobiegać",
+   "wada"
+  ],
+  "answer": 0,
+  "why": "„lazy” to po polsku „leniwy”."
+ },
+ {
+  "id": "en-b2-066",
+  "q": "Jak powiedzieć po angielsku „ryzyko”?",
+  "options": [
+   "risk",
+   "patience",
+   "expenses",
+   "temporary"
+  ],
+  "answer": 0,
+  "why": "„ryzyko” to „risk”."
+ },
+ {
+  "id": "en-b2-067",
+  "q": "Co znaczy „grateful”?",
+  "options": [
+   "wdzięczny",
+   "przyznać",
+   "bezrobocie",
+   "źródło"
+  ],
+  "answer": 0,
+  "why": "„grateful” to po polsku „wdzięczny”."
+ },
+ {
+  "id": "en-b2-068",
+  "q": "Jak powiedzieć po angielsku „badanie naukowe”?",
+  "options": [
+   "research",
+   "agriculture",
+   "goal",
+   "generous"
+  ],
+  "answer": 0,
+  "why": "„badanie naukowe” to „research”."
+ },
+ {
+  "id": "en-b2-069",
+  "q": "Co znaczy „achieve”?",
+  "options": [
+   "osiągnąć",
+   "przedsiębiorstwo",
+   "uparty",
+   "niezbędny"
+  ],
+  "answer": 0,
+  "why": "„achieve” to po polsku „osiągnąć”."
+ },
+ {
+  "id": "en-b2-070",
+  "q": "Jak powiedzieć po angielsku „przedsiębiorstwo”?",
+  "options": [
+   "company",
+   "admit",
+   "pollution",
+   "risk"
+  ],
+  "answer": 0,
+  "why": "„przedsiębiorstwo” to „company”."
+ },
+ {
+  "id": "en-b2-071",
+  "q": "Co znaczy „advantage”?",
+  "options": [
+   "zaleta",
+   "uparty",
+   "szansa",
+   "wolność"
+  ],
+  "answer": 0,
+  "why": "„advantage” to po polsku „zaleta”."
+ },
+ {
+  "id": "en-b2-072",
+  "q": "Jak powiedzieć po angielsku „przemysł”?",
+  "options": [
+   "industry",
+   "grateful",
+   "progress",
+   "admit"
+  ],
+  "answer": 0,
+  "why": "„przemysł” to „industry”."
+ },
+ {
+  "id": "en-b2-073",
+  "q": "Co znaczy „permanent”?",
+  "options": [
+   "stały",
+   "przestępstwo",
+   "dowód",
+   "zazdrosny"
+  ],
+  "answer": 0,
+  "why": "„permanent” to po polsku „stały”."
+ },
+ {
+  "id": "en-b2-074",
+  "q": "Jak powiedzieć po angielsku „porażka”?",
+  "options": [
+   "failure",
+   "equality",
+   "lazy",
+   "agreement"
+  ],
+  "answer": 0,
+  "why": "„porażka” to „failure”."
+ },
+ {
+  "id": "en-b2-075",
+  "q": "Co znaczy „growth”?",
+  "options": [
+   "wzrost",
+   "stały",
+   "wolność",
+   "sprawiedliwość"
+  ],
+  "answer": 0,
+  "why": "„growth” to po polsku „wzrost”."
+ },
+ {
+  "id": "en-b2-076",
+  "q": "Jak powiedzieć po angielsku „społeczeństwo”?",
+  "options": [
+   "society",
+   "challenge",
+   "requirement",
+   "demand"
+  ],
+  "answer": 0,
+  "why": "„społeczeństwo” to „society”."
+ }
+]

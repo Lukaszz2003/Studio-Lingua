@@ -1,0 +1,914 @@
+[
+ {
+  "id": "es-b1-001",
+  "q": "Espero que ___ bien.",
+  "options": [
+   "estés",
+   "estás",
+   "estarás",
+   "estabas"
+  ],
+  "answer": 0,
+  "why": "Po „espero que” subjuntivo."
+ },
+ {
+  "id": "es-b1-002",
+  "q": "Cuando era niño, ___ en Cádiz.",
+  "options": [
+   "vivía",
+   "viviré",
+   "viva",
+   "vivo"
+  ],
+  "answer": 0,
+  "why": "Stan w przeszłości: imperfecto."
+ },
+ {
+  "id": "es-b1-003",
+  "q": "Este regalo es ___ ti.",
+  "options": [
+   "para",
+   "por",
+   "de",
+   "a"
+  ],
+  "answer": 0,
+  "why": "Adresat: „para”."
+ },
+ {
+  "id": "es-b1-004",
+  "q": "¿Has visto a Juan? Sí, ___ he visto.",
+  "options": [
+   "lo",
+   "le",
+   "la",
+   "se"
+  ],
+  "answer": 0,
+  "why": "Zaimek dopełnienia bliższego."
+ },
+ {
+  "id": "es-b1-005",
+  "q": "Si llueve, ___ en casa.",
+  "options": [
+   "me quedaré",
+   "me quedaría",
+   "me quedara",
+   "quedando"
+  ],
+  "answer": 0,
+  "why": "Okres warunkowy realny."
+ },
+ {
+  "id": "es-b1-006",
+  "q": "Cuando llegué, ya ___.",
+  "options": [
+   "habían salido",
+   "han salido",
+   "salen",
+   "salgan"
+  ],
+  "answer": 0,
+  "why": "Pluscuamperfecto."
+ },
+ {
+  "id": "es-b1-007",
+  "q": "Quiero que tú ___ conmigo.",
+  "options": [
+   "vengas",
+   "vienes",
+   "venir",
+   "vendrás"
+  ],
+  "answer": 0,
+  "why": "„Querer que” + subjuntivo."
+ },
+ {
+  "id": "es-b1-008",
+  "q": "Ojalá ___ buen tiempo.",
+  "options": [
+   "haga",
+   "hace",
+   "hará",
+   "hacer"
+  ],
+  "answer": 0,
+  "why": "„Ojalá” + subjuntivo."
+ },
+ {
+  "id": "es-b1-009",
+  "q": "No ___ tan tarde. (tú)",
+  "options": [
+   "llegues",
+   "llegas",
+   "llega",
+   "llegar"
+  ],
+  "answer": 0,
+  "why": "Zakaz: subjuntivo."
+ },
+ {
+  "id": "es-b1-010",
+  "q": "El libro ___ me diste es genial.",
+  "options": [
+   "que",
+   "quien",
+   "cuyo",
+   "donde"
+  ],
+  "answer": 0,
+  "why": "Zaimek względny „que”."
+ },
+ {
+  "id": "es-b1-011",
+  "q": "¿Me dejas el boli? Sí, ___ dejo.",
+  "options": [
+   "te lo",
+   "lo te",
+   "le lo",
+   "se te"
+  ],
+  "answer": 0,
+  "why": "Zaimki łączone."
+ },
+ {
+  "id": "es-b1-012",
+  "q": "Cuando ___ a Madrid, llámame.",
+  "options": [
+   "llegues",
+   "llegas",
+   "llegarás",
+   "llegabas"
+  ],
+  "answer": 0,
+  "why": "Przyszłość po „cuando”."
+ },
+ {
+  "id": "es-b1-013",
+  "q": "Llevo un año ___ aquí.",
+  "options": [
+   "trabajando",
+   "trabajado",
+   "trabajar",
+   "trabajo"
+  ],
+  "answer": 0,
+  "why": "„Llevar” + gerundio."
+ },
+ {
+  "id": "es-b1-014",
+  "q": "He dejado ___ fumar.",
+  "options": [
+   "de",
+   "a",
+   "para",
+   "en"
+  ],
+  "answer": 0,
+  "why": "„Dejar de”."
+ },
+ {
+  "id": "es-b1-015",
+  "q": "He empezado ___ correr.",
+  "options": [
+   "a",
+   "de",
+   "en",
+   "con"
+  ],
+  "answer": 0,
+  "why": "„Empezar a”."
+ },
+ {
+  "id": "es-b1-016",
+  "q": "Me ___ que no puedas venir.",
+  "options": [
+   "molesta",
+   "molestan",
+   "molesto",
+   "molestas"
+  ],
+  "answer": 0,
+  "why": "Uczucie: 3. osoba."
+ },
+ {
+  "id": "es-b1-017",
+  "q": "Es importante que ___ agua.",
+  "options": [
+   "bebas",
+   "bebes",
+   "beberás",
+   "bebiste"
+  ],
+  "answer": 0,
+  "why": "Po „es importante que”."
+ },
+ {
+  "id": "es-b1-018",
+  "q": "Yo en tu lugar ___ al médico.",
+  "options": [
+   "iría",
+   "voy",
+   "fuera a",
+   "iba a haber"
+  ],
+  "answer": 0,
+  "why": "Rada w condicional."
+ },
+ {
+  "id": "es-b1-019",
+  "q": "Aquí se ___ español.",
+  "options": [
+   "habla",
+   "hablan",
+   "hablar",
+   "hablado"
+  ],
+  "answer": 0,
+  "why": "„Se” bezosobowe."
+ },
+ {
+  "id": "es-b1-020",
+  "q": "Estaba cansado, ___ me acosté.",
+  "options": [
+   "así que",
+   "porque",
+   "aunque",
+   "mientras"
+  ],
+  "answer": 0,
+  "why": "„Así que”: więc."
+ },
+ {
+  "id": "es-b1-021",
+  "q": "¿De ___ es esta bolsa?",
+  "options": [
+   "quién",
+   "qué cosa",
+   "cuál",
+   "quien sea"
+  ],
+  "answer": 0,
+  "why": "„De quién”: czyja."
+ },
+ {
+  "id": "es-b1-022",
+  "q": "No conozco a ___ aquí.",
+  "options": [
+   "nadie",
+   "nada",
+   "alguien",
+   "ninguno de nada"
+  ],
+  "answer": 0,
+  "why": "„Nadie” o osobach."
+ },
+ {
+  "id": "es-b1-023",
+  "q": "Esta mañana me ___ temprano.",
+  "options": [
+   "he levantado",
+   "levanté me",
+   "he levantar",
+   "levantado"
+  ],
+  "answer": 0,
+  "why": "Pretérito perfecto."
+ },
+ {
+  "id": "es-b1-024",
+  "q": "Antes de ___, apaga la luz.",
+  "options": [
+   "salir",
+   "sales",
+   "salgas",
+   "saliendo"
+  ],
+  "answer": 0,
+  "why": "„Antes de” + bezokolicznik."
+ },
+ {
+  "id": "es-b1-025",
+  "q": "Co znaczy „juventud”?",
+  "options": [
+   "młodość",
+   "zwyczaj",
+   "odległość",
+   "urządzenie"
+  ],
+  "answer": 0,
+  "why": "„juventud” to po polsku „młodość”."
+ },
+ {
+  "id": "es-b1-026",
+  "q": "Jak powiedzieć po hiszpańsku „wybór”?",
+  "options": [
+   "elección",
+   "cómodo",
+   "cancelar",
+   "distancia"
+  ],
+  "answer": 0,
+  "why": "„wybór” to „elección”."
+ },
+ {
+  "id": "es-b1-027",
+  "q": "Co znaczy „examen”?",
+  "options": [
+   "egzamin",
+   "ocena",
+   "środowisko",
+   "niebezpieczny"
+  ],
+  "answer": 0,
+  "why": "„examen” to po polsku „egzamin”."
+ },
+ {
+  "id": "es-b1-028",
+  "q": "Jak powiedzieć po hiszpańsku „rozwiązanie”?",
+  "options": [
+   "solución",
+   "contraseña",
+   "prometer",
+   "paisaje"
+  ],
+  "answer": 0,
+  "why": "„rozwiązanie” to „solución”."
+ },
+ {
+  "id": "es-b1-029",
+  "q": "Co znaczy „barrio”?",
+  "options": [
+   "sąsiedztwo",
+   "uczucie",
+   "badanie",
+   "powód"
+  ],
+  "answer": 0,
+  "why": "„barrio” to po polsku „sąsiedztwo”."
+ },
+ {
+  "id": "es-b1-030",
+  "q": "Jak powiedzieć po hiszpańsku „rezerwacja”?",
+  "options": [
+   "reserva",
+   "viajero",
+   "ahorros",
+   "sueño"
+  ],
+  "answer": 0,
+  "why": "„rezerwacja” to „reserva”."
+ },
+ {
+  "id": "es-b1-031",
+  "q": "Co znaczy „aventura”?",
+  "options": [
+   "przygoda",
+   "podróżnik",
+   "doświadczenie",
+   "zaufanie"
+  ],
+  "answer": 0,
+  "why": "„aventura” to po polsku „przygoda”."
+ },
+ {
+  "id": "es-b1-032",
+  "q": "Jak powiedzieć po hiszpańsku „krajobraz”?",
+  "options": [
+   "paisaje",
+   "cancelar",
+   "viajero",
+   "guerra"
+  ],
+  "answer": 0,
+  "why": "„krajobraz” to „paisaje”."
+ },
+ {
+  "id": "es-b1-033",
+  "q": "Co znaczy „paz”?",
+  "options": [
+   "pokój na świecie",
+   "śmieci",
+   "odległość",
+   "małżeństwo"
+  ],
+  "answer": 0,
+  "why": "„paz” to po polsku „pokój na świecie”."
+ },
+ {
+  "id": "es-b1-034",
+  "q": "Jak powiedzieć po hiszpańsku „decyzja”?",
+  "options": [
+   "decisión",
+   "paz",
+   "turismo",
+   "mensaje"
+  ],
+  "answer": 0,
+  "why": "„decyzja” to „decisión”."
+ },
+ {
+  "id": "es-b1-035",
+  "q": "Co znaczy „pedir prestado”?",
+  "options": [
+   "pożyczać od kogoś",
+   "pokój na świecie",
+   "powód",
+   "prawo"
+  ],
+  "answer": 0,
+  "why": "„pedir prestado” to po polsku „pożyczać od kogoś”."
+ },
+ {
+  "id": "es-b1-036",
+  "q": "Jak powiedzieć po hiszpańsku „opóźnienie”?",
+  "options": [
+   "retraso",
+   "costa",
+   "peligroso",
+   "amistad"
+  ],
+  "answer": 0,
+  "why": "„opóźnienie” to „retraso”."
+ },
+ {
+  "id": "es-b1-037",
+  "q": "Co znaczy „guía”?",
+  "options": [
+   "przewodnik",
+   "pamiętać",
+   "policjant",
+   "krajobraz"
+  ],
+  "answer": 0,
+  "why": "„guía” to po polsku „przewodnik”."
+ },
+ {
+  "id": "es-b1-038",
+  "q": "Jak powiedzieć po hiszpańsku „przesiadka”?",
+  "options": [
+   "transbordo",
+   "tienda",
+   "policía",
+   "experiencia"
+  ],
+  "answer": 0,
+  "why": "„przesiadka” to „transbordo”."
+ },
+ {
+  "id": "es-b1-039",
+  "q": "Co znaczy „efecto”?",
+  "options": [
+   "skutek",
+   "strona internetowa",
+   "wiadomość",
+   "pamiętać"
+  ],
+  "answer": 0,
+  "why": "„efecto” to po polsku „skutek”."
+ },
+ {
+  "id": "es-b1-040",
+  "q": "Jak powiedzieć po hiszpańsku „energia”?",
+  "options": [
+   "energía",
+   "examen",
+   "alquiler",
+   "error"
+  ],
+  "answer": 0,
+  "why": "„energia” to „energía”."
+ },
+ {
+  "id": "es-b1-041",
+  "q": "Co znaczy „elecciones”?",
+  "options": [
+   "wybory",
+   "wspomnienie",
+   "szef",
+   "rezerwacja"
+  ],
+  "answer": 0,
+  "why": "„elecciones” to po polsku „wybory”."
+ },
+ {
+  "id": "es-b1-042",
+  "q": "Jak powiedzieć po hiszpańsku „zwiedzanie”?",
+  "options": [
+   "turismo",
+   "basura",
+   "reserva",
+   "matrimonio"
+  ],
+  "answer": 0,
+  "why": "„zwiedzanie” to „turismo”."
+ },
+ {
+  "id": "es-b1-043",
+  "q": "Co znaczy „contrato”?",
+  "options": [
+   "umowa",
+   "sukces",
+   "policjant",
+   "wynająć"
+  ],
+  "answer": 0,
+  "why": "„contrato” to po polsku „umowa”."
+ },
+ {
+  "id": "es-b1-044",
+  "q": "Jak powiedzieć po hiszpańsku „strach”?",
+  "options": [
+   "miedo",
+   "cancelar",
+   "investigación",
+   "transbordo"
+  ],
+  "answer": 0,
+  "why": "„strach” to „miedo”."
+ },
+ {
+  "id": "es-b1-045",
+  "q": "Co znaczy „alquilar”?",
+  "options": [
+   "wynająć",
+   "wiadomość",
+   "wybory",
+   "opóźnienie"
+  ],
+  "answer": 0,
+  "why": "„alquilar” to po polsku „wynająć”."
+ },
+ {
+  "id": "es-b1-046",
+  "q": "Jak powiedzieć po hiszpańsku „radość”?",
+  "options": [
+   "alegría",
+   "salud",
+   "peligroso",
+   "cómodo"
+  ],
+  "answer": 0,
+  "why": "„radość” to „alegría”."
+ },
+ {
+  "id": "es-b1-047",
+  "q": "Co znaczy „viajero”?",
+  "options": [
+   "podróżnik",
+   "ocena",
+   "doświadczenie",
+   "przyjaźń"
+  ],
+  "answer": 0,
+  "why": "„viajero” to po polsku „podróżnik”."
+ },
+ {
+  "id": "es-b1-048",
+  "q": "Jak powiedzieć po hiszpańsku „zamówić”?",
+  "options": [
+   "pedir",
+   "salud",
+   "reserva",
+   "turismo"
+  ],
+  "answer": 0,
+  "why": "„zamówić” to „pedir”."
+ },
+ {
+  "id": "es-b1-049",
+  "q": "Co znaczy „confianza”?",
+  "options": [
+   "zaufanie",
+   "wojna",
+   "zamówić",
+   "sklep"
+  ],
+  "answer": 0,
+  "why": "„confianza” to po polsku „zaufanie”."
+ },
+ {
+  "id": "es-b1-050",
+  "q": "Jak powiedzieć po hiszpańsku „powód”?",
+  "options": [
+   "razón",
+   "medio ambiente",
+   "sentimiento",
+   "sueño"
+  ],
+  "answer": 0,
+  "why": "„powód” to „razón”."
+ },
+ {
+  "id": "es-b1-051",
+  "q": "Co znaczy „prometer”?",
+  "options": [
+   "obiecać",
+   "wspomnienie",
+   "radość",
+   "święto"
+  ],
+  "answer": 0,
+  "why": "„prometer” to po polsku „obiecać”."
+ },
+ {
+  "id": "es-b1-052",
+  "q": "Jak powiedzieć po hiszpańsku „oszczędności”?",
+  "options": [
+   "ahorros",
+   "confianza",
+   "elección",
+   "opinión"
+  ],
+  "answer": 0,
+  "why": "„oszczędności” to „ahorros”."
+ },
+ {
+  "id": "es-b1-053",
+  "q": "Co znaczy „guerra”?",
+  "options": [
+   "wojna",
+   "wspomnienie",
+   "decyzja",
+   "strach"
+  ],
+  "answer": 0,
+  "why": "„guerra” to po polsku „wojna”."
+ },
+ {
+  "id": "es-b1-054",
+  "q": "Jak powiedzieć po hiszpańsku „zakwaterowanie”?",
+  "options": [
+   "alojamiento",
+   "consejo",
+   "barrio",
+   "jefe"
+  ],
+  "answer": 0,
+  "why": "„zakwaterowanie” to „alojamiento”."
+ },
+ {
+  "id": "es-b1-055",
+  "q": "Co znaczy „consejo”?",
+  "options": [
+   "rada",
+   "oszczędności",
+   "zamówić",
+   "uczucie"
+  ],
+  "answer": 0,
+  "why": "„consejo” to po polsku „rada”."
+ },
+ {
+  "id": "es-b1-056",
+  "q": "Jak powiedzieć po hiszpańsku „wiadomość”?",
+  "options": [
+   "mensaje",
+   "paz",
+   "opinión",
+   "guerra"
+  ],
+  "answer": 0,
+  "why": "„wiadomość” to „mensaje”."
+ },
+ {
+  "id": "es-b1-057",
+  "q": "Co znaczy „jefe”?",
+  "options": [
+   "szef",
+   "powód",
+   "ból",
+   "święto"
+  ],
+  "answer": 0,
+  "why": "„jefe” to po polsku „szef”."
+ },
+ {
+  "id": "es-b1-058",
+  "q": "Jak powiedzieć po hiszpańsku „dzieciństwo”?",
+  "options": [
+   "infancia",
+   "confianza",
+   "alojamiento",
+   "paisaje"
+  ],
+  "answer": 0,
+  "why": "„dzieciństwo” to „infancia”."
+ },
+ {
+  "id": "es-b1-059",
+  "q": "Co znaczy „error”?",
+  "options": [
+   "błąd",
+   "rezerwacja",
+   "przygoda",
+   "czynsz"
+  ],
+  "answer": 0,
+  "why": "„error” to po polsku „błąd”."
+ },
+ {
+  "id": "es-b1-060",
+  "q": "Jak powiedzieć po hiszpańsku „małżeństwo”?",
+  "options": [
+   "matrimonio",
+   "enfermedad",
+   "seguro",
+   "recuerdo"
+  ],
+  "answer": 0,
+  "why": "„małżeństwo” to „matrimonio”."
+ },
+ {
+  "id": "es-b1-061",
+  "q": "Co znaczy „opinión”?",
+  "options": [
+   "opinia",
+   "błąd",
+   "zwiedzanie",
+   "święto"
+  ],
+  "answer": 0,
+  "why": "„opinión” to po polsku „opinia”."
+ },
+ {
+  "id": "es-b1-062",
+  "q": "Jak powiedzieć po hiszpańsku „ubezpieczenie”?",
+  "options": [
+   "seguro",
+   "sueldo",
+   "preocuparse",
+   "guerra"
+  ],
+  "answer": 0,
+  "why": "„ubezpieczenie” to „seguro”."
+ },
+ {
+  "id": "es-b1-063",
+  "q": "Co znaczy „empleado”?",
+  "options": [
+   "pracownik",
+   "odwołać",
+   "czynsz",
+   "sukces"
+  ],
+  "answer": 0,
+  "why": "„empleado” to po polsku „pracownik”."
+ },
+ {
+  "id": "es-b1-064",
+  "q": "Jak powiedzieć po hiszpańsku „marzenie”?",
+  "options": [
+   "sueño",
+   "guía",
+   "investigación",
+   "fiesta"
+  ],
+  "answer": 0,
+  "why": "„marzenie” to „sueño”."
+ },
+ {
+  "id": "es-b1-065",
+  "q": "Co znaczy „investigación”?",
+  "options": [
+   "badanie",
+   "marzenie",
+   "egzamin",
+   "wybory"
+  ],
+  "answer": 0,
+  "why": "„investigación” to po polsku „badanie”."
+ },
+ {
+  "id": "es-b1-066",
+  "q": "Jak powiedzieć po hiszpańsku „hasło”?",
+  "options": [
+   "contraseña",
+   "error",
+   "costa",
+   "salud"
+  ],
+  "answer": 0,
+  "why": "„hasło” to „contraseña”."
+ },
+ {
+  "id": "es-b1-067",
+  "q": "Co znaczy „salud”?",
+  "options": [
+   "zdrowie",
+   "czynsz",
+   "śmieci",
+   "rozwiązanie"
+  ],
+  "answer": 0,
+  "why": "„salud” to po polsku „zdrowie”."
+ },
+ {
+  "id": "es-b1-068",
+  "q": "Jak powiedzieć po hiszpańsku „pamiętać”?",
+  "options": [
+   "recordar",
+   "tienda",
+   "gobierno",
+   "alquiler"
+  ],
+  "answer": 0,
+  "why": "„pamiętać” to „recordar”."
+ },
+ {
+  "id": "es-b1-069",
+  "q": "Co znaczy „policía”?",
+  "options": [
+   "policjant",
+   "dzieciństwo",
+   "przygoda",
+   "spotkanie"
+  ],
+  "answer": 0,
+  "why": "„policía” to po polsku „policjant”."
+ },
+ {
+  "id": "es-b1-070",
+  "q": "Jak powiedzieć po hiszpańsku „wiedza”?",
+  "options": [
+   "conocimiento",
+   "amistad",
+   "sitio web",
+   "recordar"
+  ],
+  "answer": 0,
+  "why": "„wiedza” to „conocimiento”."
+ },
+ {
+  "id": "es-b1-071",
+  "q": "Co znaczy „preocuparse”?",
+  "options": [
+   "martwić się",
+   "skutek",
+   "wybór",
+   "marzenie"
+  ],
+  "answer": 0,
+  "why": "„preocuparse” to po polsku „martwić się”."
+ },
+ {
+  "id": "es-b1-072",
+  "q": "Jak powiedzieć po hiszpańsku „święto”?",
+  "options": [
+   "fiesta",
+   "distancia",
+   "miedo",
+   "recordar"
+  ],
+  "answer": 0,
+  "why": "„święto” to „fiesta”."
+ },
+ {
+  "id": "es-b1-073",
+  "q": "Co znaczy „carrera”?",
+  "options": [
+   "kariera",
+   "przyjaźń",
+   "zwyczaj",
+   "decyzja"
+  ],
+  "answer": 0,
+  "why": "„carrera” to po polsku „kariera”."
+ },
+ {
+  "id": "es-b1-074",
+  "q": "Jak powiedzieć po hiszpańsku „ocena”?",
+  "options": [
+   "nota",
+   "costa",
+   "enfado",
+   "entrevista"
+  ],
+  "answer": 0,
+  "why": "„ocena” to „nota”."
+ },
+ {
+  "id": "es-b1-075",
+  "q": "Co znaczy „dispositivo”?",
+  "options": [
+   "urządzenie",
+   "strona internetowa",
+   "wynająć",
+   "marzenie"
+  ],
+  "answer": 0,
+  "why": "„dispositivo” to po polsku „urządzenie”."
+ },
+ {
+  "id": "es-b1-076",
+  "q": "Jak powiedzieć po hiszpańsku „odwołać”?",
+  "options": [
+   "cancelar",
+   "fiebre",
+   "consejo",
+   "contrato"
+  ],
+  "answer": 0,
+  "why": "„odwołać” to „cancelar”."
+ }
+]

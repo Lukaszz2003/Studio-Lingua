@@ -1,0 +1,914 @@
+[
+ {
+  "id": "it-c2-001",
+  "q": "Quand’anche lo ___, non cambierei idea.",
+  "options": [
+   "sapessi",
+   "so",
+   "saprò",
+   "sapevo"
+  ],
+  "answer": 0,
+  "why": "„Quand’anche” + congiuntivo imperfetto."
+ },
+ {
+  "id": "it-c2-002",
+  "q": "“Avere le mani bucate” significa:",
+  "options": [
+   "być rozrzutnym",
+   "być niezdarnym",
+   "być chorym",
+   "być skąpym"
+  ],
+  "answer": 0,
+  "why": "Idiom o wydawaniu pieniędzy."
+ },
+ {
+  "id": "it-c2-003",
+  "q": "Dante ___ a Firenze nel 1265.",
+  "options": [
+   "nacque",
+   "nasceva",
+   "nascerebbe",
+   "nascesse"
+  ],
+  "answer": 0,
+  "why": "Passato remoto."
+ },
+ {
+  "id": "it-c2-004",
+  "q": "Il ministro ___ dimesso, secondo alcune fonti.",
+  "options": [
+   "si sarebbe",
+   "si fosse",
+   "si sia stato",
+   "sarebbe stato"
+  ],
+  "answer": 0,
+  "why": "Condizionale: informacja niepotwierdzona."
+ },
+ {
+  "id": "it-c2-005",
+  "q": "___ che sia, non mi interessa.",
+  "options": [
+   "Comunque",
+   "Dovunque",
+   "Quantunque",
+   "Chiunque sia mai"
+  ],
+  "answer": 0,
+  "why": "„Comunque sia”: tak czy owak."
+ },
+ {
+  "id": "it-c2-006",
+  "q": "“Menare il can per l’aia” significa:",
+  "options": [
+   "owijać w bawełnę",
+   "wyprowadzać psa",
+   "pracować w polu",
+   "kłócić się"
+  ],
+  "answer": 0,
+  "why": "Idiom o zwlekaniu."
+ },
+ {
+  "id": "it-c2-007",
+  "q": "Passato remoto di “cuocere” (io):",
+  "options": [
+   "cossi",
+   "cuocei",
+   "cuocetti",
+   "cotto"
+  ],
+  "answer": 0,
+  "why": "Forma nieregularna."
+ },
+ {
+  "id": "it-c2-008",
+  "q": "Gliene ho dette di tutti i ___.",
+  "options": [
+   "colori",
+   "modi",
+   "tipi di",
+   "toni di"
+  ],
+  "answer": 0,
+  "why": "Idiom: nagadać komuś."
+ },
+ {
+  "id": "it-c2-009",
+  "q": "“Fare orecchie da mercante” to:",
+  "options": [
+   "udawać, że się nie słyszy",
+   "dobrze handlować",
+   "podsłuchiwać",
+   "chwalić się"
+  ],
+  "answer": 0,
+  "why": "Idiom o ignorowaniu."
+ },
+ {
+  "id": "it-c2-010",
+  "q": "Il suo discorso non fa una ___.",
+  "options": [
+   "grinza",
+   "piega di meno",
+   "riga",
+   "macchia di"
+  ],
+  "answer": 0,
+  "why": "„Non fare una grinza”: być bez zarzutu."
+ },
+ {
+  "id": "it-c2-011",
+  "q": "“Ancorché” significa:",
+  "options": [
+   "chociaż",
+   "ponieważ",
+   "zanim",
+   "żeby"
+  ],
+  "answer": 0,
+  "why": "Spójnik literacki."
+ },
+ {
+  "id": "it-c2-012",
+  "q": "Qualora ___ problemi, chiamateci.",
+  "options": [
+   "sorgessero",
+   "sorgono",
+   "sorgeranno",
+   "sorsero"
+  ],
+  "answer": 0,
+  "why": "„Qualora” + congiuntivo."
+ },
+ {
+  "id": "it-c2-013",
+  "q": "“Prendere lucciole per lanterne” to:",
+  "options": [
+   "grubo się pomylić",
+   "oświetlać drogę",
+   "łapać owady",
+   "marzyć"
+  ],
+  "answer": 0,
+  "why": "Idiom o pomyłce."
+ },
+ {
+  "id": "it-c2-014",
+  "q": "Plurale di “il braccio” (del corpo):",
+  "options": [
+   "le braccia",
+   "i bracci",
+   "le braccie",
+   "i braccia"
+  ],
+  "answer": 0,
+  "why": "Rodzaj zmienia się w liczbie mnogiej."
+ },
+ {
+  "id": "it-c2-015",
+  "q": "“Nondimeno” significa:",
+  "options": [
+   "niemniej jednak",
+   "tym bardziej",
+   "co najmniej",
+   "nie inaczej"
+  ],
+  "answer": 0,
+  "why": "Spójnik przeciwstawny."
+ },
+ {
+  "id": "it-c2-016",
+  "q": "Non ha mosso un ___ per aiutarmi.",
+  "options": [
+   "dito",
+   "piede",
+   "capello",
+   "braccio"
+  ],
+  "answer": 0,
+  "why": "Nie kiwnąć palcem."
+ },
+ {
+  "id": "it-c2-017",
+  "q": "“Essere in vena” significa:",
+  "options": [
+   "mieć nastrój",
+   "być chorym",
+   "być próżnym",
+   "być zmęczonym"
+  ],
+  "answer": 0,
+  "why": "Idiom o dyspozycji."
+ },
+ {
+  "id": "it-c2-018",
+  "q": "Sia detto ___ inciso, hai ragione.",
+  "options": [
+   "per",
+   "di",
+   "a",
+   "con"
+  ],
+  "answer": 0,
+  "why": "„Per inciso”: nawiasem mówiąc."
+ },
+ {
+  "id": "it-c2-019",
+  "q": "“Ergo” significa:",
+  "options": [
+   "zatem",
+   "jednak",
+   "mimo to",
+   "zanim"
+  ],
+  "answer": 0,
+  "why": "Wniosek."
+ },
+ {
+  "id": "it-c2-020",
+  "q": "“Tirare le cuoia” significa:",
+  "options": [
+   "umrzeć",
+   "garbować skórę",
+   "ciężko pracować",
+   "kłamać"
+  ],
+  "answer": 0,
+  "why": "Potoczny eufemizm."
+ },
+ {
+  "id": "it-c2-021",
+  "q": "A ___ di logica, è impossibile.",
+  "options": [
+   "rigor",
+   "forza",
+   "regola di",
+   "norma di"
+  ],
+  "answer": 0,
+  "why": "„A rigor di logica”."
+ },
+ {
+  "id": "it-c2-022",
+  "q": "“Sbarcare il lunario” to:",
+  "options": [
+   "wiązać koniec z końcem",
+   "lecieć na Księżyc",
+   "schodzić ze statku",
+   "czytać horoskop"
+  ],
+  "answer": 0,
+  "why": "Idiom o biedzie."
+ },
+ {
+  "id": "it-c2-023",
+  "q": "Il participio passato di “redigere”:",
+  "options": [
+   "redatto",
+   "redigato",
+   "redetto",
+   "redigiuto"
+  ],
+  "answer": 0,
+  "why": "Forma nieregularna."
+ },
+ {
+  "id": "it-c2-024",
+  "q": "“Alla stregua di” significa:",
+  "options": [
+   "na równi z",
+   "z powodu",
+   "wbrew",
+   "obok"
+  ],
+  "answer": 0,
+  "why": "Porównanie."
+ },
+ {
+  "id": "it-c2-025",
+  "q": "Co znaczy „permeare”?",
+  "options": [
+   "przeniknąć",
+   "jawny",
+   "przepych",
+   "sedno"
+  ],
+  "answer": 0,
+  "why": "„permeare” to po polsku „przeniknąć”."
+ },
+ {
+  "id": "it-c2-026",
+  "q": "Jak powiedzieć po włosku „skrupulatny”?",
+  "options": [
+   "meticoloso",
+   "trascurabile",
+   "modestia",
+   "obsoleto"
+  ],
+  "answer": 0,
+  "why": "„skrupulatny” to „meticoloso”."
+ },
+ {
+  "id": "it-c2-027",
+  "q": "Co znaczy „raffinato”?",
+  "options": [
+   "wyrafinowany",
+   "uległy",
+   "jawny",
+   "skromność"
+  ],
+  "answer": 0,
+  "why": "„raffinato” to po polsku „wyrafinowany”."
+ },
+ {
+  "id": "it-c2-028",
+  "q": "Jak powiedzieć po włosku „przepych”?",
+  "options": [
+   "sfarzo",
+   "lusingare",
+   "incrollabile",
+   "suscitare"
+  ],
+  "answer": 0,
+  "why": "„przepych” to „sfarzo”."
+ },
+ {
+  "id": "it-c2-029",
+  "q": "Co znaczy „revocare”?",
+  "options": [
+   "unieważnić",
+   "tęsknota",
+   "popierać",
+   "porywczy"
+  ],
+  "answer": 0,
+  "why": "„revocare” to po polsku „unieważnić”."
+ },
+ {
+  "id": "it-c2-030",
+  "q": "Jak powiedzieć po włosku „skromność”?",
+  "options": [
+   "modestia",
+   "sperperare",
+   "raffinato",
+   "riluttanza"
+  ],
+  "answer": 0,
+  "why": "„skromność” to „modestia”."
+ },
+ {
+  "id": "it-c2-031",
+  "q": "Co znaczy „riluttanza”?",
+  "options": [
+   "niechęć",
+   "zniechęcić",
+   "uchylać się",
+   "tęsknota"
+  ],
+  "answer": 0,
+  "why": "„riluttanza” to po polsku „niechęć”."
+ },
+ {
+  "id": "it-c2-032",
+  "q": "Jak powiedzieć po włosku „nieuchronny”?",
+  "options": [
+   "inevitabile",
+   "concisione",
+   "serendipità",
+   "esacerbare"
+  ],
+  "answer": 0,
+  "why": "„nieuchronny” to „inevitabile”."
+ },
+ {
+  "id": "it-c2-033",
+  "q": "Co znaczy „negare”?",
+  "options": [
+   "zaprzeczać",
+   "schlebiać",
+   "zapał",
+   "unieważnić"
+  ],
+  "answer": 0,
+  "why": "„negare” to po polsku „zaprzeczać”."
+ },
+ {
+  "id": "it-c2-034",
+  "q": "Jak powiedzieć po włosku „niezrównany”?",
+  "options": [
+   "impareggiabile",
+   "pernicioso",
+   "sfarzo",
+   "palese"
+  ],
+  "answer": 0,
+  "why": "„niezrównany” to „impareggiabile”."
+ },
+ {
+  "id": "it-c2-035",
+  "q": "Co znaczy „ammaliare”?",
+  "options": [
+   "mamić",
+   "przenikliwość",
+   "sporadyczny",
+   "zawiły"
+  ],
+  "answer": 0,
+  "why": "„ammaliare” to po polsku „mamić”."
+ },
+ {
+  "id": "it-c2-036",
+  "q": "Jak powiedzieć po włosku „potępić”?",
+  "options": [
+   "condannare",
+   "altezzoso",
+   "nebuloso",
+   "astuto"
+  ],
+  "answer": 0,
+  "why": "„potępić” to „condannare”."
+ },
+ {
+  "id": "it-c2-037",
+  "q": "Co znaczy „sradicare”?",
+  "options": [
+   "wyplenić",
+   "wielomówność",
+   "uchylać się",
+   "niezrównany"
+  ],
+  "answer": 0,
+  "why": "„sradicare” to po polsku „wyplenić”."
+ },
+ {
+  "id": "it-c2-038",
+  "q": "Jak powiedzieć po włosku „złagodzić karę”?",
+  "options": [
+   "commutare",
+   "sfrontatezza",
+   "concisione",
+   "meticoloso"
+  ],
+  "answer": 0,
+  "why": "„złagodzić karę” to „commutare”."
+ },
+ {
+  "id": "it-c2-039",
+  "q": "Co znaczy „dilungarsi”?",
+  "options": [
+   "rozwodzić się",
+   "oziębłość",
+   "skrupulatny",
+   "jawny"
+  ],
+  "answer": 0,
+  "why": "„dilungarsi” to po polsku „rozwodzić się”."
+ },
+ {
+  "id": "it-c2-040",
+  "q": "Jak powiedzieć po włosku „gadatliwy”?",
+  "options": [
+   "loquace",
+   "intransigente",
+   "incrollabile",
+   "tramare"
+  ],
+  "answer": 0,
+  "why": "„gadatliwy” to „loquace”."
+ },
+ {
+  "id": "it-c2-041",
+  "q": "Co znaczy „pernicioso”?",
+  "options": [
+   "zgubny",
+   "pobłażliwość",
+   "zbawienny",
+   "wyrafinowany"
+  ],
+  "answer": 0,
+  "why": "„pernicioso” to po polsku „zgubny”."
+ },
+ {
+  "id": "it-c2-042",
+  "q": "Jak powiedzieć po włosku „przestarzały”?",
+  "options": [
+   "obsoleto",
+   "modestia",
+   "schizzinoso",
+   "negare"
+  ],
+  "answer": 0,
+  "why": "„przestarzały” to „obsoleto”."
+ },
+ {
+  "id": "it-c2-043",
+  "q": "Co znaczy „esaltare”?",
+  "options": [
+   "wychwalać",
+   "knuć",
+   "zaprzeczać",
+   "wyplenić"
+  ],
+  "answer": 0,
+  "why": "„esaltare” to po polsku „wychwalać”."
+ },
+ {
+  "id": "it-c2-044",
+  "q": "Jak powiedzieć po włosku „sporadyczny”?",
+  "options": [
+   "sporadico",
+   "appoggiare",
+   "lusingare",
+   "indigenza"
+  ],
+  "answer": 0,
+  "why": "„sporadyczny” to „sporadico”."
+ },
+ {
+  "id": "it-c2-045",
+  "q": "Co znaczy „testardaggine”?",
+  "options": [
+   "upór",
+   "popierać",
+   "uległy",
+   "ulotny"
+  ],
+  "answer": 0,
+  "why": "„testardaggine” to po polsku „upór”."
+ },
+ {
+  "id": "it-c2-046",
+  "q": "Jak powiedzieć po włosku „zbawienny”?",
+  "options": [
+   "salutare",
+   "sottomesso",
+   "loquace",
+   "tramare"
+  ],
+  "answer": 0,
+  "why": "„zbawienny” to „salutare”."
+ },
+ {
+  "id": "it-c2-047",
+  "q": "Co znaczy „dissuadere”?",
+  "options": [
+   "zniechęcić",
+   "porywczy",
+   "ulotny",
+   "mrzonka"
+  ],
+  "answer": 0,
+  "why": "„dissuadere” to po polsku „zniechęcić”."
+ },
+ {
+  "id": "it-c2-048",
+  "q": "Jak powiedzieć po włosku „dorozumiany”?",
+  "options": [
+   "tacito",
+   "sventare",
+   "inevitabile",
+   "altezzoso"
+  ],
+  "answer": 0,
+  "why": "„dorozumiany” to „tacito”."
+ },
+ {
+  "id": "it-c2-049",
+  "q": "Co znaczy „calunnia”?",
+  "options": [
+   "oszczerstwo",
+   "zaduma",
+   "oczerniać",
+   "wzniecić"
+  ],
+  "answer": 0,
+  "why": "„calunnia” to po polsku „oszczerstwo”."
+ },
+ {
+  "id": "it-c2-050",
+  "q": "Jak powiedzieć po włosku „pogarszać”?",
+  "options": [
+   "esacerbare",
+   "ingenuo",
+   "revocare",
+   "perspicace"
+  ],
+  "answer": 0,
+  "why": "„pogarszać” to „esacerbare”."
+ },
+ {
+  "id": "it-c2-051",
+  "q": "Co znaczy „benevolenza”?",
+  "options": [
+   "życzliwość",
+   "zapał",
+   "ulotny",
+   "dorozumiany"
+  ],
+  "answer": 0,
+  "why": "„benevolenza” to po polsku „życzliwość”."
+ },
+ {
+  "id": "it-c2-052",
+  "q": "Jak powiedzieć po włosku „zaduma”?",
+  "options": [
+   "fantasticheria",
+   "impareggiabile",
+   "riluttanza",
+   "condannare"
+  ],
+  "answer": 0,
+  "why": "„zaduma” to „fantasticheria”."
+ },
+ {
+  "id": "it-c2-053",
+  "q": "Co znaczy „effimero”?",
+  "options": [
+   "ulotny",
+   "tęsknota",
+   "zawiły",
+   "nieuchronny"
+  ],
+  "answer": 0,
+  "why": "„effimero” to po polsku „ulotny”."
+ },
+ {
+  "id": "it-c2-054",
+  "q": "Jak powiedzieć po włosku „pochlebstwo”?",
+  "options": [
+   "adulazione",
+   "denigrare",
+   "palese",
+   "acume"
+  ],
+  "answer": 0,
+  "why": "„pochlebstwo” to „adulazione”."
+ },
+ {
+  "id": "it-c2-055",
+  "q": "Co znaczy „sprecone”?",
+  "options": [
+   "rozrzutny",
+   "gromadzić",
+   "uchylać się",
+   "biegłość"
+  ],
+  "answer": 0,
+  "why": "„sprecone” to po polsku „rozrzutny”."
+ },
+ {
+  "id": "it-c2-056",
+  "q": "Jak powiedzieć po włosku „sedno”?",
+  "options": [
+   "nocciolo",
+   "dissuadere",
+   "intransigente",
+   "chimera"
+  ],
+  "answer": 0,
+  "why": "„sedno” to „nocciolo”."
+ },
+ {
+  "id": "it-c2-057",
+  "q": "Co znaczy „perspicace”?",
+  "options": [
+   "przenikliwy",
+   "roztrwonić",
+   "dorozumiany",
+   "zaprzeczać"
+  ],
+  "answer": 0,
+  "why": "„perspicace” to po polsku „przenikliwy”."
+ },
+ {
+  "id": "it-c2-058",
+  "q": "Jak powiedzieć po włosku „niedostatek”?",
+  "options": [
+   "indigenza",
+   "trascurabile",
+   "onnipresente",
+   "fantasticheria"
+  ],
+  "answer": 0,
+  "why": "„niedostatek” to „indigenza”."
+ },
+ {
+  "id": "it-c2-059",
+  "q": "Co znaczy „nebuloso”?",
+  "options": [
+   "mglisty",
+   "pobłażliwość",
+   "udaremnić",
+   "tęsknota"
+  ],
+  "answer": 0,
+  "why": "„nebuloso” to po polsku „mglisty”."
+ },
+ {
+  "id": "it-c2-060",
+  "q": "Jak powiedzieć po włosku „nieomylny”?",
+  "options": [
+   "infallibile",
+   "impareggiabile",
+   "denigrare",
+   "chimera"
+  ],
+  "answer": 0,
+  "why": "„nieomylny” to „infallibile”."
+ },
+ {
+  "id": "it-c2-061",
+  "q": "Co znaczy „sotterfugio”?",
+  "options": [
+   "krętactwo",
+   "ulotny",
+   "nieprzejednany",
+   "uległy"
+  ],
+  "answer": 0,
+  "why": "„sotterfugio” to po polsku „krętactwo”."
+ },
+ {
+  "id": "it-c2-062",
+  "q": "Jak powiedzieć po włosku „uchylać się”?",
+  "options": [
+   "sottrarsi",
+   "loquace",
+   "negare",
+   "impetuoso"
+  ],
+  "answer": 0,
+  "why": "„uchylać się” to „sottrarsi”."
+ },
+ {
+  "id": "it-c2-063",
+  "q": "Co znaczy „fervore”?",
+  "options": [
+   "zapał",
+   "mglisty",
+   "wyplenić",
+   "mamić"
+  ],
+  "answer": 0,
+  "why": "„fervore” to po polsku „zapał”."
+ },
+ {
+  "id": "it-c2-064",
+  "q": "Jak powiedzieć po włosku „oziębłość”?",
+  "options": [
+   "distacco",
+   "sradicare",
+   "sprecone",
+   "appoggiare"
+  ],
+  "answer": 0,
+  "why": "„oziębłość” to „distacco”."
+ },
+ {
+  "id": "it-c2-065",
+  "q": "Co znaczy „accumulare”?",
+  "options": [
+   "gromadzić",
+   "niestrudzony",
+   "zniechęcić",
+   "kwestionować"
+  ],
+  "answer": 0,
+  "why": "„accumulare” to po polsku „gromadzić”."
+ },
+ {
+  "id": "it-c2-066",
+  "q": "Jak powiedzieć po włosku „obłuda”?",
+  "options": [
+   "ipocrisia",
+   "serendipità",
+   "inevitabile",
+   "impugnare"
+  ],
+  "answer": 0,
+  "why": "„obłuda” to „ipocrisia”."
+ },
+ {
+  "id": "it-c2-067",
+  "q": "Co znaczy „tramare”?",
+  "options": [
+   "knuć",
+   "niechęć",
+   "przypadek szczęśliwy",
+   "pogarszać"
+  ],
+  "answer": 0,
+  "why": "„tramare” to po polsku „knuć”."
+ },
+ {
+  "id": "it-c2-068",
+  "q": "Jak powiedzieć po włosku „zgiełk”?",
+  "options": [
+   "baccano",
+   "sperperare",
+   "caustico",
+   "instancabile"
+  ],
+  "answer": 0,
+  "why": "„zgiełk” to „baccano”."
+ },
+ {
+  "id": "it-c2-069",
+  "q": "Co znaczy „appoggiare”?",
+  "options": [
+   "popierać",
+   "wyniosły",
+   "pobłażliwość",
+   "knuć"
+  ],
+  "answer": 0,
+  "why": "„appoggiare” to po polsku „popierać”."
+ },
+ {
+  "id": "it-c2-070",
+  "q": "Jak powiedzieć po włosku „biegłość”?",
+  "options": [
+   "padronanza",
+   "nebuloso",
+   "denigrare",
+   "benevolenza"
+  ],
+  "answer": 0,
+  "why": "„biegłość” to „padronanza”."
+ },
+ {
+  "id": "it-c2-071",
+  "q": "Co znaczy „indulgenza”?",
+  "options": [
+   "pobłażliwość",
+   "biegłość",
+   "knuć",
+   "ubolewać"
+  ],
+  "answer": 0,
+  "why": "„indulgenza” to po polsku „pobłażliwość”."
+ },
+ {
+  "id": "it-c2-072",
+  "q": "Jak powiedzieć po włosku „wszechobecny”?",
+  "options": [
+   "onnipresente",
+   "adulazione",
+   "ammaliare",
+   "sprecone"
+  ],
+  "answer": 0,
+  "why": "„wszechobecny” to „onnipresente”."
+ },
+ {
+  "id": "it-c2-073",
+  "q": "Co znaczy „schizzinoso”?",
+  "options": [
+   "wybredny",
+   "schlebiać",
+   "niezłomny",
+   "zaprzeczać"
+  ],
+  "answer": 0,
+  "why": "„schizzinoso” to po polsku „wybredny”."
+ },
+ {
+  "id": "it-c2-074",
+  "q": "Jak powiedzieć po włosku „znikomy”?",
+  "options": [
+   "trascurabile",
+   "suscitare",
+   "baccano",
+   "chimera"
+  ],
+  "answer": 0,
+  "why": "„znikomy” to „trascurabile”."
+ },
+ {
+  "id": "it-c2-075",
+  "q": "Co znaczy „sottomesso”?",
+  "options": [
+   "uległy",
+   "kwestionować",
+   "przeniknąć",
+   "pochlebstwo"
+  ],
+  "answer": 0,
+  "why": "„sottomesso” to po polsku „uległy”."
+ },
+ {
+  "id": "it-c2-076",
+  "q": "Jak powiedzieć po włosku „zwięzłość”?",
+  "options": [
+   "concisione",
+   "nebuloso",
+   "nostalgia",
+   "meticoloso"
+  ],
+  "answer": 0,
+  "why": "„zwięzłość” to „concisione”."
+ }
+]
