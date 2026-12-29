@@ -172,6 +172,7 @@ h2{margin:6px 0 12px}.help{font-size:.9rem;padding:10px 14px;margin-bottom:14px}
 /* telefon: kafelki ćwiczeń po dwa w rzędzie */
 @media(max-width:600px){#cwiczenia .tiles{grid-template-columns:1fr 1fr;gap:12px}#cwiczenia .type{padding:16px 8px;min-width:0}#cwiczenia .ico svg{width:56px;height:56px}#cwiczenia .type span{font-size:.8rem;line-height:1.4}}
 
-/* bez animacji przesuwających sekcje: na telefonach dotyk mógł trafiać obok kafelka */
-main>section,main>.map{animation:none!important;transform:none!important}
-@media(pointer:coarse){main *:has(>.type),.type{animation:none!important}button:hover:enabled,.type:hover{transform:none!important}}
+
+/* przybijanie bez dużego powiększenia: skala 2 rozszerzała stronę na telefonie */
+@keyframes thud{from{opacity:0;transform:scale(1.08) rotate(6deg)}80%{opacity:1;transform:scale(.97)}}
+.cards{overflow:clip;overflow-clip-margin:12px}
