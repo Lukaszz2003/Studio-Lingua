@@ -438,22 +438,35 @@ function question() {
     let tries = 0;
     let words = shuffle(right.split(' ')); if (words.join(' ') === right) words.reverse();
     pool.append(...words.map(w => { const b = btn(w, () => { if (!answered) (b.parentNode === pool ? line : pool).append(b); }, 'word'); b.lang = lang; return b; }));
-    body = [line, pool, check, note];
+    body = [line, pool, check, btn('Pokaż odpowiedź', () => { if (!answered) { check.disabled = true; finish(false); } }), note];
   } else if (q.type === 'type') {
     const input = el('input', { ariaLabel: 'Twoja odpowiedź', placeholder: 'Wpisz tłumaczenie', autocomplete: 'off', spellcheck: false });
-    const check = () => { if (answered || !input.value.trim()) return; input.readOnly = true; said = right.split('/').find(o => correct({ ...q, options: [o] }, input.value)) || said; finish(correct(q, input.value)); };
+    let tries = 0;
+    const check = () => {
+      if (answered || !input.value.trim()) return;
+      if (correct(q, input.value)) { input.readOnly = true; said = right.split('/').find(o => correct({ ...q, options: [o] }, input.value)) || said; return finish(!tries, tries ? `Udało się z podpowiedzią. Poprawna pisownia: ${said}.` : ''); }
+      const word = right.split('/')[0];
+      if (++tries === 3) { input.readOnly = true; return finish(false); }
+      note.textContent = tries === 1 ? `Jeszcze nie. Podpowiedź: zaczyna się na „${word[0]}”, liter: ${word.replace(/[^\p{L}]/gu, '').length}.` : `Jeszcze nie. Początek odpowiedzi: „${word.slice(0, Math.max(2, Math.ceil(word.length / 2)))}…”`;
+      input.select();
+    };
     input.onkeydown = e => { if (e.key === 'Enter' && !answered) { e.preventDefault(); e.stopPropagation(); check(); } };
     setTimeout(() => input.focus(), 150);
-    body = [input, btn('Sprawdź', check, 'primary')];
+    body = [input, btn('Sprawdź', check, 'primary'), btn('Pokaż odpowiedź', () => { if (!answered) { input.readOnly = true; finish(false); } }), note];
   } else {
     const answers = shuffle(q.options.map((t, n) => ({ t, ok: n === q.answer })));
+    let tries = 0;
+    const hint = text('p', '', 'hint'); hint.role = 'status';
+    const answer = q.options[q.answer], safe = q.why.split(answer).length > 1 && answer.length > 1 ? q.why.split(answer).join('…') : q.why.replace(new RegExp(`(?<!\\p{L})${answer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?!\\p{L})`, 'giu'), '…');
+    const reveal = () => opts.forEach((b, m) => { b.ariaDisabled = true; if (answers[m].ok) b.classList.add('good'); });
     const opts = answers.map((a, n) => btn(`${n + 1}  ${a.t}`, e => {
-      if (answered) return;
-      opts.forEach((b, m) => { b.ariaDisabled = true; if (answers[m].ok) b.classList.add('good'); });
-      if (!a.ok) e.currentTarget.classList.add('bad');
-      finish(a.ok);
+      if (answered || e.currentTarget.disabled) return;
+      if (a.ok) { reveal(); hint.textContent = ''; return finish(!tries, tries ? `Udało się z podpowiedzią. ${q.why}` : ''); }
+      e.currentTarget.classList.add('bad'); e.currentTarget.disabled = true;
+      if (++tries === 3) { reveal(); hint.textContent = ''; return finish(false); }
+      hint.textContent = tries === 1 ? `Jeszcze nie. Podpowiedź: ${safe}` : 'Jeszcze nie. Zostały dwie odpowiedzi, przeczytaj zdanie jeszcze raz.';
     }, 'option'));
-    body = [btn('Posłuchaj', () => speak(q.q, lang)), btn('Przetłumacz', async () => { note.textContent = 'Tłumaczę…'; note.textContent = await translate(q.q, lang); }), note, ...opts];
+    body = [btn('Posłuchaj', () => speak(q.q, lang)), btn('Przetłumacz', async () => { note.textContent = 'Tłumaczę…'; note.textContent = await translate(q.q, lang); }), note, ...opts, hint, btn('Pokaż odpowiedź', () => { if (!answered) { reveal(); hint.textContent = ''; finish(false); } })];
   }
   keep(i);
   view(banner(), bar, meta, el('h2', { textContent: title, lang: q.type ? 'pl' : lang }), ...body, feedback);

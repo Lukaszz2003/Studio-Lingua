@@ -176,3 +176,6 @@ h2{margin:6px 0 12px}.help{font-size:.9rem;padding:10px 14px;margin-bottom:14px}
 /* przybijanie bez dużego powiększenia: skala 2 rozszerzała stronę na telefonie */
 @keyframes thud{from{opacity:0;transform:scale(1.08) rotate(6deg)}80%{opacity:1;transform:scale(.97)}}
 .cards{overflow:clip;overflow-clip-margin:12px}
+
+/* podpowiedzi */
+.hint:not(:empty){background:var(--card);border-left:5px solid #d99a1c;border-radius:12px;padding:12px 18px}
