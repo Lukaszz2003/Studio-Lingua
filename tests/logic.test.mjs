@@ -38,3 +38,11 @@ test('rozsypanka przyjmuje dopuszczalne szyki', () => {
   assert.ok(correct(q, 'Yesterday he bought a car'));
   assert.ok(!correct(q, 'He yesterday bought a car'));
 });
+test('powtórki: błąd wraca później, opanowane po trzech udanych', async () => {
+  const { dueIds, day } = await import('../storage.js');
+  record('r', 'a', false);
+  assert.deepEqual(dueIds('r'), []);
+  const set = () => { const p = progress('r'); p.due.a.on = day(); store['sl:r'] = JSON.stringify(p); };
+  for (let i = 0; i < 3; i++) { set(); assert.deepEqual(dueIds('r'), ['a']); record('r', 'a', true); }
+  assert.ok(progress('r').mastered.includes('a'));
+});

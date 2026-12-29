@@ -179,3 +179,8 @@ h2{margin:6px 0 12px}.help{font-size:.9rem;padding:10px 14px;margin-bottom:14px}
 
 /* podpowiedzi */
 .hint:not(:empty){background:var(--card);border-left:5px solid #d99a1c;border-radius:12px;padding:12px 18px}
+
+/* paszport i dolny pasek */
+.visa.mini{width:130px;height:130px;border-width:4px}.visa.mini strong{font-size:1.15rem}.visa.mini small{font-size:.7rem}
+.bottombar{display:none}
+@media(max-width:600px){body:not(.locked) .bottombar{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;position:fixed;inset:auto 0 0;z-index:15;padding:6px 6px calc(6px + env(safe-area-inset-bottom));background:var(--card);border-top:2px dashed var(--line)}.bottombar button{border:0;background:none;padding:6px 0;font-size:.85rem}body:not(.locked){padding-bottom:70px}}
