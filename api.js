@@ -25,7 +25,10 @@ export function speak(text, lang, rate = 0.85) {
   const voices = speechSynthesis.getVoices().filter(v => v.lang.startsWith(lang));
   const voice = voices.find(v => /natural|online|google/i.test(v.name)) || voices.find(v => v.lang === tag) || voices[0];
   u.lang = voice?.lang || tag; if (voice) u.voice = voice; u.rate = rate;
-  speechSynthesis.cancel(); setTimeout(() => speechSynthesis.speak(u), 150);
+  speechSynthesis.cancel();
+  // cicha rozgrzewka, żeby nie ginęła pierwsza sylaba
+  const warm = new SpeechSynthesisUtterance('a'); warm.volume = 0; warm.lang = u.lang;
+  setTimeout(() => { speechSynthesis.speak(warm); speechSynthesis.speak(u); }, 200);
 }
 const clean = t => t.toLowerCase().replace(/[.,!?¿¡]/g, '').replace(/’/g, "'").replace(/\s+/g, ' ').trim();
 const bare = t => clean(t).replace(/^(the |a |an |il |lo |la |el |un |una |uno |l')/, '');

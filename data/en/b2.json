@@ -365,7 +365,7 @@
   "options": [
    "gospodarka",
    "wolność",
-   "wada",
+   "wada, minus",
    "ostrzegać"
   ],
   "answer": 0,
@@ -484,7 +484,7 @@
   "q": "Co znaczy „proof”?",
   "options": [
    "dowód",
-   "wada",
+   "wada, minus",
    "dumny",
    "wymaganie"
   ],
@@ -579,7 +579,7 @@
   "id": "en-b2-049",
   "q": "Co znaczy „disadvantage”?",
   "options": [
-   "wada",
+   "wada, minus",
    "inwestycja",
    "strata",
    "wydatki"
@@ -604,7 +604,7 @@
   "q": "Co znaczy „admit”?",
   "options": [
    "przyznać",
-   "wada",
+   "wada, minus",
    "wymaganie",
    "doświadczenie naukowe"
   ],
@@ -774,7 +774,7 @@
    "leniwy",
    "zazdrosny",
    "zapobiegać",
-   "wada"
+   "wada, minus"
   ],
   "answer": 0,
   "why": "„lazy” to po polsku „leniwy”."

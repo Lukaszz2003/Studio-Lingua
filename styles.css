@@ -187,3 +187,5 @@ h2{margin:6px 0 12px}.help{font-size:.9rem;padding:10px 14px;margin-bottom:14px}
 
 /* czytanie */
 .story{background:var(--card);border-radius:18px;padding:24px 28px;font-size:1.15rem;line-height:1.9;box-shadow:0 10px 28px #0002;margin-bottom:12px}.panel .option{display:block;width:100%;text-align:left;margin:10px 0}.panel .option.good{border:2px solid var(--ok);background:color-mix(in srgb,var(--ok) 22%,var(--card))}.panel .option.bad{border:2px solid var(--red)}
+
+.line .word{touch-action:none;cursor:grab}.hinted{padding-top:8px}.hinted:before{content:"Z PODPOWIEDZIĄ";display:inline-block;border:4px double #a06a00;color:#a06a00;padding:2px 14px;font-weight:700;rotate:-5deg}

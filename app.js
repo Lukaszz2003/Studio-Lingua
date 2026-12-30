@@ -1,5 +1,5 @@
 import { read, write, shuffle, progress, pickSet, record, global, day, streak, hash, dueIds } from './storage.js';
-import { loadBank, translate, speak, correct } from './api.js';
+import { loadBank, speak, correct } from './api.js';
 const $ = s => document.querySelector(s), app = $('#app');
 const LANGS = { en: 'Angielski', it: 'Włoski', es: 'Hiszpański' }, LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 let { lang, level } = read('last', { lang: 'en', level: 'a1' }), set = null, ticket = 0, mode = 'all', game = false;
@@ -75,7 +75,7 @@ async function home() {
     c.append(art(id), text('strong', LANGS[id]), text('span', `${PLACE[id]}: opanowane ${done} z ${bank.length}, do powtórki ${weak.length}`), meter(done, bank.length));
     return c;
   });
-  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['listen', 'ear', 'Ze słuchu', 'Zapisz, co słyszysz'], ['read', 'book', 'Czytanie', 'Tekst i pytania'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik'], ['pairs', 'stamps', 'Pary', 'Połącz słowa ze znaczków'], ['cross', 'grid', 'Krzyżówka', 'Wpisz słowa w kratki'], ['bag', 'case', 'Walizka', 'Spakuj słowa na temat']]
+  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['listen', 'ear', 'Ze słuchu', 'Zapisz, co słyszysz'], ['read', 'book', 'Czytanie', 'Tekst i pytania'], ['hang', 'plane', 'Uratuj samolocik', 'Odgadnij słowo'], ['pairs', 'stamps', 'Pary', 'Połącz słowa ze znaczków'], ['cross', 'grid', 'Krzyżówka', 'Wpisz słowa w kratki'], ['bag', 'case', 'Walizka', 'Spakuj słowa na temat']]
     .map(([m, icon, name, info]) => { const c = go(m, '', 'type'); c.append(crayon(icon), text('strong', name), text('span', info)); return c; });
   const tasks = [[today >= goal, `Odpowiedz dziś na ${goal} zadań (${today}/${goal})`], [read('history', []).some(h => h.d === day()), 'Ukończ dziś jeden zestaw zadań (gry liczą się tylko do celu)'], [streak() >= 3, `Ucz się 3 dni z rzędu (${Math.min(3, streak())}/3)`]]
     .map(([ok, label]) => text('li', label, ok ? 'done' : ''));
@@ -99,7 +99,7 @@ function page(kind) {
     privacy: ['Polityka prywatności', [
     'Autor aplikacji nie zbiera na własnym serwerze imion, PIN-ów ani postępów. Zostają one w pamięci Twojej przeglądarki.',
     'Profil możesz w każdej chwili usunąć, a postępy zapisać do pliku w zakładce Profil.',
-    'Przycisk „Przetłumacz” wysyła treść pytania do usługi MyMemory. Czcionki są pobierane z Google Fonts. Stronę udostępnia GitHub Pages. Usługi te mogą otrzymywać dane techniczne, np. adres IP.',
+    'Czcionki są pobierane z Google Fonts. Stronę udostępnia GitHub Pages. Usługi te mogą otrzymywać dane techniczne, np. adres IP.',
     'Wymowa korzysta z głosów przeglądarki, które mogą działać online.',
     'Aplikacja nie używa reklam ani narzędzi analitycznych.',
     'W sprawach prywatności napisz na adres e-mail podany w stopce.']] }[kind];
@@ -230,7 +230,7 @@ async function pairs() {
   if (words.length < 4) return view(text('h2', 'Za mało słów na tym poziomie'), btn('Wróć na start', home, 'primary'));
   let open = [], found = 0, moves = 0, busy = false;
   const info = text('p', `Pary: 0 z ${words.length}. Ruchy: 0.`, 'lives'), end = box('modes');
-  const deck = shuffle(words.flatMap(q => [{ id: q.id, label: q.q.split(': ').pop() }, { id: q.id, label: q.options[0].split('/')[0], target: true }]));
+  const deck = shuffle(words.flatMap(q => [{ id: q.id, label: q.q.split(': ').pop() }, { id: q.id, label: (q.art ? q.art + (q.art.endsWith('’') ? '' : ' ') : '') + q.options[0].split('/')[0], target: true }]));
   const cards = deck.map((c, n) => {
     const b = btn('', () => {
       if (busy || b.classList.contains('up')) return;
@@ -464,6 +464,20 @@ async function start(only) {
   set = { list, i: 0, ok: 0, streak: 0, missed: [] }; question();
 }
 
+function drag(word, line) {
+  let start = null, moved = false;
+  word.onpointerdown = e => { if (word.parentNode !== line) return; start = [e.clientX, e.clientY]; moved = false; word.setPointerCapture(e.pointerId); };
+  word.onpointermove = e => {
+    if (!start || Math.hypot(e.clientX - start[0], e.clientY - start[1]) < 8) return;
+    moved = true;
+    const other = document.elementFromPoint(e.clientX, e.clientY)?.closest('.word');
+    if (!other || other === word || other.parentNode !== line) return;
+    const r = other.getBoundingClientRect(); line.insertBefore(word, e.clientX < r.left + r.width / 2 ? other : other.nextSibling); word.setPointerCapture(e.pointerId);
+  };
+  word.onpointerup = () => { start = null; };
+  word.addEventListener('click', e => { if (moved) { moved = false; e.stopImmediatePropagation(); } }, true);
+  const click = word.onclick; word.onclick = null; word.addEventListener('click', click);
+}
 function question() {
   const { list, i } = set, q = list[i], right = q.options[q.answer].split('|')[0];
   const bar = el('div', { className: 'bar', ariaLabel: `Pytanie ${i + 1} z ${list.length}` }, ...list.map((_, n) => el('b', { className: n < i ? (set.missed.includes(list[n]) ? 'bad' : 'good') : n === i ? 'now' : '' })));
@@ -474,11 +488,11 @@ function question() {
     answered = true; set.touched = true; if (!q.hang && !q.listen) record(key(), q.id, ok);
     const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + 1 });
     if (!q.hang) { const s = read('stats', { n: 0, ok: 0 }); write('stats', { n: s.n + 1, ok: s.ok + (ok ? 1 : note2 ? .5 : 0) }); }
-    feedback.className = ok ? 'won' : 'lost';
+    feedback.className = ok ? 'won' : note2 ? 'hinted' : 'lost';
     if (ok) { fly(1); set.ok++; set.streak++; } else { if (note2) set.ok += .5; set.streak = 0; set.missed.push(q); }
     keep(i + 1);
     const next = btn(i + 1 < list.length ? 'Dalej' : 'Zobacz wynik', () => { set.i++; set.i < set.list.length ? question() : summary(); }, 'primary next');
-    feedback.append(text('p', note2 || (ok ? `Dobrze. ${q.type === 'type' ? 'Poprawna pisownia: ' + right.split('/').join(', ') + '.' : q.why}` : `Nie tym razem. Poprawnie: ${right}. ${q.why}`)), ...(q.type ? [btn('Posłuchaj', () => speak(said, lang))] : []), next); next.focus();
+    feedback.append(text('p', note2 || (ok ? `Dobrze. ${q.type === 'type' ? 'Poprawna pisownia: ' + (q.art ? q.art + (q.art.endsWith('’') ? '' : ' ') : '') + right.split('/').join(', ') + '.' : q.why}` : `Nie tym razem. Poprawnie: ${right}. ${q.why}`)), ...(q.type ? [btn('Posłuchaj', () => speak(said, lang))] : []), next); next.focus();
   };
   let title = q.q, body;
   if (q.listen) {
@@ -527,9 +541,10 @@ function question() {
       if (shown >= all.length) { check.disabled = true; return finish(false); }
       note.textContent = `Jeszcze nie. Podpowiedź: ${all.slice(0, shown).join(' ')} …`; pool.append(...line.children); }, 'primary');
     let tries = 0;
-    let words = shuffle(right.split(' ')); if (words.join(' ') === right) words.reverse();
-    pool.append(...words.map(w => { const b = btn(w, () => { if (!answered) (b.parentNode === pool ? line : pool).append(b); }, 'word'); b.lang = lang; return b; }));
-    body = [line, pool, check, btn('Pokaż odpowiedź', () => { if (!answered) { check.disabled = true; finish(false); } }), note];
+    const tiles = right.split(' '); if (!/^(I|I'm|London|Rome|Madrid|Anna)$/.test(tiles[0])) tiles[0] = tiles[0].toLowerCase();
+    let words = shuffle(tiles); if (words.join(' ') === tiles.join(' ')) words.reverse();
+    pool.append(...words.map(w => { const b = btn(w, () => { if (!answered) (b.parentNode === pool ? line : pool).append(b); }, 'word'); b.lang = lang; drag(b, line); return b; }));
+    body = [line, pool, check, btn('Pokaż odpowiedź', () => { if (answered) return; if (!pool.children.length && correct(q, [...line.children].map(b => b.textContent).join(' '))) return check.click(); check.disabled = true; finish(false); }), note];
   } else if (q.type === 'type') {
     const input = el('input', { ariaLabel: 'Twoja odpowiedź', placeholder: 'Wpisz tłumaczenie', autocomplete: 'off', spellcheck: false });
     let tries = 0;
@@ -557,7 +572,9 @@ function question() {
       if (++tries === 3) { reveal(); hint.textContent = ''; return finish(false); }
       hint.textContent = tries === 1 ? `Jeszcze nie. Podpowiedź: ${safe}` : 'Jeszcze nie. Zostały dwie odpowiedzi, przeczytaj zdanie jeszcze raz.';
     }, 'option'));
-    body = [btn('Posłuchaj', () => speak(q.q, lang)), btn('Przetłumacz', async () => { note.textContent = 'Tłumaczę…'; note.textContent = await translate(q.q, lang); }), note, ...opts, hint, btn('Pokaż odpowiedź', () => { if (!answered) { reveal(); hint.textContent = ''; finish(false); } })];
+    const quoted = q.q.match(/^(?:Co znaczy|Przeciwieństwo słowa) „(.+?)”/), polish = /^(Co znaczy|Przeciwieństwo|Jak powiedzieć|Które|Która|Uzupełnij)/.test(q.q);
+    const say = quoted ? quoted[1] : polish ? '' : q.q;
+    body = [...(say ? [btn('Posłuchaj', () => speak(say, lang))] : []), ...opts, hint, btn('Pokaż odpowiedź', () => { if (!answered) { reveal(); hint.textContent = ''; finish(false); } })];
   }
   keep(i);
   view(banner(), bar, meta, el('h2', { textContent: title, lang: q.type ? 'pl' : lang }), ...body, feedback);
