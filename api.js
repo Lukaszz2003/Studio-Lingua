@@ -18,13 +18,13 @@ export async function translate(text, lang) {
   } catch { return 'Tłumaczenie jest teraz niedostępne.'; }
 }
 globalThis.speechSynthesis?.getVoices();
-export function speak(text, lang) {
+export function speak(text, lang, rate = 0.85) {
   if (!('speechSynthesis' in window)) return;
   const tag = { en: 'en-GB', it: 'it-IT', es: 'es-ES' }[lang];
   const u = new SpeechSynthesisUtterance(text.replace('___', ', ... ,'));
   const voices = speechSynthesis.getVoices().filter(v => v.lang.startsWith(lang));
   const voice = voices.find(v => /natural|online|google/i.test(v.name)) || voices.find(v => v.lang === tag) || voices[0];
-  u.lang = voice?.lang || tag; if (voice) u.voice = voice; u.rate = 0.85;
+  u.lang = voice?.lang || tag; if (voice) u.voice = voice; u.rate = rate;
   speechSynthesis.cancel(); setTimeout(() => speechSynthesis.speak(u), 150);
 }
 const clean = t => t.toLowerCase().replace(/[.,!?¿¡]/g, '').replace(/’/g, "'").replace(/\s+/g, ' ').trim();

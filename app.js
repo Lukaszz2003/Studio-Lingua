@@ -34,6 +34,8 @@ const flight = map => {
   return map;
 };
 const ICONS = {
+  ear: 'M10 36V30a22 22 0 0 1 44 0v6M10 36h9v18h-9ZM45 36h9v18h-9Z',
+  book: 'M32 16Q20 8 6 12v40q14-4 26 4 12-8 26-4V12q-14-4-26 4v40',
   bus: 'M8 10h48v40H8ZM8 28h48M14 16h10v7H14ZM28 16h10v7H28ZM42 16h8v7h-8ZM14 34h12v8H14ZM34 34h16v8H34ZM18 50a4 4 0 1 0 .1 0M46 50a4 4 0 1 0 .1 0',
   cup: 'M12 26h34v14q-4 14-17 14T12 40ZM46 30q12 0 10 8t-12 6M6 58h46M22 8q6 6 0 12M34 8q6 6 0 12',
   pizza: 'M6 16q26-14 52 0L32 60ZM10 22q22-10 44 0M24 28a4 4 0 1 0 .1 0M40 28a4 4 0 1 0 .1 0M32 40a4 4 0 1 0 .1 0',
@@ -66,14 +68,14 @@ async function home() {
   const data = await overview(); if (t !== ticket) return;
   const today = read('days', {})[day()] || 0, goal = who()?.goal || 15, s = read('stats', { n: 0, ok: 0 });
   const ring = text('i', `${today}/${goal}`, 'ring'); ring.style.setProperty('--p', Math.min(100, 100 * today / goal));
-  const go = (m, label, cls) => btn(label, () => { mode = m; cls === 'type' && !['pairs', 'cross', 'bag'].includes(m) ? picker(m) : start(); }, cls);
+  const go = (m, label, cls) => btn(label, () => { mode = m; cls === 'type' && !['pairs', 'cross', 'bag', 'read'].includes(m) ? picker(m) : start(); }, cls);
   const hero = box('hero', box('', text('h1', `${HELLO[lang]} ${who()?.name || ''}`), text('p', 'Ucz się po trochu, ale codziennie. Wybierz język i zacznij.'), go('all', `Ćwicz: ${LANGS[lang].toLowerCase()} ${level.toUpperCase()}`, 'primary')), box('goal', ring, text('strong', 'Zadania na dziś'), text('span', today >= goal ? 'Cel wykonany! Licznik wyzeruje się jutro.' : `Zostało: ${goal - today}. Licznik zeruje się codziennie.`)));
   const cards = data.map(({ id, bank, done, weak }) => {
     const c = btn('', () => { mode = 'all'; choose(id, level); start(); }, 'card'); c.dataset.lang = id; c.disabled = !bank.length;
     c.append(art(id), text('strong', LANGS[id]), text('span', `${PLACE[id]}: opanowane ${done} z ${bank.length}, do powtórki ${weak.length}`), meter(done, bank.length));
     return c;
   });
-  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik'], ['pairs', 'stamps', 'Pary', 'Połącz słowa ze znaczków'], ['cross', 'grid', 'Krzyżówka', 'Wpisz słowa w kratki'], ['bag', 'case', 'Walizka', 'Spakuj słowa na temat']]
+  const types = [['all', 'compass', 'Mieszany zestaw', 'Wszystko po trochu'], ['choice', 'test', 'Test', 'Wybierz jedną z czterech'], ['order', 'blocks', 'Rozsypanki', 'Ułóż zdanie ze słów'], ['type', 'pencil', 'Tłumaczenia', 'Wpisz słowo'], ['listen', 'ear', 'Ze słuchu', 'Zapisz, co słyszysz'], ['read', 'book', 'Czytanie', 'Tekst i pytania'], ['hang', 'plane', 'Wisielec', 'Uratuj samolocik'], ['pairs', 'stamps', 'Pary', 'Połącz słowa ze znaczków'], ['cross', 'grid', 'Krzyżówka', 'Wpisz słowa w kratki'], ['bag', 'case', 'Walizka', 'Spakuj słowa na temat']]
     .map(([m, icon, name, info]) => { const c = go(m, '', 'type'); c.append(crayon(icon), text('strong', name), text('span', info)); return c; });
   const tasks = [[today >= goal, `Odpowiedz dziś na ${goal} zadań (${today}/${goal})`], [read('history', []).some(h => h.d === day()), 'Ukończ dziś jeden zestaw zadań (gry liczą się tylko do celu)'], [streak() >= 3, `Ucz się 3 dni z rzędu (${Math.min(3, streak())}/3)`]]
     .map(([ok, label]) => text('li', label, ok ? 'done' : ''));
@@ -82,7 +84,7 @@ async function home() {
   const due = dueIds(key()), pool = data.find(x => x.id === lang).bank.filter(q => due.includes(q.id)).slice(0, 10);
   if (pool.length) hero.firstChild.append(btn(`Powtórka na dziś (${pool.length})`, () => { mode = 'all'; mark('play'); start(pool); }));
   if (saved?.i) hero.firstChild.append(btn(`Dokończ zestaw (${saved.i} z ${saved.ids.length})`, () => resume()));
-  view(hero, section('jezyki', 'Języki', box('cards', ...cards)), flight(el('div', { className: 'map', innerHTML: MAP })), section('cwiczenia', 'Ćwiczenia', text('h3', 'Zadania'), box('tiles', ...types.slice(0, 4)), text('h3', 'Gry'), box('tiles games', ...types.slice(4))),
+  view(hero, section('jezyki', 'Języki', box('cards', ...cards)), flight(el('div', { className: 'map', innerHTML: MAP })), section('cwiczenia', 'Ćwiczenia', text('h3', 'Zadania'), box('tiles', ...types.slice(0, 6)), text('h3', 'Gry'), box('tiles games', ...types.slice(6))),
     section('zadania', 'Cel dnia', el('ul', { className: 'panel tasks' }, ...tasks), box('tiles', tile(streak(), 'dni z rzędu'), tile(s.n, 'odpowiedzi'), tile(s.n ? Math.round(100 * s.ok / s.n) + '%' : '0%', 'trafność'), tile(read('done', read('history', []).length), 'ukończone zestawy'))));
 }
 function page(kind) {
@@ -178,11 +180,11 @@ const banner = () => box('scene', art(lang), box('tags', text('span', LANGS[lang
 // numerowane zestawy
 async function picker(m, open) {
   mark('play'); const t = ++ticket; set = null; mode = m;
-  const bank = (await loadBank(lang, level)).filter(q => m === 'all' || (q.type || 'choice') === (m === 'hang' ? 'type' : m));
+  const bank = (await loadBank(lang, level)).filter(q => m === 'all' || (m === 'listen' ? q.type === 'type' || q.type === 'order' : (q.type || 'choice') === (m === 'hang' ? 'type' : m)));
   if (t !== ticket) return;
   const count = Math.ceil(bank.length / 10), saved = read('sets', {});
   const sets = Array.from({ length: count }, (_, n) => {
-    const list = bank.slice(Math.floor(n * bank.length / count), Math.floor((n + 1) * bank.length / count)).map(q => m === 'hang' ? { ...q, hang: true } : q);
+    const list = bank.slice(Math.floor(n * bank.length / count), Math.floor((n + 1) * bank.length / count)).map(q => m === 'hang' || m === 'listen' ? { ...q, [m]: true } : q);
     const key = `${lang}:${level}:${m}:${n + 1}`, st = saved[key], state = !st ? 'new' : st.i >= st.ids.length ? 'done' : 'open';
     const play = () => state === 'open' ? resume(st) : (set = { list, i: 0, ok: 0, streak: 0, missed: [], key }, question());
     const info = state === 'done' ? `Wynik: ${st.ok} z ${st.ids.length}` : state === 'open' ? `Zrobione: ${st.i} z ${st.ids.length}` : `Zadań: ${list.length}`;
@@ -208,13 +210,13 @@ const leave = () => {
 };
 const keep = i => {
   if (!i) return;
-  const st = { lang, level, mode, key: set.key, ids: set.list.map(q => q.id), hang: !!set.list[0].hang, i, ok: set.ok, streak: set.streak, missed: set.missed.map(q => q.id) };
+  const st = { lang, level, mode, key: set.key, ids: set.list.map(q => q.id), hang: !!set.list[0].hang, listen: !!set.list[0].listen, i, ok: set.ok, streak: set.streak, missed: set.missed.map(q => q.id) };
   write('resume', i < st.ids.length ? st : null);
   if (set.key) write('sets', { ...read('sets', {}), [set.key]: st });
 };
 async function resume(state) {
   const r = state || read('resume', null); choose(r.lang, r.level); mode = r.mode; mark('play');
-  const byId = new Map((await loadBank(r.lang, r.level)).map(q => [q.id, r.hang ? { ...q, hang: true } : q]));
+  const byId = new Map((await loadBank(r.lang, r.level)).map(q => [q.id, r.hang || r.listen ? { ...q, hang: r.hang, listen: r.listen } : q]));
   const list = r.ids.map(id => byId.get(id)).filter(Boolean);
   if (list.length !== r.ids.length) { write('resume', null); return home(); }
   set = { key: r.key, list, i: r.i, ok: r.ok, streak: r.streak, missed: list.filter(q => r.missed.includes(q.id)) };
@@ -375,7 +377,42 @@ function luggage() {
   view(banner(), text('h2', 'Spakuj walizkę'),
     text('p', 'Przeczytaj hasło na walizce i wrzuć do niej 5 słów, które do niego pasują. Po 3 pomyłkach runda się kończy. Kliknij słowo lub przeciągnij je na walizkę.', 'help'), pool, suitcase, info, end);
 }
+// czytanie: tekst [en, it, es] i pytania (pierwsza odpowiedź jest poprawna)
+const READS = {
+a1: { t: ['Anna lives in a small town. Every morning she drinks tea and walks to school. She is a teacher. Her dog, Max, waits for her at home.','Anna abita in una piccola città. Ogni mattina beve il tè e va a scuola a piedi. È un’insegnante. Il suo cane, Max, la aspetta a casa.','Anna vive en una ciudad pequeña. Cada mañana bebe té y va a la escuela a pie. Es profesora. Su perro, Max, la espera en casa.'],
+q: ['Gdzie mieszka Anna?|W małym mieście|W dużym mieście|Na wsi','Co pije rano?|Herbatę|Kawę|Sok','Kim jest z zawodu?|Nauczycielką|Lekarką|Kucharką','Kto czeka w domu?|Pies|Kot|Brat'] },
+a2: { t: ['Last Saturday Tom went to the sea by train. The weather was sunny, but the water was cold. He ate fish in a small restaurant and came home late in the evening.','Sabato scorso Tom è andato al mare in treno. C’era il sole, ma l’acqua era fredda. Ha mangiato il pesce in un piccolo ristorante ed è tornato a casa la sera tardi.','El sábado pasado Tom fue al mar en tren. Hacía sol, pero el agua estaba fría. Comió pescado en un pequeño restaurante y volvió a casa tarde por la noche.'],
+q: ['Czym pojechał Tom?|Pociągiem|Samochodem|Autobusem','Jaka była woda?|Zimna|Ciepła|Brudna','Co zjadł?|Rybę|Pizzę|Zupę','Kiedy wrócił?|Późnym wieczorem|W południe|W niedzielę'] },
+b1: { t: ['Marta had planned to fly to Rome on Friday, but her flight was cancelled because of fog. Instead of getting angry, she booked a night train. During the journey she met an elderly painter who recommended a museum she had never heard of.','Marta aveva programmato di volare a Roma venerdì, ma il volo è stato cancellato per la nebbia. Invece di arrabbiarsi, ha prenotato un treno notturno. Durante il viaggio ha conosciuto un anziano pittore che le ha consigliato un museo mai sentito prima.','Marta había planeado volar a Roma el viernes, pero cancelaron su vuelo por la niebla. En lugar de enfadarse, reservó un tren nocturno. Durante el viaje conoció a un pintor anciano que le recomendó un museo del que nunca había oído hablar.'],
+q: ['Dlaczego odwołano lot?|Z powodu mgły|Z powodu strajku|Z powodu śniegu','Jak zareagowała Marta?|Zachowała spokój i zmieniła plan|Wróciła do domu|Zrobiła awanturę','Kogo poznała?|Starszego malarza|Młodego muzyka|Pracownika muzeum','Co jej polecił?|Muzeum|Restaurację|Hotel'] },
+b2: { t: ['More and more companies let their staff work from home. Supporters claim it saves time and improves concentration. Critics, however, point out that new employees find it harder to learn the job and that the line between work and private life becomes blurred.','Sempre più aziende permettono ai dipendenti di lavorare da casa. I sostenitori affermano che fa risparmiare tempo e migliora la concentrazione. I critici, però, fanno notare che i nuovi assunti fanno più fatica a imparare il mestiere e che il confine tra lavoro e vita privata si fa sfumato.','Cada vez más empresas permiten a sus empleados trabajar desde casa. Sus defensores afirman que ahorra tiempo y mejora la concentración. Los críticos, sin embargo, señalan que a los nuevos les cuesta más aprender el oficio y que la frontera entre el trabajo y la vida privada se difumina.'],
+q: ['Co według zwolenników daje praca z domu?|Oszczędność czasu i lepsze skupienie|Wyższe zarobki|Więcej urlopu','Komu jest trudniej?|Nowym pracownikom|Kierownikom|Klientom','Co się zaciera?|Granica między pracą a życiem prywatnym|Różnice w płacach|Podział obowiązków'] },
+c1: { t: ['The old cinema was due to be demolished. What saved it was not an official decision but the stubbornness of its neighbours, who spent two years collecting signatures, raising money and, above all, persuading sceptics that a building can matter even when it makes no profit.','Il vecchio cinema doveva essere demolito. A salvarlo non fu una decisione ufficiale, ma la tenacia dei vicini, che per due anni raccolsero firme e fondi e, soprattutto, convinsero gli scettici che un edificio può contare anche quando non rende.','El viejo cine iba a ser derribado. Lo que lo salvó no fue una decisión oficial, sino la tozudez de los vecinos, que durante dos años recogieron firmas y dinero y, sobre todo, convencieron a los escépticos de que un edificio puede importar aunque no sea rentable.'],
+q: ['Co ocaliło kino?|Upór sąsiadów|Decyzja urzędu|Bogaty sponsor','Jak długo trwały starania?|Dwa lata|Dwa miesiące|Dziesięć lat','Do czego przekonywano sceptyków?|Że budynek może być ważny bez zysku|Że kino będzie dochodowe|Że rozbiórka jest droga'] },
+c2: { t: ['We like to think that we weigh evidence before forming an opinion. More often the order is reversed: the conclusion arrives first, and reason, like a diligent lawyer, is then hired to defend it. Noticing this does not make us immune, but it may make us slightly less certain.','Ci piace pensare di soppesare le prove prima di farci un’opinione. Più spesso l’ordine è invertito: prima arriva la conclusione, e poi la ragione, come un avvocato diligente, viene assunta per difenderla. Accorgersene non ci rende immuni, ma forse un po’ meno sicuri.','Nos gusta creer que sopesamos las pruebas antes de formarnos una opinión. Más a menudo el orden se invierte: primero llega la conclusión y luego la razón, como un abogado diligente, es contratada para defenderla. Advertirlo no nos inmuniza, pero quizá nos haga algo menos tajantes.'],
+q: ['Co zwykle pojawia się najpierw?|Wniosek|Dowody|Wątpliwości','Do kogo porównano rozum?|Do prawnika|Do sędziego|Do świadka','Co daje świadomość tego mechanizmu?|Może nieco zmniejszyć pewność siebie|Całkowicie nas uodparnia|Nic nie zmienia'] } };
+function reading() {
+  mark('play'); ++ticket; set = null; game = false;
+  const r = READS[level], body = r.t[{ en: 0, it: 1, es: 2 }[lang]];
+  let left = r.q.length, first = 0;
+  const info = text('p', '', 'lives'), end = box('modes');
+  const blocks = r.q.map((line, n) => {
+    const [ask, ...answers] = line.split('|'), note = text('p', ''); let tries = 0;
+    const opts = shuffle(answers).map(a => btn(a, e => {
+      if (opts[0].ariaDisabled === 'true') return;
+      const ok = a === answers[0];
+      if (!ok) { e.currentTarget.classList.add('bad'); e.currentTarget.disabled = true; if (++tries < 2) return note.textContent = 'Jeszcze nie. Przeczytaj tekst jeszcze raz.'; }
+      opts.forEach(o => { o.ariaDisabled = 'true'; if (o.textContent === answers[0]) o.classList.add('good'); });
+      note.textContent = ok ? 'Dobrze.' : `Poprawna odpowiedź: ${answers[0]}.`; if (ok && !tries) first++;
+      if (!--left) { info.textContent = `Za pierwszym razem: ${first} z ${r.q.length}.`; fly(6); const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + r.q.length }); end.append(btn('Wróć na start', home, 'primary')); }
+    }, 'option'));
+    return box('panel', text('h3', `${n + 1}. ${ask}`), ...opts, note);
+  });
+  view(banner(), text('h2', 'Czytanie ze zrozumieniem'), text('p', 'Przeczytaj tekst i odpowiedz na pytania. Na każde masz dwie próby.', 'help'),
+    el('article', { className: 'story', textContent: body, lang }), box('modes', btn('Posłuchaj tekstu', () => speak(body, lang))), ...blocks, info, end);
+}
 async function start(only) {
+  if (!only && mode === 'read') return reading();
   mark('play');
   if (!only && mode === 'bag') return luggage();
   if (!only && mode === 'pairs') return pairs();
@@ -399,7 +436,7 @@ function question() {
   const feedback = el('div', { role: 'status' }), note = text('p', '');
   let answered = false, said = right.split('/')[0];
   const finish = (ok, note2) => {
-    answered = true; set.touched = true; if (!q.hang) record(key(), q.id, ok);
+    answered = true; set.touched = true; if (!q.hang && !q.listen) record(key(), q.id, ok);
     const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + 1 });
     if (!q.hang) { const s = read('stats', { n: 0, ok: 0 }); write('stats', { n: s.n + 1, ok: s.ok + (ok ? 1 : note2 ? .5 : 0) }); }
     feedback.className = ok ? 'won' : 'lost';
@@ -409,7 +446,23 @@ function question() {
     feedback.append(text('p', note2 || (ok ? `Dobrze. ${q.type === 'type' ? 'Poprawna pisownia: ' + right.split('/').join(', ') + '.' : q.why}` : `Nie tym razem. Poprawnie: ${right}. ${q.why}`)), ...(q.type ? [btn('Posłuchaj', () => speak(said, lang))] : []), next); next.focus();
   };
   let title = q.q, body;
-  if (q.hang) {
+  if (q.listen) {
+    const word = right.split('/')[0], meaning = q.q.split(': ').pop();
+    title = 'Posłuchaj i zapisz';
+    const input = el('input', { ariaLabel: 'Co słyszysz', placeholder: 'Zapisz to, co słyszysz', autocomplete: 'off', spellcheck: false });
+    let tries = 0;
+    const end = (ok, msg) => { input.readOnly = true; finish(ok, msg); feedback.prepend(text('p', `Usłyszane: ${word}. Po polsku: ${meaning}.`)); };
+    const check = () => {
+      if (answered || !input.value.trim()) return;
+      if (correct({ type: 'type', options: [word] }, input.value)) return end(!tries, tries ? 'Udało się z podpowiedzią.' : '');
+      if (++tries === 3) return end(false);
+      const parts = word.split(' ');
+      note.textContent = tries === 1 ? `Jeszcze nie. Słów: ${parts.length}, zaczyna się na „${word[0]}”.` : `Jeszcze nie. Początek: „${word.slice(0, Math.ceil(word.length / 2))}…”`;
+    };
+    input.onkeydown = e => { if (e.key === 'Enter' && !answered) { e.preventDefault(); e.stopPropagation(); check(); } };
+    setTimeout(() => { speak(word, lang); input.focus(); }, 300);
+    body = [box('modes', btn('🔊 Odtwórz', () => speak(word, lang), 'primary'), btn('Wolniej', () => speak(word, lang, 0.55))), input, btn('Sprawdź', check, 'primary'), btn('Pokaż odpowiedź', () => { if (!answered) end(false); }), note];
+  } else if (q.hang) {
     const word = right.split('/')[0], base = c => c.normalize('NFD')[0].toLowerCase(), isLetter = c => /\p{L}/u.test(c);
     const used = new Set(); let errors = 0;
     title = `Zgadnij: ${q.q.split(': ').pop()}`;
