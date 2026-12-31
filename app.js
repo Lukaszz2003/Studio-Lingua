@@ -492,6 +492,7 @@ function question() {
     if (ok) { fly(1); set.ok++; set.streak++; } else { if (note2) set.ok += .5; set.streak = 0; set.missed.push(q); }
     keep(i + 1);
     const next = btn(i + 1 < list.length ? 'Dalej' : 'Zobacz wynik', () => { set.i++; set.i < set.list.length ? question() : summary(); }, 'primary next');
+    if (q.full) feedback.append(text('p', `Z interpunkcją: ${q.full}.`));
     feedback.append(text('p', note2 || (ok ? `Dobrze. ${q.type === 'type' ? 'Poprawna pisownia: ' + (q.art ? q.art + (q.art.endsWith('’') ? '' : ' ') : '') + right.split('/').join(', ') + '.' : q.why}` : `Nie tym razem. Poprawnie: ${right}. ${q.why}`)), ...(q.type ? [btn('Posłuchaj', () => speak(said, lang))] : []), next); next.focus();
   };
   let title = q.q, body;
