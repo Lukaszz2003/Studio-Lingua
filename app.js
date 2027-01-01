@@ -106,6 +106,58 @@ function page(kind) {
   view(text('h1', P[0]), ...P[1].map(t => text('p', t)));
 }
 const jump = id => async () => { await home(); setTimeout(() => $('#' + id)?.scrollIntoView({ behavior: 'smooth' }), 300); };
+// paszport: 6 miast na język, pieczątka za 8 zestawów z wynikiem min. 70%
+const CITY = { en: ['Londyn', 'Liverpool', 'Manchester', 'Edynburg', 'Oxford', 'Cambridge'], it: ['Rzym', 'Florencja', 'Mediolan', 'Wenecja', 'Neapol', 'Werona'], es: ['Madryt', 'Barcelona', 'Walencja', 'Sewilla', 'Grenada', 'Toledo'] };
+const SIGHT = {
+  Londyn: 'M8 56h48M14 56V26h8v30M42 56V26h8v30M14 26l4-8 4 8M42 26l4-8 4 8M22 34h20M22 40q10 14 20 0',
+  Liverpool: 'M8 56h48M18 56V28h28v28M24 28V16h16v12M32 16V8M29 22a3 3 0 1 0 .1 0M24 56V42h6v14M34 56V42h6v14',
+  Manchester: 'M6 56h52M10 56V34l12 8v-8l12 8v-8l12 8v14M48 42V14h6v42M50 12q4-8 10-6',
+  Edynburg: 'M6 56q14-22 26-22t26 22M18 38V22h6v5h5v-5h6v5h5v-5h6v16M30 38v-8h4v8',
+  Oxford: 'M14 56V32h36v24M20 32q12-26 24 0M32 12V6M22 56V42M32 56V42M42 56V42M10 56h44',
+  Cambridge: 'M4 40h56M4 40v14M60 40v14M10 54q22-22 44 0M14 40v-8M26 40v-8M38 40v-8M50 40v-8M12 32h40',
+  Rzym: 'M8 56h48M10 56V24q18-14 36-6l2 10 8 4v24M10 34q22-8 44 2M10 45q22-6 44 1M18 56v-6q3-5 6 0v6M30 56v-7q3-5 6 0v7M42 56v-6q3-5 6 0v6',
+  Florencja: 'M10 56h44M16 56V36h32v20M18 36q0-22 14-24 14 2 14 24M32 12V6M24 36q2-16 8-24M40 36q-2-16-8-24',
+  Mediolan: 'M6 56h52M10 56V36l22-18 22 18v20M10 36V24M20 28V16M32 18V6M44 28V16M54 36V24M28 56V44q4-8 8 0v12',
+  Wenecja: 'M4 46q10 10 30 8t26-16q-8 8-22 8T4 46M30 46L22 10M52 26V8M49 12h6M6 58q8-5 14 0t14 0t14 0t12 0',
+  Neapol: 'M4 54L24 20l8 8 8-8 20 34M28 16q-6-6 2-10M36 16q8-4 4-12M4 58q14-5 28 0t28 0',
+  Werona: 'M8 56h48M12 56V12h40v44M22 26q10-12 20 0v8H22ZM18 38h28M22 38v8M30 38v8M38 38v8M18 46h28',
+  Madryt: 'M6 56h52M10 56V24h44v32M10 30h44M22 24v-8l10-6 10 6v8M26 56V42q6-10 12 0v14M15 56V42q3-5 6 0v14M43 56V42q3-5 6 0v14',
+  Barcelona: 'M8 56h48M14 56V30q4-22 8 0v26M26 56V20q6-24 12 0v36M42 56V30q4-22 8 0v26M18 14V8M32 6V2M46 14V8',
+  Walencja: 'M4 52q28 8 56 0M8 50q4-32 32-34t20 30q-6-18-24-16T20 50M30 30v22M42 30v22',
+  Sewilla: 'M12 56h40M24 56V22h16v34M27 22v-8h10v8M30 14V6h4v8M28 32h8M28 42h8',
+  Grenada: 'M6 56h52M10 56V22h14v34M40 56V28h14v28M10 22v-5h4v5h3v-5h4v5h3M24 38h16v18M28 56V48q4-8 8 0v8',
+  Toledo: 'M4 56h56M10 56V34h30v22M40 56V20h12v36M40 20l6-14 6 14M16 34v-8h6v8M28 34v-8h6v8M20 56V46h8v10' };
+const passedSets = (l, lv) => {
+  const done = Object.entries(read('sets', {})).filter(([, s]) => s.i >= s.ids.length && s.ok >= s.ids.length * .7).map(([k]) => k);
+  return [...new Set([...read('passed', []), ...done])].filter(k => k.startsWith(`${l}:${lv}:`)).length;
+};
+const visaDate = (l, lv) => {
+  const visas = read('visas', {}), k = `${l}:${lv}`;
+  if (!visas[k] && passedSets(l, lv) >= 8) { visas[k] = day(); write('visas', visas); }
+  return visas[k];
+};
+function passportBook() {
+  const root = box('pass'), inner = box('pass-in'), tabs = box('pass-tabs'), grid = box('pass-grid'), info = box('pass-info');
+  info.ariaLive = 'polite';
+  const show = l => {
+    root.dataset.lang = l;
+    const count = LEVELS.map(lv => passedSets(l, lv)), dates = LEVELS.map(lv => visaDate(l, lv)), next = dates.findIndex(d => !d);
+    const about = i => info.replaceChildren(text('strong', `${CITY[l][i]}, ${LEVELS[i].toUpperCase()}`),
+      text('span', dates[i] ? `Pieczątka zdobyta ${dates[i].split('-').reverse().join('.')}` : `Zestawy z wynikiem min. 70%: ${Math.min(count[i], 8)} z 8`), meter(dates[i] ? 8 : count[i], 8));
+    tabs.replaceChildren(...Object.entries(LANGS).map(([id, name]) => { const b = btn(name, () => show(id)); b.dataset.lang = id; b.ariaPressed = String(id === l); return b; }));
+    grid.replaceChildren(...LEVELS.map((lv, i) => {
+      const b = btn('', () => about(i), `stamp ${dates[i] ? 'on' : i === next ? 'next' : ''}`);
+      b.ariaLabel = `${CITY[l][i]}, poziom ${lv.toUpperCase()}${dates[i] ? ', zdobyte' : ''}`;
+      b.append(text('small', lv.toUpperCase()), el('span', { innerHTML: `<svg viewBox="0 0 64 62" aria-hidden="true"><path d="${SIGHT[CITY[l][i]]}"/></svg>` }), text('b', CITY[l][i]));
+      return b;
+    }));
+    about(next < 0 ? 5 : next);
+  };
+  show(lang);
+  inner.append(text('h2', 'Paszport podróżnika'), text('p', `wydany dla: ${who().name}`), tabs, grid, info);
+  root.append(inner);
+  return root;
+}
 async function statsView() {
   if (!who()) return profile();
   mark('stats'); const t = ++ticket; set = null; const data = await overview(); if (t !== ticket) return;
@@ -119,11 +171,11 @@ async function statsView() {
     return { id, lv, weak: weakIds.length ? (await loadBank(id, lv)).filter(q => weakIds.includes(q.id)) : [] };
   })));
   if (t !== ticket) return;
-  const history = read('history', []).slice(-12).reverse().map(h => box('visa mini', text('small', h.d.split('-').reverse().join('.')), text('strong', PLACE[h.lang]), text('small', `${h.level.toUpperCase()} · ${h.ok}/${h.n}`)));
-  view(text('h1', 'Twoje postępy'), text('h2', 'Ostatnie 7 dni'), chart,
+  const history = read('history', []).slice(-10).reverse().map(h => text('li', `${h.d.split('-').reverse().join('.')}: ${LANGS[h.lang]} ${h.level.toUpperCase()}, wynik ${h.ok}/${h.n}`));
+  view(text('h1', 'Twoje postępy'), passportBook(), text('h2', 'Ostatnie 7 dni'), chart,
     text('h2', `Opanowanie, poziom ${level.toUpperCase()}`), ...data.map(x => box('', text('span', `${LANGS[x.id]}: ${x.done} z ${x.bank.length}`), meter(x.done, x.bank.length))),
     text('h2', 'Błędy'), ...(all.some(x => x.weak.length) ? mistakes() : [text('p', 'Nie masz teraz błędów do powtórki.')]),
-    text('h2', 'Twój paszport'), history.length ? box('passport', ...history) : text('p', 'Ukończ pierwszy zestaw, a pojawi się tutaj.'));
+    text('h2', 'Ostatnie zestawy'), history.length ? el('ul', {}, ...history) : text('p', 'Ukończ pierwszy zestaw, a pojawi się tutaj.'));
 }
 function enter(id) { global('user', id); ({ lang, level } = read('last', { lang: 'en', level: 'a1' })); choose(lang, level); chip(); home(); }
 function profile() {
@@ -212,6 +264,7 @@ const keep = i => {
   if (!i) return;
   const st = { lang, level, mode, key: set.key, ids: set.list.map(q => q.id), hang: !!set.list[0].hang, listen: !!set.list[0].listen, i, ok: set.ok, streak: set.streak, missed: set.missed.map(q => q.id) };
   write('resume', i < st.ids.length ? st : null);
+  if (set.key && i >= st.ids.length && set.ok >= st.ids.length * .7) { write('passed', [...new Set([...read('passed', []), set.key])]); visaDate(lang, level); }
   if (set.key) write('sets', { ...read('sets', {}), [set.key]: st });
 };
 async function resume(state) {
@@ -588,7 +641,7 @@ function summary() {
     write('history', [...read('history', []), { d: day(), lang, level, ok, n: list.length }].slice(-100));
   }
   const stars = ok >= list.length * .9 ? 3 : ok >= list.length * .6 ? 2 : ok >= list.length * .3 ? 1 : 0;
-  const passport = box('passport', box('visa', text('small', 'Studio Lingua · pieczątka'), text('strong', PLACE[lang]), text('small', new Date().toLocaleDateString('pl-PL'))),
+  const passport = box('passport', box('visa', text('small', 'Studio Lingua · pieczątka'), text('strong', CITY[lang][LEVELS.indexOf(level)]), text('small', new Date().toLocaleDateString('pl-PL'))),
     box('', el('div', { className: 'stars', textContent: '★'.repeat(stars) + '☆'.repeat(3 - stars), ariaLabel: `${stars} z 3 gwiazdek` }), text('h2', `Wynik: ${ok} z ${list.length}`), text('span', `${LANGS[lang]}, poziom ${level.toUpperCase()}`)));
   view(passport, el('p', { textContent: missed.length ? 'Błędne odpowiedzi możesz od razu powtórzyć.' : 'Cały zestaw bezbłędnie. Świetna robota.' }),
     btn('Następny zestaw', () => { if (!setKey) return start(); const [, , m, n] = setKey.split(':'); picker(m, Number(n) + 1); }, 'primary'), ...(missed.length ? [btn('Powtórz błędne', () => start(missed))] : []), btn('Zmień poziom lub język', home));
