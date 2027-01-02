@@ -158,11 +158,33 @@ function passportBook() {
   root.append(inner);
   return root;
 }
+// dziennik odpowiedzi: dzień -> ćwiczenie -> [dobre, błędne]
+const KINDS = { choice: 'Test', order: 'Rozsypanki', type: 'Tłumaczenia', listen: 'Słuch', read: 'Czytanie', hang: 'Samolocik', pairs: 'Pary', cross: 'Krzyżówka', bag: 'Walizka' };
+function log(kind, ok, n = 1) {
+  const all = read('log', {}), d = all[day()] || {}, [good, bad] = d[kind] || [0, 0];
+  d[kind] = [good + (ok ? n : 0), bad + (ok ? 0 : n)]; all[day()] = d;
+  write('log', Object.fromEntries(Object.entries(all).sort().slice(-30)));
+}
+function chart3d() {
+  const data = read('log', {}), week = [6, 5, 4, 3, 2, 1, 0].map(i => day(i)), root = box('chart3d'), scene = box('scene3d'), tabs = box('modes');
+  const sum = pairs => pairs.reduce((a, p) => [a[0] + p[0], a[1] + p[1]], [0, 0]);
+  const show = byDay => {
+    const groups = byDay ? week.map(d => [d.slice(8) + '.' + d.slice(5, 7), sum(Object.values(data[d] || {}))]) : Object.entries(KINDS).map(([k, name]) => [name, sum(week.map(d => data[d]?.[k] || [0, 0]))]);
+    const top = Math.max(1, ...groups.flatMap(g => g[1]));
+    scene.replaceChildren(...groups.map(([name, [good, bad]]) => {
+      const bar = (n, cls) => { const i = el('i', { className: cls }, text('b', n)); i.style.height = `${Math.max(3, 150 * n / top)}px`; return i; };
+      const g = box('group', box('bars', bar(good, 'good'), bar(bad, 'bad')), text('span', name));
+      g.ariaLabel = `${name}: dobrze ${good}, błędnie ${bad}`; g.role = 'img'; return g;
+    }));
+    tabs.replaceChildren(...[['Według ćwiczeń', false], ['Według dni', true]].map(([t, v]) => btn(t, () => show(v), v === byDay ? 'primary' : '')));
+  };
+  show(false);
+  root.append(tabs, box('legend', text('span', 'Dobrze', 'good'), text('span', 'Błędnie', 'bad')), scene);
+  return root;
+}
 async function statsView() {
   if (!who()) return profile();
   mark('stats'); const t = ++ticket; set = null; const data = await overview(); if (t !== ticket) return;
-  const days = read('days', {}), week = [6,5,4,3,2,1,0].map(i => [day(i), days[day(i)] || 0]), top = Math.max(1, ...week.map(w => w[1]));
-  const chart = box('chart', ...week.map(([d, n]) => { const bar = el('i'); bar.style.height = `${100 * n / top}px`; return box('', text('b', n), bar, text('span', d.slice(8) + '.' + d.slice(5, 7))); }));
   const mistakes = () => all.filter(x => x.weak.length).map(({ id, lv, weak }) => box('panel', text('h3', `${LANGS[id]} ${lv.toUpperCase()}: ${weak.length} do powtórki`),
     ...weak.map(q => el('details', {}, text('summary', q.q), text('p', `Poprawnie: ${q.options[q.answer].split('|')[0]}. ${q.why}`))),
     btn('Powtórz te pytania', () => { mode = 'all'; choose(id, lv); start(weak.slice(0, 15)); }, 'primary')));
@@ -172,7 +194,7 @@ async function statsView() {
   })));
   if (t !== ticket) return;
   const history = read('history', []).slice(-10).reverse().map(h => text('li', `${h.d.split('-').reverse().join('.')}: ${LANGS[h.lang]} ${h.level.toUpperCase()}, wynik ${h.ok}/${h.n}`));
-  view(text('h1', 'Twoje postępy'), passportBook(), text('h2', 'Ostatnie 7 dni'), chart,
+  view(text('h1', 'Twoje postępy'), passportBook(), text('h2', 'Ostatnie 7 dni'), chart3d(),
     text('h2', `Opanowanie, poziom ${level.toUpperCase()}`), ...data.map(x => box('', text('span', `${LANGS[x.id]}: ${x.done} z ${x.bank.length}`), meter(x.done, x.bank.length))),
     text('h2', 'Błędy'), ...(all.some(x => x.weak.length) ? mistakes() : [text('p', 'Nie masz teraz błędów do powtórki.')]),
     text('h2', 'Ostatnie zestawy'), history.length ? el('ul', {}, ...history) : text('p', 'Ukończ pierwszy zestaw, a pojawi się tutaj.'));
@@ -291,11 +313,11 @@ async function pairs() {
       if (open.length < 2) return;
       moves++; const [x, y] = open;
       if (x.c.id === y.c.id) {
-        open = []; found++; x.b.classList.add('done'); y.b.classList.add('done');
+        open = []; found++; log('pairs', true); x.b.classList.add('done'); y.b.classList.add('done');
         const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + 1 });
         if (found === words.length) { game = false; fly(10); end.append(btn('Jeszcze raz', pairs, 'primary'), btn('Wróć na start', home)); }
       } else {
-        busy = true;
+        busy = true; log('pairs', false);
         setTimeout(() => { [x, y].forEach(o => { o.b.classList.remove('up'); o.b.ariaLabel = `Karta ${o.n + 1}`; }); open = []; busy = false; }, 1100);
       }
       info.textContent = found === words.length ? `Wszystkie pary znalezione! Ruchy: ${moves}.` : `Pary: ${found} z ${words.length}. Ruchy: ${moves}.`;
@@ -379,9 +401,9 @@ async function crossword() {
       if (ok) input.value = cells.get(k).letter;
     }
     info.textContent = wrong ? `Zostało kratek do poprawienia: ${wrong}.` : 'Brawo! Krzyżówka rozwiązana.';
-    if (!wrong && !done) { done = true; game = false; fly(10); const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + placed.length }); }
+    if (!wrong && !done) { log('cross', true, placed.length); done = true; game = false; fly(10); const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + placed.length }); }
   };
-  const reveal = () => { done = revealed = true; game = false; for (const [k, input] of inputs) input.value = cells.get(k).letter; info.textContent = 'To jest rozwiązanie.'; };
+  const reveal = () => { if (!done) log('cross', false, placed.length); done = revealed = true; game = false; for (const [k, input] of inputs) input.value = cells.get(k).letter; info.textContent = 'To jest rozwiązanie.'; };
   view(banner(), text('h2', 'Krzyżówka'),
     text('p', 'Przetłumacz polskie słowa i wpisz je w kratki. Kliknij hasło, aby przejść do jego pierwszej kratki, a na końcu naciśnij „Sprawdź”.', 'help'),
     grid, info, box('modes', btn('Sprawdź', check, 'primary'), btn('Pokaż rozwiązanie', reveal), btn('Nowa krzyżówka', crossword)),
@@ -410,7 +432,7 @@ function luggage() {
   const pack = (chip, w, ok) => {
     if (chip.disabled || packed === 5 || errors === 3) return;
     game = true;
-    chip.disabled = true; chip.textContent = `${w[col]} = ${w[0]}`; speak(w[col], lang);
+    log('bag', ok); chip.disabled = true; chip.textContent = `${w[col]} = ${w[0]}`; speak(w[col], lang);
     if (ok) {
       packed++; list.append(text('span', w[col], 'item')); chip.classList.add('in');
     } else { errors++; chip.classList.add('no'); }
@@ -491,7 +513,7 @@ function reading(index) {
       const ok = a === answers[0];
       if (!ok) { e.currentTarget.classList.add('bad'); e.currentTarget.disabled = true; if (++tries < 2) return note.textContent = 'Jeszcze nie. Przeczytaj tekst jeszcze raz.'; }
       opts.forEach(o => { o.ariaDisabled = 'true'; if (o.textContent === answers[0]) o.classList.add('good'); });
-      note.textContent = ok ? 'Dobrze.' : `Poprawna odpowiedź: ${answers[0]}.`; if (ok && !tries) first++;
+      log('read', ok && !tries); note.textContent = ok ? 'Dobrze.' : `Poprawna odpowiedź: ${answers[0]}.`; if (ok && !tries) first++;
       if (!--left) { info.textContent = `Za pierwszym razem: ${first} z ${r.q.length}.`; fly(6); const days = read('days', {}); write('days', { ...days, [day()]: (days[day()] || 0) + r.q.length }); write('reads', { ...read('reads', {}), [`${lang}:${level}:${index}`]: first }); if (list[index + 1]) end.append(btn('Następny tekst', () => reading(index + 1), 'primary')); end.append(btn('Lista tekstów', () => reading())); }
     }, 'option'));
     return box('panel', text('h3', `${n + 1}. ${ask}`), ...opts, note);
@@ -545,6 +567,7 @@ function question() {
     if (ok) { fly(1); set.ok++; set.streak++; } else { if (note2) set.ok += .5; set.streak = 0; set.missed.push(q); }
     keep(i + 1);
     const next = btn(i + 1 < list.length ? 'Dalej' : 'Zobacz wynik', () => { set.i++; set.i < set.list.length ? question() : summary(); }, 'primary next');
+    log(q.hang ? 'hang' : q.listen ? 'listen' : q.type || 'choice', ok);
     if (q.full) feedback.append(text('p', `Z interpunkcją: ${q.full}.`));
     feedback.append(text('p', note2 || (ok ? `Dobrze. ${q.type === 'type' ? 'Poprawna pisownia: ' + (q.art ? q.art + (q.art.endsWith('’') ? '' : ' ') : '') + right.split('/').join(', ') + '.' : q.why}` : `Nie tym razem. Poprawnie: ${right}. ${q.why}`)), ...(q.type ? [btn('Posłuchaj', () => speak(said, lang))] : []), next); next.focus();
   };
